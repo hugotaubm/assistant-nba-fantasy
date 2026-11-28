@@ -665,32 +665,30 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut i | chances ce Gameday 75 | prochain 25 : 6 joueurs
+  statut i | chances ce Gameday 100 | prochain 25 : 10 joueurs
+      G.Santos (GSW) : Knee expected back 2026-11-29
+      Q.Jackson (IND) : Personal expected back 2026-12-01
+      Y.Niederhäuser (LAC) : Toe expected back 2026-11-29
+      T.Herro (MIL) : Foot expected back 2026-11-30
+  statut i | chances ce Gameday 75 | prochain 25 : 8 joueurs
       M.Wagner (BKN) : Knee expected back 2026-11-30
       K.Irving (DAL) : Knee expected back 2026-11-30
       S.Adams (HOU) : Knee expected back 2026-11-30
       I.Stewart (MEM) : Hip expected back 2026-11-29
-  statut i | chances ce Gameday 100 | prochain 25 : 4 joueurs
-      G.Santos (GSW) : Knee expected back 2026-11-29
-      Y.Niederhäuser (LAC) : Toe expected back 2026-11-29
-      L.James (PHI) : Back expected back 2026-12-01
-      J.Walter (TOR) : Quadriceps expected back 2026-11-29
-  statut d | chances ce Gameday 75 | prochain 75 : 3 joueurs
-      N.Essengue (CHI) : Thumb expected back 2026-11-28
-      J.Reese (NOP) : Knee expected back 2026-12-01
-      A.Black (ORL) : Back expected back 2026-11-28
-  statut d | chances ce Gameday 100 | prochain 75 : 2 joueurs
+  statut d | chances ce Gameday 100 | prochain 75 : 4 joueurs
       J.Giddey (CHI) : Ankle expected back 2026-11-28
       C.Martin (DAL) : Ankle expected back 2026-11-30
-  statut i | chances ce Gameday 75 | prochain 75 : 2 joueurs
-      T.McConnell (IND) : Hamstring expected back 2026-11-28
-      K.Jakučionis (MIL) : Ankle expected back 2026-11-28
+      K.Caldwell-Pope (PHI) : Hand expected back 2026-11-28
+      A.Davis (WAS) : Illness expected back 2026-11-28
+  statut d | chances ce Gameday 75 | prochain 75 : 2 joueurs
+      N.Essengue (CHI) : Thumb expected back 2026-11-28
+      J.Reese (NOP) : Knee expected back 2026-12-01
   statut d | chances ce Gameday None | prochain 75 : 1 joueurs
       M.Ajayi (CHA) : Lower Leg expected back 2026-11-28
+  statut i | chances ce Gameday 75 | prochain 75 : 1 joueurs
+      T.McConnell (IND) : Hamstring expected back 2026-11-28
   statut d | chances ce Gameday 0 | prochain 0 : 1 joueurs
       J.Grant (MEM) : Calf expected back 2026-12-12
-  statut i | chances ce Gameday 100 | prochain 75 : 1 joueurs
-      D.Wade (PHI) : Hamstring expected back 2026-11-28
 
 ======================================================================
 LIGUE FIRST TEAM
