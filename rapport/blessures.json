@@ -1,5 +1,5 @@
 {
- "lu": "2026-11-28T11:09:20.649553+00:00",
+ "lu": "2026-11-28T19:03:20.960487+00:00",
  "joueurs": {
   "jock landale": {
    "nom": "Jock Landale",
@@ -59,10 +59,10 @@
    "nom": "Moritz Wagner",
    "statut": "Out",
    "blessure": "Left Leg Knee",
-   "retour_espn": "2026-11-28",
+   "retour_espn": "2026-11-30",
    "retour_commentaire": null,
-   "commentaire": "Wagner (knee) won't be available for Friday's game against Toronto.",
-   "date": "2026-11-26"
+   "commentaire": "Wagner (knee) won't play against the Hornets on Saturday, Erik Slater of ClutchPoints.com reports.",
+   "date": "2026-11-28"
   },
   "nolan traore": {
    "nom": "Nolan Traore",
@@ -79,17 +79,17 @@
    "blessure": "Head Concussion",
    "retour_espn": "2026-11-28",
    "retour_commentaire": null,
-   "commentaire": "Allen (concussion) is questionable for Saturday's game against the Nets.",
-   "date": "2026-11-27"
+   "commentaire": "Allen (concussion) has been upgraded to probable for Saturday's game against the Nets.",
+   "date": "2026-11-28"
   },
-  "ryan kalkbrenner": {
-   "nom": "Ryan Kalkbrenner",
+  "michael ajayi": {
+   "nom": "Michael Ajayi",
    "statut": "Day-To-Day",
-   "blessure": "Left Torso Hip",
+   "blessure": "Left Leg Lower Leg",
    "retour_espn": "2026-11-28",
    "retour_commentaire": null,
-   "commentaire": "Kalkbrenner (hip) is probable for Saturday's matchup with Brooklyn.",
-   "date": "2026-11-27"
+   "commentaire": "Charlotte transferred Ajayi to the G League on Tuesday.",
+   "date": "2026-11-28"
   },
   "dennis schroder": {
    "nom": "Dennis Schroder",
@@ -108,6 +108,15 @@
    "retour_commentaire": "2026-12-06",
    "commentaire": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.",
    "date": "2026-11-08"
+  },
+  "josh giddey": {
+   "nom": "Josh Giddey",
+   "statut": "Day-To-Day",
+   "blessure": "Right Leg Ankle",
+   "retour_espn": "2026-11-28",
+   "retour_commentaire": null,
+   "commentaire": "Giddey is listed as questionable for Saturday's game against the Pacers due to right ankle soreness, Joel Lorenzi of The Athletic reports.",
+   "date": "2026-11-28"
   },
   "norman powell": {
    "nom": "Norman Powell",
@@ -217,6 +226,15 @@
    "commentaire": "Biberovic (heel) is out for Friday's game against the Suns.",
    "date": "2026-11-26"
   },
+  "cade cunningham": {
+   "nom": "Cade Cunningham",
+   "statut": "Day-To-Day",
+   "blessure": "Leg Knee",
+   "retour_espn": "2026-11-29",
+   "retour_commentaire": null,
+   "commentaire": "Cunningham (knee) is out for Friday's game against the Bucks.",
+   "date": "2026-11-28"
+  },
   "duncan robinson": {
    "nom": "Duncan Robinson",
    "statut": "Out",
@@ -224,15 +242,6 @@
    "retour_espn": "2026-11-29",
    "retour_commentaire": null,
    "commentaire": "Robinson (quadriceps) is out for Friday's game against the Bucks.",
-   "date": "2026-11-26"
-  },
-  "cade cunningham": {
-   "nom": "Cade Cunningham",
-   "statut": "Out",
-   "blessure": "Leg Knee",
-   "retour_espn": "2026-11-29",
-   "retour_commentaire": null,
-   "commentaire": "Cunningham (knee) is out for Friday's game against the Bucks.",
    "date": "2026-11-26"
   },
   "jalen duren": {
@@ -264,7 +273,7 @@
   },
   "gui santos": {
    "nom": "Gui Santos",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Leg Knee",
    "retour_espn": "2026-11-29",
    "retour_commentaire": null,
@@ -309,12 +318,21 @@
   },
   "steven adams": {
    "nom": "Steven Adams",
-   "statut": "Day-To-Day",
-   "blessure": "Leg Knee",
-   "retour_espn": "2026-11-28",
+   "statut": "Out",
+   "blessure": "Right Leg Knee",
+   "retour_espn": "2026-11-30",
    "retour_commentaire": null,
-   "commentaire": "Adams (knee) is questionable for Saturday's game against the 76ers.",
-   "date": "2026-11-27"
+   "commentaire": "Adams (knee) has been ruled out for Saturday's game against the 76ers.",
+   "date": "2026-11-28"
+  },
+  "tyrese haliburton": {
+   "nom": "Tyrese Haliburton",
+   "statut": "Out",
+   "blessure": "Left Leg Hamstring",
+   "retour_espn": "2026-12-13",
+   "retour_commentaire": null,
+   "commentaire": "The Pacers recalled Haliburton (hamstring) from the G League's Noblesville Boom on Friday, per the NBA G League transaction report.",
+   "date": "2026-11-28"
   },
   "t j mcconnell": {
    "nom": "T.J. McConnell",
@@ -323,15 +341,6 @@
    "retour_espn": "2026-11-28",
    "retour_commentaire": null,
    "commentaire": "McConnell (hamstring) has been ruled out for Friday's game against the 76ers, Alex Golden of SI.com reports.",
-   "date": "2026-11-27"
-  },
-  "tyrese haliburton": {
-   "nom": "Tyrese Haliburton",
-   "statut": "Out",
-   "blessure": "Left Leg Hamstring",
-   "retour_espn": "2026-12-13",
-   "retour_commentaire": null,
-   "commentaire": "Haliburton (hamstring) has been ruled out per Scott Agness of FieldhouseFiles.com for Friday's game against the 76ers. The guard participated in practice activities earlier this week as he continues working toward his return.",
    "date": "2026-11-27"
   },
   "ben sheppard": {
@@ -345,7 +354,7 @@
   },
   "yanic konan niederhauser": {
    "nom": "Yanic Konan Niederhauser",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Right Leg Toe",
    "retour_espn": "2026-11-29",
    "retour_commentaire": null,
@@ -372,7 +381,7 @@
   },
   "isaiah stewart": {
    "nom": "Isaiah Stewart",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Right Torso Hip",
    "retour_espn": "2026-11-29",
    "retour_commentaire": null,
@@ -426,21 +435,21 @@
   },
   "kasparas jakucionis": {
    "nom": "Kasparas Jakucionis",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Left Leg Ankle",
    "retour_espn": "2026-11-28",
    "retour_commentaire": null,
    "commentaire": "Jakucionis (ankle) won't play Friday's game against the Pistons.",
-   "date": "2026-11-27"
+   "date": "2026-11-28"
   },
   "lamelo ball": {
    "nom": "LaMelo Ball",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Left Leg Ankle",
    "retour_espn": "2026-11-29",
    "retour_commentaire": null,
    "commentaire": "Ball (ankle) has been ruled out for Friday's game against the Grizzlies. The guard was previously questionable after spraining his left ankle during Wednesday's win over Oklahoma City.",
-   "date": "2026-11-27"
+   "date": "2026-11-28"
   },
   "donte divincenzo": {
    "nom": "Donte DiVincenzo",
@@ -595,15 +604,6 @@
    "commentaire": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
    "date": "2026-10-31"
   },
-  "colin castleton": {
-   "nom": "Colin Castleton",
-   "statut": "Out",
-   "blessure": "Leg Calf",
-   "retour_espn": "2026-11-29",
-   "retour_commentaire": null,
-   "commentaire": "Castleton totaled five points (2-4 FG, 1-1 3Pt) and four rebounds in seven minutes during Tuesday's 132-116 preseason win over the Cavaliers.",
-   "date": "2026-11-28"
-  },
   "kevin porter": {
    "nom": "Kevin Porter Jr.",
    "statut": "Out",
@@ -664,7 +664,16 @@
    "blessure": "Right Leg Foot",
    "retour_espn": "2026-12-01",
    "retour_commentaire": null,
-   "commentaire": "Embiid has been ruled out for Saturday's game against the Rockets due to right foot plantar fasciitis management, Kris Rhim of ESPN.com reports.",
+   "commentaire": "Embiid (foot) chipped in 14 points (5-14 FG, 1-3 3Pt, 3-4 FT), 11 rebounds, three assists and three steals in 28 minutes during Friday's 111-87 victory over the Pacers.",
+   "date": "2026-11-28"
+  },
+  "dean wade": {
+   "nom": "Dean Wade",
+   "statut": "Day-To-Day",
+   "blessure": "Leg Hamstring",
+   "retour_espn": "2026-11-28",
+   "retour_commentaire": null,
+   "commentaire": "Wade (hamstring) is out for Friday's game against the Pacers, Austin Krell of Vertical 76 reports.",
    "date": "2026-11-28"
   },
   "lebron james": {
@@ -675,15 +684,6 @@
    "retour_commentaire": null,
    "commentaire": "James (back injury management) won't be available for Saturday's game against the Rockets, according to Kris Rhim of ESPN.",
    "date": "2026-11-28"
-  },
-  "dean wade": {
-   "nom": "Dean Wade",
-   "statut": "Out",
-   "blessure": "Leg Hamstring",
-   "retour_espn": "2026-11-28",
-   "retour_commentaire": null,
-   "commentaire": "Wade (hamstring) is out for Friday's game against the Pacers, Austin Krell of Vertical 76 reports.",
-   "date": "2026-11-27"
   },
   "jaylen brown": {
    "nom": "Jaylen Brown",
@@ -714,12 +714,12 @@
   },
   "damian lillard": {
    "nom": "Damian Lillard",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Right Leg Calf",
    "retour_espn": "2026-11-29",
    "retour_commentaire": null,
    "commentaire": "Lillard (calf) has been ruled out for Friday's game against the Warriors. The veteran guard is dealing with right calf tightness and soreness.",
-   "date": "2026-11-27"
+   "date": "2026-11-28"
   },
   "chris youngblood": {
    "nom": "Chris Youngblood",
@@ -804,7 +804,7 @@
   },
   "ja kobe walter": {
    "nom": "Ja'Kobe Walter",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Right Leg Quadriceps",
    "retour_espn": "2026-11-29",
    "retour_commentaire": null,
@@ -820,15 +820,6 @@
    "commentaire": "Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, Marc J. Spears of ESPN.com reports.",
    "date": "2026-11-24"
   },
-  "nate bittle": {
-   "nom": "Nate Bittle",
-   "statut": "Out",
-   "blessure": "Right Leg Foot",
-   "retour_espn": "2026-11-27",
-   "retour_commentaire": null,
-   "commentaire": "Bittle (foot) has been ruled out for Monday's game against the Bucks, Blake Murphy of Sportsnet.ca reports.",
-   "date": "2026-11-22"
-  },
   "rj barrett": {
    "nom": "RJ Barrett",
    "statut": "Out",
@@ -840,7 +831,7 @@
   },
   "mo bamba": {
    "nom": "Mo Bamba",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Other Illness",
    "retour_espn": "2026-11-29",
    "retour_commentaire": null,

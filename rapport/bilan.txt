@@ -38,9 +38,9 @@ BILAN DES GAMEDAYS JOUÉS
   TITULAIRE V.Edgecombe (PHI)            33 min        réel  39.0 | projeté  30.7
   TITULAIRE J.Williams (OKC)             15 min        réel  16.0 | projeté  16.5
   TITULAIRE D.Wolf (BKN)                 pas de match  réel   0.0 | projeté   0.0
-  TITULAIRE C.Wilson (CHI)               pas de match  réel   0.0 | projeté   0.0
+  TITULAIRE C.Wilson (CHI)                0 min        réel   0.0 | projeté   0.0
   banc      N.Traore (BKN)               pas de match  réel   0.0 | projeté   0.0
-  banc      B.Burries (MIL)              pas de match  réel   0.0 | projeté   0.0
+  banc      B.Burries (MIL)               0 min        réel   0.0 | projeté   0.0
   banc      D.Acuff Jr. (SAC)            pas de match  réel   0.0 | projeté   0.0
   banc      V.Wembanyama (SAS)           pas de match  réel   0.0 | projeté   0.0
   banc      J.Walsh (BOS)                pas de match  réel   0.0 | projeté   0.0
@@ -49,17 +49,17 @@ BILAN DES GAMEDAYS JOUÉS
 
 --- Gameweek 1 - Day 4 : moyenne des joueurs 153.9 | meilleur 349.0
   Ton score : 185.0 | banc : 8.0 | rang : 10175 | transferts : 1 (coût 0)
-  TITULAIRE B.Burries (MIL)               8 min        réel  13.0 | projeté  18.3
+  TITULAIRE B.Burries (MIL)              pas de match  réel  13.0 | projeté   0.0
   TITULAIRE D.Acuff Jr. (SAC)            36 min        réel  43.0 | projeté  31.6
   TITULAIRE T.Jerome (MEM)               31 min        réel  43.0 | projeté  41.8
   TITULAIRE V.Wembanyama (SAS)           31 min        réel  48.0 | projeté  51.0
-  TITULAIRE C.Wilson (CHI)               33 min        réel  38.0 | projeté  33.3
+  TITULAIRE C.Wilson (CHI)               pas de match  réel  38.0 | projeté   0.0
   banc      N.Traore (BKN)               pas de match  réel   0.0 | projeté   0.0
   banc      J.Walsh (BOS)                20 min        réel   8.0 | projeté  12.9
   banc      V.Edgecombe (PHI)            pas de match  réel   0.0 | projeté   0.0
   banc      J.Williams (OKC)             pas de match  réel   0.0 | projeté   0.0
   banc      D.Wolf (BKN)                 pas de match  réel   0.0 | projeté   0.0
-  → Titulaires : 185.0 pts réels pour 176.0 projetés (+9.0) [projection du modèle].
+  → Titulaires : 185.0 pts réels pour 124.4 projetés (+60.6) [projection du modèle].
   → Meilleur cinq possible après coup : 185.0 pts (hors capitaine), soit 0.0 pts laissés sur le banc.
 
 --- Gameweek 1 - Day 5 : moyenne des joueurs 136.4 | meilleur 363.0
@@ -564,26 +564,26 @@ BILAN DES GAMEDAYS JOUÉS
 ======================================================================
 QUALITÉ DES PROJECTIONS (toute la ligue, joueurs projetés ≥ 20 pts)
 ======================================================================
-Matchs joués : 3615 | biais moyen (réel − projeté) : -2.8 pts | erreur moyenne : 9.6 pts
+Matchs joués : 3602 | biais moyen (réel − projeté) : -2.8 pts | erreur moyenne : 9.6 pts
 Corrélation projeté/réel : 0.64
 Minutes moyennes : 26.4
 Par prix :
-  10-15 M$               1856 matchs | 0 min : 427 | biais  -2.8 | réel/projeté 0.92 | minutes 29.1
-  7-10 M$                1956 matchs | 0 min : 411 | biais  -2.4 | réel/projeté 0.91 | minutes 23.2
+  10-15 M$               1856 matchs | 0 min : 433 | biais  -2.8 | réel/projeté 0.92 | minutes 29.1
+  7-10 M$                1956 matchs | 0 min : 417 | biais  -2.4 | réel/projeté 0.91 | minutes 23.2
   < 7 M$                 320 matchs | 0 min : 114 | biais  -5.4 | réel/projeté 0.76 | minutes 17.8
-  ≥ 15 M$                526 matchs | 0 min : 91 | biais  -3.1 | réel/projeté 0.94 | minutes 32.9
+  ≥ 15 M$                526 matchs | 0 min : 92 | biais  -3.0 | réel/projeté 0.94 | minutes 32.9
 Par rang dans la hiérarchie ESPN (1 = titulaire) :
-  rang 1                 2491 matchs | 0 min : 254 | biais  -1.2 | réel/projeté 0.97 | minutes 29.9
-  rang 2                 1179 matchs | 0 min : 150 | biais  -4.9 | réel/projeté 0.81 | minutes 20.7
+  rang 1                 2491 matchs | 0 min : 263 | biais  -1.2 | réel/projeté 0.97 | minutes 29.9
+  rang 2                 1179 matchs | 0 min : 153 | biais  -4.9 | réel/projeté 0.81 | minutes 20.7
   rang 3                 152 matchs | 0 min : 65 | biais  -7.6 | réel/projeté 0.66 | minutes 13.9
   rang 4                  20 matchs | 0 min : 11 | biais -10.0 | réel/projeté 0.77 | minutes 30.9
   rang 5                 117 matchs | 0 min : 82 | biais  -3.8 | réel/projeté 0.88 | minutes 24.3
   rang 6                 356 matchs | 0 min : 242 | biais  -5.7 | réel/projeté 0.82 | minutes 23.1
   rang 7                 133 matchs | 0 min : 109 | biais  -3.7 | réel/projeté 0.90 | minutes 21.8
-  rang 8                  94 matchs | 0 min : 65 | biais  -6.7 | réel/projeté 0.80 | minutes 25.0
+  rang 8                  94 matchs | 0 min : 66 | biais  -7.0 | réel/projeté 0.79 | minutes 24.7
   rang 9                  39 matchs | 0 min : 24 | biais -10.8 | réel/projeté 0.61 | minutes 17.8
   rang inconnu            77 matchs | 0 min : 41 | biais -10.5 | réel/projeté 0.64 | minutes 20.5
-Projetés ≥ 20 pts mais 0 minute (absents / pas utilisés) : 1043 sur 4658
+Projetés ≥ 20 pts mais 0 minute (absents / pas utilisés) : 1056 sur 4658
   - L.Doncic (LAL) (event 9) : projeté 65.5, statut actuel a, news : -
   - L.Doncic (LAL) (event 19) : projeté 65.5, statut actuel a, news : -
   - G.Antetokounmpo (MIA) (event 33) : projeté 60.2, statut actuel a, news : -
@@ -627,14 +627,14 @@ CALIBRATION DU MODÈLE (points réels / points attendus, par rang)
   rang 3+  : 2766 joueurs-matchs | réel   14599 / attendu   12345 = 1.18 → facteur appliqué 1.150
   rang ?   :  589 joueurs-matchs | réel    1646 / attendu    2644 = 0.62 → facteur appliqué 0.750
 Erreur restante du modèle par tranche de prix (après la calibration par rang) :
-  10-15 M$  : 1424 joueurs-matchs | réel   44184 / attendu   42882 = 1.03 → facteur appliqué 1.030
-  7-10 M$   : 1896 joueurs-matchs | réel   39057 / attendu   37786 = 1.03 → facteur appliqué 1.033
-  < 7 M$    : 4138 joueurs-matchs | réel   28926 / attendu   28017 = 1.03 → facteur appliqué 1.032
+  10-15 M$  : 1424 joueurs-matchs | réel   44184 / attendu   42877 = 1.03 → facteur appliqué 1.030
+  7-10 M$   : 1896 joueurs-matchs | réel   39057 / attendu   37759 = 1.03 → facteur appliqué 1.034
+  < 7 M$    : 4138 joueurs-matchs | réel   28926 / attendu   28004 = 1.03 → facteur appliqué 1.032
   ≥ 15 M$   :  448 joueurs-matchs | réel   20327 / attendu   19398 = 1.05 → facteur appliqué 1.047
 
 Vérification du barème (points du jeu vs formule des projections) :
   Statistiques fournies par le jeu : ['assists', 'blocks', 'can_auto_sub_in', 'can_auto_sub_out', 'in_dreamteam', 'minutes', 'played', 'points_scored', 'rebounds', 'steals', 'total_points']
-  Écart moyen jeu − formule : +0.40 pts (sur 6260 matchs) ; écart absolu moyen 0.88
+  Écart moyen jeu − formule : +0.39 pts (sur 6240 matchs) ; écart absolu moyen 0.88
   Rapport points du jeu / formule (médiane) : 10.11
 
 ======================================================================
@@ -650,11 +650,11 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       A.Newell (ATL) : Toe expected back 2027-03-17
       C.McCollum (ATL) : Calf expected back 2026-12-19
       N.Traore (BKN) : Hamstring expected back 2027-01-27
-  statut i | chances ce Gameday 25 | prochain 25 : 37 joueurs
+  statut i | chances ce Gameday 25 | prochain 25 : 35 joueurs
       J.Landale (ATL) : Hip expected back 2026-11-29
       M.Robinson (BOS) : Illness expected back 2026-11-29
-      R.Kalkbrenner (CHA) : Hip expected back 2026-11-28
       G.Allen (CHA) : Concussion expected back 2026-11-28
+      D.Schröder (CHA) : Hamstring expected back 2026-12-12
   statut u | chances ce Gameday 0 | prochain 0 : 15 joueurs
       K.Gilbert (ATL) : Knee expected back 2027-01-01
       H.Veesaar (ATL) : Knee expected back 2027-07-01
@@ -665,27 +665,28 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut i | chances ce Gameday 75 | prochain 25 : 5 joueurs
+  statut i | chances ce Gameday 75 | prochain 25 : 6 joueurs
+      M.Wagner (BKN) : Knee expected back 2026-11-30
       K.Irving (DAL) : Knee expected back 2026-11-30
+      S.Adams (HOU) : Knee expected back 2026-11-30
       I.Stewart (MEM) : Hip expected back 2026-11-29
-      C.Castleton (ORL) : Calf expected back 2026-11-29
-      J.Embiid (PHI) : Foot expected back 2026-12-01
-  statut d | chances ce Gameday 75 | prochain 75 : 4 joueurs
-      N.Essengue (CHI) : Thumb expected back 2026-11-28
-      S.Adams (HOU) : Knee expected back 2026-11-28
-      J.Reese (NOP) : Knee expected back 2026-12-01
-      A.Black (ORL) : Back expected back 2026-11-28
   statut i | chances ce Gameday 100 | prochain 25 : 4 joueurs
       G.Santos (GSW) : Knee expected back 2026-11-29
       Y.Niederhäuser (LAC) : Toe expected back 2026-11-29
       L.James (PHI) : Back expected back 2026-12-01
       J.Walter (TOR) : Quadriceps expected back 2026-11-29
-  statut i | chances ce Gameday 75 | prochain 75 : 3 joueurs
-      M.Wagner (BKN) : Knee expected back 2026-11-28
+  statut d | chances ce Gameday 75 | prochain 75 : 3 joueurs
+      N.Essengue (CHI) : Thumb expected back 2026-11-28
+      J.Reese (NOP) : Knee expected back 2026-12-01
+      A.Black (ORL) : Back expected back 2026-11-28
+  statut d | chances ce Gameday 100 | prochain 75 : 2 joueurs
+      J.Giddey (CHI) : Ankle expected back 2026-11-28
+      C.Martin (DAL) : Ankle expected back 2026-11-30
+  statut i | chances ce Gameday 75 | prochain 75 : 2 joueurs
       T.McConnell (IND) : Hamstring expected back 2026-11-28
       K.Jakučionis (MIL) : Ankle expected back 2026-11-28
-  statut d | chances ce Gameday 100 | prochain 75 : 1 joueurs
-      C.Martin (DAL) : Ankle expected back 2026-11-30
+  statut d | chances ce Gameday None | prochain 75 : 1 joueurs
+      M.Ajayi (CHA) : Lower Leg expected back 2026-11-28
   statut d | chances ce Gameday 0 | prochain 0 : 1 joueurs
       J.Grant (MEM) : Calf expected back 2026-12-12
   statut i | chances ce Gameday 100 | prochain 75 : 1 joueurs
