@@ -1,4 +1,4 @@
-Calcul lancé le 28/11/2026 à 21:34:46
+Calcul lancé le 28/11/2026 à 21:45:33
 ----------------------------------------
 Récupération des données…
 Optimisation (jusqu'à deux minutes)…
@@ -7,7 +7,6 @@ Optimisation (jusqu'à deux minutes)…
 === Gameweek 6 — prochaine deadline : Gameweek 6 - Day 5 le sam. 28/11 22h30 (heure de Paris) ===
 Équipe lue depuis : my-team (connecté, à jour en direct) | Banque : 0.1 M$ | Transferts gratuits restants : 0 | Capitaine dispo : non
 
-Changements depuis le calcul de 20h03 : titulaires modifiés. Raison probable : Q.Jackson : Personal expected back 2026-12-01.
 ⭐ All-Star (si c'est bien « budget illimité pour un Gameday, puis retour à ton équipe ») : gain par soir GW6 Day 5 (10 équipes) +127 | GW6 Day 6 (20 équipes) +36. Meilleur soir : GW6 Day 5, 231 pts attendus au lieu de 103, avec F.Wagner, A.Sengun, S.Gilgeous-Alexander, T.Young, T.Maxey.
 🏆 Ligue First Team : 94e sur 647 (+12 depuis le 27/11), 1 pts du rang juste devant, 1045 pts du 1er · devant toi, 82 sur 93 ont déjà joué leur wildcard et 46 leur All-Star · tes joueurs chez les 93 équipes devant toi : D.Acuff Jr. 88, Y.Lendeborg 84, V.Wembanyama 71, F.Wagner 66, A.Dosunmu 15, Q.Jackson 13, T.da Silva 12, A.Mitchell 11, D.Avdija 9, N.Traore 1
 📅 Jours creux du plan conseillé — semaine suivante : Day 1 1 vide(s), Day 4 2 vide(s), Day 5 4 vide(s), Day 6 3 vide(s) | semaine d'après (Gameweek 8, sans transfert) : 19 matchs pour ton effectif, 9 place(s) vide(s) ; joueurs dispo par jour : 2-0-7-6-4
@@ -59,4 +58,4 @@ Sources : joueurs = en ligne, calendrier (fantasy) = en ligne, calendrier (NBA) 
 
 Rapport enregistré : /home/runner/work/assistant-nba-fantasy/assistant-nba-fantasy/rapport.html
 ----------------------------------------
-Terminé le 28/11/2026 à 21:34:57 (code de sortie : 0)
+Terminé le 28/11/2026 à 21:45:36 (code de sortie : 0)
