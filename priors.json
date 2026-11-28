@@ -11323,7 +11323,7 @@
 "presence": 0.78,
 "age": 32,
 "min_proj": 23.1,
-"rang_poste": 7,
+"rang_poste": 4,
 "poste_espn": "C",
 "devant": [
 "Jaxson Hayes",
@@ -11923,6 +11923,6 @@
 "_source": "saison régulière 2025-26 (ESPN), mis à jour le 20/10/2026"
 },
 "roles": {
-"_source": "ESPN (hiérarchie + présaison), mis à jour le 28/11/2026"
+"_source": "ESPN (hiérarchie + présaison), mis à jour le 29/11/2026"
 }
 }
