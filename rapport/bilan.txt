@@ -642,10 +642,10 @@ CALIBRATION DU MODÈLE (points réels / points attendus, par rang)
   rang 3+  : 2819 joueurs-matchs | réel   14932 / attendu   12552 = 1.19 → facteur appliqué 1.150
   rang ?   :  599 joueurs-matchs | réel    1690 / attendu    2699 = 0.63 → facteur appliqué 0.750
 Erreur restante du modèle par tranche de prix (après la calibration par rang) :
-  10-15 M$  : 1445 joueurs-matchs | réel   44844 / attendu   43530 = 1.03 → facteur appliqué 1.030
-  7-10 M$   : 1930 joueurs-matchs | réel   39932 / attendu   38400 = 1.04 → facteur appliqué 1.039
-  < 7 M$    : 4216 joueurs-matchs | réel   29563 / attendu   28511 = 1.04 → facteur appliqué 1.036
-  ≥ 15 M$   :  455 joueurs-matchs | réel   20508 / attendu   19671 = 1.04 → facteur appliqué 1.042
+  10-15 M$  : 1445 joueurs-matchs | réel   44844 / attendu   43515 = 1.03 → facteur appliqué 1.030
+  7-10 M$   : 1930 joueurs-matchs | réel   39932 / attendu   38425 = 1.04 → facteur appliqué 1.039
+  < 7 M$    : 4216 joueurs-matchs | réel   29563 / attendu   28526 = 1.04 → facteur appliqué 1.036
+  ≥ 15 M$   :  455 joueurs-matchs | réel   20508 / attendu   19660 = 1.04 → facteur appliqué 1.042
 
 Vérification du barème (points du jeu vs formule des projections) :
   Statistiques fournies par le jeu : ['assists', 'blocks', 'can_auto_sub_in', 'can_auto_sub_out', 'in_dreamteam', 'minutes', 'played', 'points_scored', 'rebounds', 'steals', 'total_points']
@@ -665,7 +665,7 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
-  statut i | chances ce Gameday 0 | prochain 0 : 40 joueurs
+  statut i | chances ce Gameday 0 | prochain 0 : 39 joueurs
       M.Gueye (ATL) : Foot expected back 2026-12-12
       A.Newell (ATL) : Toe expected back 2027-03-17
       C.McCollum (ATL) : Calf expected back 2026-12-19
@@ -682,19 +682,23 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       J.Poulakidas (DAL) : -
   statut d | chances ce Gameday 100 | prochain 75 : 8 joueurs
       M.Diabate (CHA) : Illness expected back 2026-11-30
-      Z.Edey (MEM) : Ankle expected back 2026-11-29
       M.Turner (MIL) : Leg expected back 2026-11-30
       R.Gobert (MIN) : Foot expected back 2026-11-29
+      R.Zikarsky (MIN) : Ankle expected back 2026-12-04
   statut d | chances ce Gameday 75 | prochain 75 : 3 joueurs
       M.Ajayi (CHA) : Lower Leg expected back 2026-11-28
       C.Martin (DAL) : Ankle expected back 2026-11-30
       J.Reese (NOP) : Knee expected back 2026-12-01
   statut i | chances ce Gameday 75 | prochain 25 : 1 joueurs
       J.Giddey (CHI) : Ankle expected back 2026-12-01
+  statut i | chances ce Gameday 0 | prochain 25 : 1 joueurs
+      E.Mobley (CLE) : Toe expected back 2026-12-01
   statut i | chances ce Gameday 25 | prochain 0 : 1 joueurs
       N.Tomlin (CLE) : Back expected back 2026-12-15
   statut i | chances ce Gameday 100 | prochain 0 : 1 joueurs
       J.Furphy (IND) : Knee expected back 2026-12-13
+  statut i | chances ce Gameday 100 | prochain 25 : 1 joueurs
+      Z.Edey (MEM) : Ankle expected back 2026-12-01
   statut d | chances ce Gameday 0 | prochain 0 : 1 joueurs
       J.Grant (MEM) : Calf expected back 2026-12-12
   statut d | chances ce Gameday 0 | prochain 75 : 1 joueurs
