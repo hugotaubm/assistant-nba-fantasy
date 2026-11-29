@@ -5961,12 +5961,12 @@
 "age": 19,
 "b2b_n": 0,
 "min_proj": 31.7,
-"rang_poste": 6,
-"poste_espn": "C",
+"rang_poste": 7,
+"poste_espn": "PF",
 "devant": [
-"Zach Edey",
-"Isaiah Stewart",
-"Quinten Post"
+"Kris Murray",
+"Olivier-Maxence Prosper",
+"Taylor Hendricks"
 ],
 "presaison_matchs": 4,
 "presaison_min": 20.2
@@ -11923,6 +11923,6 @@
 "_source": "saison régulière 2025-26 (ESPN), mis à jour le 20/10/2026"
 },
 "roles": {
-"_source": "ESPN (hiérarchie + présaison), mis à jour le 29/11/2026"
+"_source": "ESPN (hiérarchie + présaison), mis à jour le 30/11/2026"
 }
 }
