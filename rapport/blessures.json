@@ -1,5 +1,5 @@
 {
- "lu": "2026-11-29T17:39:32.381051+00:00",
+ "lu": "2026-11-29T19:12:07.986683+00:00",
  "joueurs": {
   "jock landale": {
    "nom": "Jock Landale",
@@ -82,15 +82,6 @@
    "commentaire": "Diabate (illness) did not play in Saturday's 118-116 loss to Brooklyn.",
    "date": "2026-11-29"
   },
-  "michael ajayi": {
-   "nom": "Michael Ajayi",
-   "statut": "Day-To-Day",
-   "blessure": "Left Leg Lower Leg",
-   "retour_espn": "2026-11-28",
-   "retour_commentaire": null,
-   "commentaire": "Charlotte transferred Ajayi to the G League on Tuesday.",
-   "date": "2026-11-28"
-  },
   "dennis schroder": {
    "nom": "Dennis Schroder",
    "statut": "Out",
@@ -154,23 +145,23 @@
    "commentaire": "Mobley will receive treatment and participate in rehab after the team confirmed a diagnosis of a right great toe sprain, and he'll be re-evaluated in the next 7-to-10 days.",
    "date": "2026-11-16"
   },
-  "kyrie irving": {
-   "nom": "Kyrie Irving",
-   "statut": "Day-To-Day",
-   "blessure": "Left Leg Knee",
-   "retour_espn": "2026-11-30",
-   "retour_commentaire": null,
-   "commentaire": "Irving (knee) has been ruled out for Friday's game against the Suns, Noah Weber of TheSmokingCuban.com reports.",
-   "date": "2026-11-29"
-  },
   "caleb martin": {
    "nom": "Caleb Martin",
    "statut": "Day-To-Day",
    "blessure": "Left Leg Ankle",
    "retour_espn": "2026-11-30",
    "retour_commentaire": null,
-   "commentaire": "Martin didn't return for the second half of Friday's win over the Suns due to a left ankle sprain, Grant Afseth of DallasHoopsJournal.com reports.",
-   "date": "2026-11-28"
+   "commentaire": "Head coach Dusty May said Martin (ankle) is day-to-day, leaving his status for Monday's game against the Celtics up in the air, Brad Townsend of The Dallas Morning News of The Dallas Morning News reports.",
+   "date": "2026-11-29"
+  },
+  "kyrie irving": {
+   "nom": "Kyrie Irving",
+   "statut": "Day-To-Day",
+   "blessure": "Left Leg Knee",
+   "retour_espn": "2026-11-30",
+   "retour_commentaire": null,
+   "commentaire": "Head coach Dusty May said he expects Irving (knee) to play in Monday's game against the Celtics, Brad Townsend of The Dallas Morning News reports.",
+   "date": "2026-11-29"
   },
   "tobi lawal": {
    "nom": "Tobi Lawal",
@@ -208,6 +199,15 @@
    "commentaire": "Biberovic (heel) is out for Friday's game against the Suns.",
    "date": "2026-11-26"
   },
+  "duncan robinson": {
+   "nom": "Duncan Robinson",
+   "statut": "Out",
+   "blessure": "Left Leg Quadriceps",
+   "retour_espn": "2026-11-30",
+   "retour_commentaire": null,
+   "commentaire": "Robinson (quadriceps) has been ruled out for Sunday's game against the Magic.",
+   "date": "2026-11-29"
+  },
   "jalen duren": {
    "nom": "Jalen Duren",
    "statut": "Out",
@@ -215,15 +215,6 @@
    "retour_espn": "2026-11-30",
    "retour_commentaire": null,
    "commentaire": "Detroit recalled Duren (hamstring) from the G League's Motor City Cruise on Saturday.",
-   "date": "2026-11-29"
-  },
-  "duncan robinson": {
-   "nom": "Duncan Robinson",
-   "statut": "Out",
-   "blessure": "Left Leg Quadriceps",
-   "retour_espn": "2026-11-29",
-   "retour_commentaire": null,
-   "commentaire": "Robinson (quadriceps) is listed as doubtful for Sunday's game against Orlando.",
    "date": "2026-11-29"
   },
   "cade cunningham": {
@@ -518,7 +509,7 @@
    "nom": "Jaylen Clark",
    "statut": "Out",
    "blessure": "Right Leg Hamstring",
-   "retour_espn": "2026-11-29",
+   "retour_espn": "2026-12-10",
    "retour_commentaire": "2026-11-29",
    "commentaire": "Clark (hamstring) has been ruled out for the next two weeks.",
    "date": "2026-11-15"
@@ -559,6 +550,24 @@
    "commentaire": "Murray (ankle) is out for Friday's game against Memphis.",
    "date": "2026-11-13"
   },
+  "jordan clarkson": {
+   "nom": "Jordan Clarkson",
+   "statut": "Out",
+   "blessure": "Right Leg Foot",
+   "retour_espn": "2026-11-29",
+   "retour_commentaire": null,
+   "commentaire": "Clarkson (foot) is probable to play Sunday's game against the Hawks.",
+   "date": "2026-11-29"
+  },
+  "miles mcbride": {
+   "nom": "Miles McBride",
+   "statut": "Out",
+   "blessure": "Left Groin Groin",
+   "retour_espn": "2026-11-29",
+   "retour_commentaire": null,
+   "commentaire": "McBride (groin) has been upgraded to probable for Sunday's game against the Hawks.",
+   "date": "2026-11-29"
+  },
   "og anunoby": {
    "nom": "OG Anunoby",
    "statut": "Out",
@@ -577,15 +586,6 @@
    "commentaire": "Drummond (concussion) has been ruled out for Sunday's game against the Hawks.",
    "date": "2026-11-28"
   },
-  "jordan clarkson": {
-   "nom": "Jordan Clarkson",
-   "statut": "Out",
-   "blessure": "Right Leg Foot",
-   "retour_espn": "2026-11-29",
-   "retour_commentaire": null,
-   "commentaire": "Clarkson (foot) is questionable for Sunday's game versus Atlanta.",
-   "date": "2026-11-28"
-  },
   "josh hart": {
    "nom": "Josh Hart",
    "statut": "Day-To-Day",
@@ -593,15 +593,6 @@
    "retour_espn": "2026-11-29",
    "retour_commentaire": null,
    "commentaire": "Hart (calf) is questionable for Sunday's game against the Hawks.",
-   "date": "2026-11-28"
-  },
-  "miles mcbride": {
-   "nom": "Miles McBride",
-   "statut": "Out",
-   "blessure": "Left Groin Groin",
-   "retour_espn": "2026-11-29",
-   "retour_commentaire": null,
-   "commentaire": "McBride (groin) is questionable for Sunday's game against the Hawks.",
    "date": "2026-11-28"
   },
   "jaylin williams": {
@@ -667,13 +658,49 @@
    "commentaire": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
    "date": "2026-10-31"
   },
+  "paolo banchero": {
+   "nom": "Paolo Banchero",
+   "statut": "Out",
+   "blessure": "Right Leg Ankle",
+   "retour_espn": "2026-12-06",
+   "retour_commentaire": "2027-01-10",
+   "commentaire": "Banchero (ankle) has been participating in on-court work and remains \"right on schedule,\" Jason Beede of the Orlando Sentinel reports.",
+   "date": "2026-11-29"
+  },
+  "izaiyah nelson": {
+   "nom": "Izaiyah Nelson",
+   "statut": "Out",
+   "blessure": "Left Leg Ankle",
+   "retour_espn": "2026-12-06",
+   "retour_commentaire": null,
+   "commentaire": "Nelson (ankle) remains on the inactive list for Sunday's game against the Pistons.",
+   "date": "2026-11-29"
+  },
+  "jonathan isaac": {
+   "nom": "Jonathan Isaac",
+   "statut": "Out",
+   "blessure": "Left Leg Knee",
+   "retour_espn": "2026-12-06",
+   "retour_commentaire": null,
+   "commentaire": "Isaac (knee) has been ruled out for Sunday's game against the Pistons.",
+   "date": "2026-11-29"
+  },
+  "noah penda": {
+   "nom": "Noah Penda",
+   "statut": "Out",
+   "blessure": "Right Leg Hamstring",
+   "retour_espn": "2026-12-06",
+   "retour_commentaire": null,
+   "commentaire": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
+   "date": "2026-11-29"
+  },
   "kevin porter": {
    "nom": "Kevin Porter Jr.",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Not Injury Related",
-   "retour_espn": "2026-11-29",
+   "retour_espn": "2026-12-02",
    "retour_commentaire": null,
-   "commentaire": "Porter won't play Saturday against the Wizards as he's still in the process of getting up to speed on his conditioning.",
+   "commentaire": "Porter won't play Sunday against the Pistons as he continues his return to competition conditioning.",
    "date": "2026-11-29"
   },
   "anthony black": {
@@ -682,44 +709,8 @@
    "blessure": "Torso Back",
    "retour_espn": "2026-11-29",
    "retour_commentaire": null,
-   "commentaire": "Black (back soreness) has been ruled out for Saturday's game at Washington, Jason Beede of the Orlando Sentinel reports.",
+   "commentaire": "Black (back soreness) is questionable to play Sunday's game against the Pistons.",
    "date": "2026-11-29"
-  },
-  "jonathan isaac": {
-   "nom": "Jonathan Isaac",
-   "statut": "Out",
-   "blessure": "Left Leg Knee",
-   "retour_espn": "2026-11-29",
-   "retour_commentaire": null,
-   "commentaire": "Isaac (knee) is out for Sunday's game against the Wizards.",
-   "date": "2026-11-21"
-  },
-  "izaiyah nelson": {
-   "nom": "Izaiyah Nelson",
-   "statut": "Out",
-   "blessure": "Left Leg Ankle",
-   "retour_espn": "2026-11-29",
-   "retour_commentaire": null,
-   "commentaire": "Head coach Sean Sweeney said Wednesday that Nelson (ankle) has been doing \"some on-court stuff,\" though Sweeney added that the work has been \"minimal,\" Jason Beede of the Orlando Sentinel reports.",
-   "date": "2026-11-18"
-  },
-  "noah penda": {
-   "nom": "Noah Penda",
-   "statut": "Out",
-   "blessure": "Right Leg Hamstring",
-   "retour_espn": "2026-11-29",
-   "retour_commentaire": null,
-   "commentaire": "Penda (hamstring) is making progress but remains without a timetable to return to game action, Jason Beede of the Orlando Sentinel reports.",
-   "date": "2026-11-14"
-  },
-  "paolo banchero": {
-   "nom": "Paolo Banchero",
-   "statut": "Out",
-   "blessure": "Right Leg Ankle",
-   "retour_espn": "2026-11-29",
-   "retour_commentaire": "2026-12-05",
-   "commentaire": "Banchero is expected to be sidelined for the next four-to-six weeks due to a right high-ankle sprain, Shams Charania of ESPN reports.",
-   "date": "2026-10-24"
   },
   "dean wade": {
    "nom": "Dean Wade",

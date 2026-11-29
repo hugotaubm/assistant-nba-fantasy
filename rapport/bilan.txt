@@ -685,8 +685,7 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Turner (MIL) : Leg expected back 2026-11-30
       R.Gobert (MIN) : Foot expected back 2026-11-29
       R.Zikarsky (MIN) : Ankle expected back 2026-12-04
-  statut d | chances ce Gameday 75 | prochain 75 : 3 joueurs
-      M.Ajayi (CHA) : Lower Leg expected back 2026-11-28
+  statut d | chances ce Gameday 75 | prochain 75 : 2 joueurs
       C.Martin (DAL) : Ankle expected back 2026-11-30
       J.Reese (NOP) : Knee expected back 2026-12-01
   statut i | chances ce Gameday 75 | prochain 25 : 1 joueurs
