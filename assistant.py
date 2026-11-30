@@ -804,10 +804,12 @@ def optimiser(joueurs, equipe, banque, prix_vente, gratuits, cap_dispo, jours, j
         for eq, evs in joue.items():
             nb_suiv[eq] = sum(1 for ev in evs if gw_suiv["start_event"] <= ev <= gw_suiv["stop_event"])
     # semaine suivante : seulement si son calendrier est complet
-    jours_suiv = gw_suiv.get("events", []) if (gw_suiv and sum(nb_suiv.values()) >= 60 and cfg["poids_futur"] > 0) else []
+    # semaine suivante : même avec un calendrier incomplet (matchs de NBA Cup pas encore fixés), on compte les
+    # soirs déjà connus plutôt que d'ignorer toute la semaine
+    jours_suiv = gw_suiv.get("events", []) if (gw_suiv and sum(nb_suiv.values()) >= 20 and cfg["poids_futur"] > 0) else []
     # semaine d'après : l'effectif de fin de semaine suivante y joue sans transfert (anticiper les calendriers)
     jours3 = [e for e in SEMAINE3[0] if e["id"] not in {x["id"] for x in jours_suiv}] if (jours_suiv and cfg["poids_semaine3"] > 0) else []
-    if sum(1 for evs in joue.values() for ev in evs if ev in {e["id"] for e in jours3}) < 60:
+    if sum(1 for evs in joue.values() for ev in evs if ev in {e["id"] for e in jours3}) < 20:
         jours3 = []   # calendrier de cette semaine-là pas encore complet
     tous = list(jours) + list(jours_suiv) + list(jours3)
     sem = [0] * len(jours) + [1] * len(jours_suiv) + [2] * len(jours3)
