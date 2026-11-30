@@ -106,6 +106,26 @@ def sonde():
         print(f"OPTIONS {chemin} : {code} | méthodes acceptées : {h.get('Allow') or h.get('allow') or h.get('Access-Control-Allow-Methods') or '?'}")
 
 
+def matchs_equipe():
+    """Adversaire de chaque joueur de l'équipe au prochain Gameday."""
+    import datetime as dt
+    boot = json.loads(urllib.request.urlopen(urllib.request.Request(API + "bootstrap-static/", headers=entetes()), timeout=60).read())
+    el = {e["id"]: e for e in boot["elements"]}
+    eqs = {t["id"]: t["short_name"] for t in boot["teams"]}
+    maintenant = dt.datetime.now(dt.timezone.utc)
+    ev = min((e for e in boot["events"] if dt.datetime.fromisoformat(e["deadline_time"].replace("Z", "+00:00")) > maintenant), key=lambda e: e["id"])
+    _, _, fx = appel("GET", f"fixtures/?event={ev['id']}")
+    adv = {}
+    for f in fx:
+        adv[f["team_h"]] = f"vs {eqs[f['team_a']]} (domicile)"
+        adv[f["team_a"]] = f"@ {eqs[f['team_h']]} (extérieur)"
+    _, mt = equipe_actuelle()
+    print(f"{ev['name']} :")
+    for p in sorted(mt["picks"], key=lambda p: p["position"]):
+        e = el[p["element"]]
+        print(f"  {'TIT ' if p['position'] <= 5 else 'banc'} {e['web_name']:<16} {eqs[e['team']]:<4} {adv.get(e['team'], 'ne joue pas')}")
+
+
 def equipe_actuelle():
     eid = config()["id_equipe"]
     code, _, mt = appel("GET", f"my-team/{eid}/")
@@ -432,6 +452,8 @@ if __name__ == "__main__":
         test_sauvegarde()
     elif mode == "titulaires":
         titulaires([int(x) for x in sys.argv[2].split(",")])
+    elif mode == "matchs":
+        matchs_equipe()
     elif mode == "allstar":
         allstar(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else None)
     elif mode == "auto_titulaires":

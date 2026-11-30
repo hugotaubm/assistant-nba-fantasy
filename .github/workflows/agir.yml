@@ -6,7 +6,7 @@ on:
       mode:
         description: "sonde (lecture seule), test_sauvegarde (équipe identique), wildcard (simulation, ou exécution avec le code)"
         type: choice
-        options: [sonde, test_sauvegarde, titulaires, transferts, capitaine, wildcard, analyse_forme, diag, compare, auto_titulaires, apercu_wildcard, allstar, calendrier]
+        options: [sonde, test_sauvegarde, titulaires, transferts, capitaine, wildcard, analyse_forme, diag, compare, auto_titulaires, apercu_wildcard, allstar, calendrier, matchs]
         default: sonde
       code:
         description: "wildcard : code affiché par la simulation (vide = simulation) ; titulaires : 5 id séparés par des virgules"
