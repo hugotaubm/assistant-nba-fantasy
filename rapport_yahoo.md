@@ -18,7 +18,8 @@ Chaque case : moyenne sur les **7 derniers jours · 15 derniers jours** (matchs 
 | Darryn Peterson | UTA | OK | – | 3 | 3 · 8 | 31.7 · 29.5 | .452 · .396 | .647 · .684 | 1.0 · 1.1 | 17.3 · 14.9 | 4.7 · 4.8 | 3.3 · 4.0 | 1.0 · 0.9 | 0.3 · 0.4 | 2.3 · 2.4 |
 | Landry Shamet | NYK | OK | – | 3 | 3 · 8 | 31.8 · 30.9 | .526 · .549 | 1.000 · 1.000 | 2.0 · 2.9 | 11.0 · 14.4 | 3.0 · 2.0 | 1.0 · 1.5 | 1.0 · 0.8 | 0.0 · 0.1 | 0.7 · 0.8 |
 | Ivica Zubac | IND | OK | – | 2 | 3 · 7 | 27.8 · 26.9 | .433 · .500 | .700 · .778 | 0.0 · 0.0 | 11.0 · 10.9 | 15.7 · 11.3 | 2.3 · 2.3 | 0.0 · 0.0 | 0.0 · 0.6 | 2.0 · 1.6 |
-| Isaac Okoro | CHI | OK | – | 2 | 3 · 7 | 27.4 · 30.0 | .529 · .460 | .571 · .733 | 1.3 · 2.0 | 8.7 · 10.1 | 3.0 · 3.7 | 1.3 · 1.9 | 0.3 · 1.1 | 0.3 · 0.3 | 0.7 · 0.7 |
+| Dillon Brooks | PHX | OK | – | 3 | 4 · 8 | 30.1 · 28.2 | .412 · .451 | .700 · .588 | 1.0 · 1.8 | 13.2 · 14.5 | 4.0 · 3.5 | 3.8 · 3.4 | 0.8 · 0.4 | 0.0 · 0.0 | 1.2 · 1.8 |
+| Tristan da Silva | ORL | OK | – | 2 | 3 · 7 | 29.7 · 28.3 | .471 · .524 | 1.000 · .857 | 4.3 · 3.4 | 15.7 · 13.7 | 3.7 · 3.3 | 1.7 · 1.4 | 0.3 · 0.6 | 0.3 · 0.1 | 1.0 · 0.9 |
 
 **Blessures / nouvelles**
 
@@ -26,4 +27,4 @@ Chaque case : moyenne sur les **7 derniers jours · 15 derniers jours** (matchs 
 - **Victor Wembanyama** : Back expected back 2026-12-02
 - **LeBron James** : Back expected back 2026-12-01
 
-_Mis à jour le 30/11/2026 21:49 (heure de Paris). Sources : NBA Fantasy (statuts), feuilles de match NBA via nba_api._
+_Mis à jour le 30/11/2026 22:46 (heure de Paris). Sources : NBA Fantasy (statuts), feuilles de match NBA via nba_api._
