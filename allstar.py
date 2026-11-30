@@ -42,17 +42,14 @@ for combo in sorted(itertools.combinations(top, 5), key=lambda c: -sum(val[q] fo
 combo, gardes = meilleur
 # remplaçants : au moins un joueur qui joue ce soir par poste sur le banc (remplacement automatique si un
 # titulaire ne joue pas) ; on remplace pour ce soir un remplaçant qui ne joue pas (l'équipe revient demain)
-for t in (1, 2):
-    if any(val[q] > 0 and po(q) == t for q in gardes):
-        continue
-    sortable = sorted((q for q in gardes if po(q) == t and val[q] <= 0), key=lambda q: joueurs[q]["proj"])
-    equipes = [eq_(q) for q in list(combo) + gardes]
-    for o in sortable:
-        dispo = [q for q in sorted(val, key=lambda q: -val[q]) if val[q] > 0 and po(q) == t and q not in combo
-                 and q not in gardes and (equipes.count(eq_(q)) - (1 if eq_(o) == eq_(q) else 0)) < 2]
-        if dispo:
-            gardes[gardes.index(o)] = dispo[0]
-            break
+# budget illimité : chaque remplaçant qui ne joue pas ce soir est remplacé par le meilleur joueur disponible
+# de son poste qui joue (l'équipe habituelle revient demain)
+for o in sorted((q for q in gardes if val[q] <= 0), key=lambda q: joueurs[q]["proj"]):
+    equipes = [eq_(q) for q in list(combo) + gardes if q != o]
+    dispo = [q for q in sorted(val, key=lambda q: -val[q]) if val[q] > 0 and po(q) == po(o) and q not in combo
+             and q not in gardes and equipes.count(eq_(q)) < 2]
+    if dispo:
+        gardes[gardes.index(o)] = dispo[0]
 sortants = [q for q in equipe if q not in combo and q not in gardes]
 entrants = [q for q in list(combo) + gardes if q not in equipe]
 paires = [(o, i) for t in (1, 2) for o, i in zip([q for q in sortants if po(q) == t], [q for q in entrants if po(q) == t])]
