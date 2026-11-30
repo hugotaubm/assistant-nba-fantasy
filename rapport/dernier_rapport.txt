@@ -1,56 +1,57 @@
-Calcul lancé le 30/11/2026 à 08:30:28
+Calcul lancé le 30/11/2026 à 08:33:57
 ----------------------------------------
 Récupération des données…
 Optimisation (jusqu'à deux minutes)…
-  (force des conseils : 14 s)
+  (force des conseils : 15 s)
 
 === Gameweek 7 — prochaine deadline : Gameweek 7 - Day 1 le mar. 01/12 00h30 (heure de Paris) ===
 Équipe lue depuis : my-team (connecté, à jour en direct) | Banque : 0.1 M$ | Transferts gratuits restants : 2 | Capitaine dispo : oui
 
 ⚠ À CORRIGER SUR LE SITE AVANT LA DEADLINE
   - Transfert à faire avant cette deadline : F.Wagner → K.George
-  - A.Dosunmu est titulaire mais MIN ne joue pas le Day 1
-  - A.Mitchell joue le Day 1 mais est sur ton banc (conseillé titulaire)
   - Active le capitaine le Day 1 sur V.Wembanyama
 
 Wildcard (indicatif) : une équipe refaite avant la prochaine deadline rapporterait +278 pts sur cette semaine et la suivante, avec 8 joueur(s) changé(s) (C.Flagg (DAL), A.Thompson (DET), K.George (WAS), D.Clingan (POR), A.Bailey (UTA), A.Wiggins (ATL), M.Thomas (CLE), S.Cissoko (POR)) → garde-la (seuil conseillé : +400 pts). Seuil du moment : +400 pts (il baisse jusqu'à +150 à la fin de la fenêtre, le dim. 07/02 20h30, car la wildcard est perdue si elle n'est pas jouée ; au début, le garder vaut cher en cas de série de blessures).
-⭐ All-Star (si c'est bien « budget illimité pour un Gameday, puis retour à ton équipe ») : gain par soir GW7 Day 1 (14 équipes) +36 | GW7 Day 2 (16 équipes) +88 | GW7 Day 3 (22 équipes) +92 | GW7 Day 4 (6 équipes) +134 | GW7 Day 5 (4 équipes) +178 | GW7 Day 6 (4 équipes) +143 | GW7 Day 7 (14 équipes) +99. Meilleur soir : GW7 Day 5, 241 pts attendus au lieu de 63, avec V.Wembanyama, C.Flagg, S.Castle, J.Johnson, D.Daniels.
-🏆 Ligue First Team : 85e sur 647 (+9 depuis le 28/11), 7 pts du rang juste devant, 947 pts du 1er · devant toi, 75 sur 84 ont déjà joué leur wildcard et 44 leur All-Star · tes joueurs chez les 84 équipes devant toi : D.Acuff Jr. 75, Y.Lendeborg 71, F.Wagner 65, V.Wembanyama 61, Q.Jackson 12, A.Mitchell 11, A.Dosunmu 11, T.da Silva 10, D.Avdija 8, N.Traore 1
+⭐ All-Star (si c'est bien « budget illimité pour un Gameday, puis retour à ton équipe ») : gain par soir GW7 Day 1 (14 équipes) +37 | GW7 Day 2 (16 équipes) +88 | GW7 Day 3 (22 équipes) +93 | GW7 Day 4 (6 équipes) +135 | GW7 Day 5 (4 équipes) +179 | GW7 Day 6 (4 équipes) +143 | GW7 Day 7 (14 équipes) +100. Meilleur soir : GW7 Day 5, 242 pts attendus au lieu de 63, avec V.Wembanyama, C.Flagg, S.Castle, J.Johnson, D.Daniels.
+🏆 Ligue First Team : 82e sur 647 (+3 depuis le 29/11), 24 pts du rang juste devant, 1009 pts du 1er · devant toi, 75 sur 81 ont déjà joué leur wildcard et 42 leur All-Star · tes joueurs chez les 81 équipes devant toi : D.Acuff Jr. 76, Y.Lendeborg 72, V.Wembanyama 63, F.Wagner 61, Q.Jackson 11, A.Dosunmu 11, D.Avdija 10, A.Mitchell 9, T.da Silva 8, N.Traore 1
 📅 Jours creux du plan conseillé — semaine suivante : aucune place vide | semaine d'après (Gameweek 9, sans transfert) : 34 matchs pour ton effectif, 7 place(s) vide(s) ; joueurs dispo par jour : 4-3-8-3-7-3-6
 🛡️ Effet adversaire (points fantasy concédés par poste, déjà dans les prévisions) — face aux arrières, les plus perméables : MIA +12 %, LAL +7 %, NOP +5 % ; les plus dures : DET -10 %, BOS -9 %, ATL -7 % | face aux intérieurs, les plus perméables : ATL +11 %, CHI +7 %, DEN +6 % ; les plus dures : SAS -10 %, LAL -7 %, POR -7 %
 📉 Vont perdre des minutes (retour d'un coéquipier blessé) : B.Hield (CHI) -22 % dès le 01/12 (retour : J.Giddey, N.Powell) ; J.Fears (NOP) -20 % dès le 07/12 (retour : D.Murray) ; L.Shamet (NYK) -16 % dès le 01/12 (retour : J.Hart) ; D.Melton (GSW) -15 % dès le 07/12 (retour : M.Moody, S.Curry) ; C.Martin (DAL) -14 % dès le 02/12 (retour : D.Lively II) ; J.Champagnie (SAS) -14 % dès le 04/12 (retour : T.Harris) ; K.Kuzma (MIL) -13 % dès le 02/12 (retour : M.Turner) ; J.Suggs (ORL) -13 % dès le 02/12 (retour : K.Porter Jr.)
 📈 Profitent d'une blessure (minutes libérées) : T.McConnell (IND) +60 % sur 5 j. (absent : B.Sheppard, J.Furphy, T.Haliburton) ; J.Hayes (UTA) +60 % sur 5 j. (absent : J.Jackson Jr., L.Markkanen) ; T.Jackson-Davis (TOR) +57 % sur 4 j. (absent : K.Leonard, R.Barrett) ; O.Prosper (MEM) +52 % sur 4 j. (absent : C.Boozer, G.Jackson, J.Grant) ; B.Sensabaugh (UTA) +42 % sur 5 j. (absent : J.Jackson Jr., L.Markkanen) ; I.Stewart (MEM) +36 % sur 4 j. (absent : C.Boozer, G.Jackson, J.Grant) ; J.Wells (MEM) +34 % sur 4 j. (absent : C.Boozer, G.Jackson, J.Grant) ; Z.Edey (MEM) +31 % sur 4 j. (absent : C.Boozer, G.Jackson, J.Grant)
+💭 Ton idée D.Avdija (POR) → D.Clingan (POR) (GW7 Day 1) + N.Traore (BKN) → J.Holiday (POR) (GW7 Day 2) : -20 pts projetés par rapport au plan conseillé (bilan -30). J.Holiday : 34.3 pts/match projetés, fiabilité 0.98 ; cette saison 20 match(s) joué(s), 31.6 pts/match en 28 min. Banque en fin de semaine : 0.2 M$. Jours creux — semaine suivante : aucune place vide | semaine d'après (Gameweek 9, sans transfert) : 34 matchs pour ton effectif, 6 place(s) vide(s) ; joueurs dispo par jour : 4-3-8-3-7-4-5. Joueurs alignés par soir — avec ton idée : cette semaine 3-5-5-2-1-2-5, suivante  | plan conseillé : 4-5-5-3-1-2-5, suivante .
+💭 Idée « F.Wagner>K.George@1+D.Avdija>?@2 » : aucun remplaçant trouvé.
+💭 Ton idée D.Avdija (POR) → D.Clingan (POR) (GW7 Day 2) + N.Traore (BKN) → J.Holiday (POR) (GW7 Day 2) : -20 pts projetés par rapport au plan conseillé (bilan -29). J.Holiday : 34.3 pts/match projetés, fiabilité 0.98 ; cette saison 20 match(s) joué(s), 31.6 pts/match en 28 min. Banque en fin de semaine : 0.2 M$. Jours creux — semaine suivante : aucune place vide | semaine d'après (Gameweek 9, sans transfert) : 34 matchs pour ton effectif, 6 place(s) vide(s) ; joueurs dispo par jour : 4-3-8-3-7-4-5. Joueurs alignés par soir — avec ton idée : cette semaine 3-5-5-2-1-2-5, suivante  | plan conseillé : 4-5-5-3-1-2-5, suivante .
 ⚠ ALERTES
   - D.Avdija (POR) : Leg expected back 2026-12-01 | ESPN (Day-To-Day) : Avdija will not return to Sunday's game against the Pelicans due to a right quad contusion. (chance de jouer 85 %)
   - Q.Jackson (IND) : Personal expected back 2026-12-01 | ESPN (Day-To-Day) : Jackson has been ruled out for Saturday's game against the Bulls due to personal reasons. (chance de jouer 85 %)
   - N.Traore (BKN) : Hamstring expected back 2027-01-27 | ESPN (Out) : Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports. (chance de jouer 85 %)
 
 ▶ CINQ DE DÉPART POUR LE PROCHAIN GAMEDAY
-  BC  A.Mitchell (OKC)             proj. 33.3
-  BC  D.Acuff Jr. (SAC)            proj. 45.0
-  FC  V.Wembanyama (SAS)           proj. 71.0  ← CAPITAINE
-  FC  K.George (WAS)               proj. 38.9
+  BC  A.Mitchell (OKC)             proj. 33.2
+  BC  D.Acuff Jr. (SAC)            proj. 44.8
+  FC  V.Wembanyama (SAS)           proj. 71.2  ← CAPITAINE
+  FC  K.George (WAS)               proj. 38.8
   (seulement 4 de tes joueurs jouent ce jour-là)
 
 ▶ TRANSFERTS
   Avant la deadline de Gameweek 7 - Day 1 (mar. 01/12 00h30) ← MAINTENANT :
-  - Vendre F.Wagner (ORL)             → Acheter K.George (WAS) (9.4 M$, proj. 38.9)  [🟢 Fort : +71 pts vs garder F.Wagner · plan B à 22 pts]
+  - Vendre F.Wagner (ORL)             → Acheter K.George (WAS) (9.4 M$, proj. 38.8)  [🟢 Fort : +70 pts vs garder F.Wagner · plan B à 21 pts]
   Avant la deadline de Gameweek 7 - Day 2 (mer. 02/12 00h30) :
-  - Vendre N.Traore (BKN)             → Acheter J.Holiday (POR) (9.5 M$, proj. 34.4)  [🟢 Fort : +108 pts vs garder N.Traore · plan B à 13 pts]
-  Gain attendu (cette semaine + suivante pondérée) : +123 pts vs ne rien faire
+  - Vendre N.Traore (BKN)             → Acheter J.Holiday (POR) (9.5 M$, proj. 34.3)  [🟢 Fort : +108 pts vs garder N.Traore · plan B à 13 pts]
+  Gain attendu (cette semaine + suivante pondérée) : +122 pts vs ne rien faire
   Relance l'assistant avant chaque deadline : le conseil est recalculé avec les dernières blessures.
 
 ▶ TES JOUEURS, DU MOINS UTILE AU PLUS UTILE (points attendus ; semaine suivante pondérée × 0.8)
   N.Traore (BKN)                6.6 M$ | 24.3 pts/match, fiabilité 0.56 | cette semaine 2 m.    0 pts | suivante 3 m.    0 pts |  0.0 pts/M$
-  D.Avdija (POR)               14.5 M$ | 47.7 pts/match, fiabilité 0.90 | cette semaine 3 m.  114 pts | suivante 1 m.   43 pts | 10.2 pts/M$
+  D.Avdija (POR)               14.5 M$ | 47.8 pts/match, fiabilité 0.90 | cette semaine 3 m.  114 pts | suivante 1 m.   43 pts | 10.2 pts/M$
   T.da Silva (ORL)              6.6 M$ | 23.4 pts/match, fiabilité 0.90 | cette semaine 2 m.   40 pts | suivante 2 m.   41 pts | 11.1 pts/M$
-  V.Wembanyama (SAS)           19.7 M$ | 71.0 pts/match, fiabilité 0.94 | cette semaine 3 m.  206 pts | suivante 1 m.   66 pts | 13.2 pts/M$
-  A.Mitchell (OKC)              9.0 M$ | 33.3 pts/match, fiabilité 0.74 | cette semaine 3 m.   83 pts | suivante 2 m.   53 pts | 13.9 pts/M$
+  V.Wembanyama (SAS)           19.7 M$ | 71.2 pts/match, fiabilité 0.94 | cette semaine 3 m.  207 pts | suivante 1 m.   66 pts | 13.2 pts/M$
+  A.Mitchell (OKC)              9.0 M$ | 33.2 pts/match, fiabilité 0.74 | cette semaine 3 m.   83 pts | suivante 2 m.   53 pts | 13.9 pts/M$
   Q.Jackson (IND)               5.4 M$ | 21.9 pts/match, fiabilité 0.94 | cette semaine 2 m.   35 pts | suivante 3 m.   53 pts | 14.4 pts/M$
-  F.Wagner (ORL)               12.9 M$ | 51.1 pts/match, fiabilité 0.98 | cette semaine 2 m.  102 pts | suivante 2 m.  108 pts | 14.6 pts/M$
-  A.Dosunmu (MIN)              10.1 M$ | 39.8 pts/match, fiabilité 0.99 | cette semaine 3 m.  120 pts | suivante 2 m.   80 pts | 18.2 pts/M$
-  Y.Lendeborg (GSW)             7.9 M$ | 40.0 pts/match, fiabilité 0.99 | cette semaine 1 m.   42 pts | suivante 3 m.  133 pts | 18.8 pts/M$
-  D.Acuff Jr. (SAC)             8.6 M$ | 45.0 pts/match, fiabilité 0.99 | cette semaine 3 m.  137 pts | suivante 2 m.   91 pts | 24.4 pts/M$
+  F.Wagner (ORL)               12.9 M$ | 51.2 pts/match, fiabilité 0.98 | cette semaine 2 m.  102 pts | suivante 2 m.  108 pts | 14.6 pts/M$
+  A.Dosunmu (MIN)              10.1 M$ | 39.9 pts/match, fiabilité 0.99 | cette semaine 3 m.  120 pts | suivante 2 m.   80 pts | 18.2 pts/M$
+  Y.Lendeborg (GSW)             7.9 M$ | 39.9 pts/match, fiabilité 0.99 | cette semaine 1 m.   42 pts | suivante 3 m.  133 pts | 18.7 pts/M$
+  D.Acuff Jr. (SAC)             8.6 M$ | 44.8 pts/match, fiabilité 0.99 | cette semaine 3 m.  136 pts | suivante 2 m.   91 pts | 24.3 pts/M$
 
 ▶ PLAN JOUR PAR JOUR (cette Gameweek)
   Day 1  deadline mar. 01/12 00h30 : A.Mitchell, D.Acuff Jr. (B2B), V.Wembanyama (C) (B2B), K.George  (1 place(s) vide(s))  [~259 pts] ← après F.Wagner→K.George
@@ -66,4 +67,4 @@ Sources : joueurs = en ligne, calendrier (fantasy) = en ligne, calendrier (NBA) 
 
 Rapport enregistré : /home/runner/work/assistant-nba-fantasy/assistant-nba-fantasy/rapport.html
 ----------------------------------------
-Terminé le 30/11/2026 à 08:30:47 (code de sortie : 0)
+Terminé le 30/11/2026 à 08:34:16 (code de sortie : 0)
