@@ -92,7 +92,7 @@ def sonde():
         print(f"  Doncic : {st.get(257, {}).get('total_points', 0) / 10:.0f} pts, {st.get(257, {}).get('minutes')} min")
         for q in (279, 490, 257, 513):
             print(f"  {el[q]['web_name']} : statut {el[q]['status']} | chance {el[q].get('chance_of_playing_next_round')} | ppg {el[q].get('points_per_game')} forme {el[q].get('form')} | {el[q]['news']}")
-        _, _, fx = appel("GET", f"fixtures/?event={ev}")
+        _, _, fx = appel("GET", f"fixtures/?event={ev + 1}")   # matchs du prochain Gameday
         eqs = {t["id"]: t["short_name"] for t in boot["teams"]}
         for f in fx if isinstance(fx, list) else []:
             print(f"  match {eqs.get(f['team_a'])} {f.get('team_a_score')} @ {eqs.get(f['team_h'])} {f.get('team_h_score')} | "
