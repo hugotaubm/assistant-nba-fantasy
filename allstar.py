@@ -40,12 +40,26 @@ for combo in sorted(itertools.combinations(top, 5), key=lambda c: -sum(val[q] fo
         meilleur = (combo, gardes)
         break
 combo, gardes = meilleur
+# remplaçants : au moins un joueur qui joue ce soir par poste sur le banc (remplacement automatique si un
+# titulaire ne joue pas) ; on remplace pour ce soir un remplaçant qui ne joue pas (l'équipe revient demain)
+for t in (1, 2):
+    if any(val[q] > 0 and po(q) == t for q in gardes):
+        continue
+    sortable = sorted((q for q in gardes if po(q) == t and val[q] <= 0), key=lambda q: joueurs[q]["proj"])
+    equipes = [eq_(q) for q in list(combo) + gardes]
+    for o in sortable:
+        dispo = [q for q in sorted(val, key=lambda q: -val[q]) if val[q] > 0 and po(q) == t and q not in combo
+                 and q not in gardes and (equipes.count(eq_(q)) - (1 if eq_(o) == eq_(q) else 0)) < 2]
+        if dispo:
+            gardes[gardes.index(o)] = dispo[0]
+            break
 sortants = [q for q in equipe if q not in combo and q not in gardes]
-entrants = [q for q in combo if q not in equipe]
+entrants = [q for q in list(combo) + gardes if q not in equipe]
 paires = [(o, i) for t in (1, 2) for o, i in zip([q for q in sortants if po(q) == t], [q for q in entrants if po(q) == t])]
 base = sorted((val[q] for q in equipe), reverse=True)
 plan = dict(event=ev["id"], nom=ev["name"], paires=paires, titulaires=list(combo),
             points=round(sum(val[q] for q in combo)), calcul=dt.datetime.now(dt.timezone.utc).isoformat())
 (a.ICI / "rapport" / "allstar_plan.json").write_text(json.dumps(plan, indent=1), encoding="utf-8")
 print(f"All-Star {ev['name']} : cinq ~{plan['points']} pts — " + ", ".join(f"{joueurs[q]['nom']} ({joueurs[q]['equipe']}, {val[q]:.0f})" for q in combo))
+print("Banc : " + ", ".join(f"{joueurs[q]['nom']} ({val[q]:.0f})" for q in gardes))
 print("Transferts : " + " ; ".join(f"{joueurs[o]['nom']} → {joueurs[i]['nom']}" for o, i in paires))
