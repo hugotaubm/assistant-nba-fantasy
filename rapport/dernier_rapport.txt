@@ -1,8 +1,8 @@
-Calcul lancé le 30/11/2026 à 22:24:49
+Calcul lancé le 30/11/2026 à 22:26:17
 ----------------------------------------
 Récupération des données…
 Optimisation (jusqu'à deux minutes)…
-  (force des conseils : 8 s)
+  (force des conseils : 400 s)
 
 === Gameweek 7 — prochaine deadline : Gameweek 7 - Day 1 le mar. 01/12 00h30 (heure de Paris) ===
 Équipe lue depuis : my-team (connecté, à jour en direct) | Banque : 0.1 M$ | Transferts gratuits restants : 2 | Capitaine dispo : oui
@@ -12,11 +12,13 @@ Optimisation (jusqu'à deux minutes)…
   - V.Wembanyama : Back expected back 2026-12-02 | ESPN (Out) : Wembanyama (back) has been ruled out for Monday's game against Milwaukee. (0 % de chances de jouer ce soir)
   - Active le capitaine le Day 1 sur C.Flagg
 
-Wildcard (indicatif) : une équipe refaite avant la prochaine deadline rapporterait +325 pts sur cette semaine et la suivante, avec 9 joueur(s) changé(s) (C.Flagg (DAL), S.Castle (SAS), J.McDaniels (MIN), K.George (WAS), D.Clingan (POR), J.Holiday (POR), D.Jenkins (DET), A.Bailey (UTA), M.Thomas (CLE)) → garde-la (seuil conseillé : +400 pts). Seuil du moment : +400 pts (il baisse jusqu'à +150 à la fin de la fenêtre, le dim. 07/02 20h30, car la wildcard est perdue si elle n'est pas jouée ; au début, le garder vaut cher en cas de série de blessures).
-🃏 Moment de la wildcard, à horizon égal (7 jours de profit après la wildcard, points non pondérés) : GW7 Day 1 +325 | GW7 Day 2 +265 | GW7 Day 3 +220 | GW7 Day 4 +217 | GW7 Day 5 +112 | GW7 Day 6 +178. Meilleur : GW7 Day 1 (deadline mar. 01/12 00h30, 9 joueur(s) changé(s), dont +325 pts sur les 7 jours qui suivent). Fenêtre actuelle de la wildcard : à jouer au plus tard avant la deadline du dim. 07/02 20h30, sinon elle est perdue. DÉTAIL de la wildcard GW7 Day 1 — équipe : S.Castle (SAS, 14.0 M$) [44 pts/match ; ce soir 46 ; 3 matchs sur l'horizon], J.Holiday (POR, 9.5 M$) [34 pts/match ; ce soir 0 ; 3 matchs sur l'horizon], D.Acuff Jr. (SAC, 8.6 M$) [45 pts/match ; ce soir 48 ; 3 matchs sur l'horizon], D.Jenkins (DET, 7.7 M$) [30 pts/match ; ce soir 29 ; 3 matchs sur l'horizon], M.Thomas (CLE, 5.1 M$) [22 pts/match ; ce soir 0 ; 3 matchs sur l'horizon], C.Flagg (DAL, 14.6 M$) [56 pts/match ; ce soir 53 ; 3 matchs sur l'horizon], D.Clingan (POR, 11.4 M$) [38 pts/match ; ce soir 0 ; 3 matchs sur l'horizon], J.McDaniels (MIN, 10.7 M$) [41 pts/match ; ce soir 0 ; 3 matchs sur l'horizon], K.George (WAS, 9.4 M$) [39 pts/match ; ce soir 36 ; 3 matchs sur l'horizon], A.Bailey (UTA, 9.0 M$) [29 pts/match ; ce soir 0 ; 3 matchs sur l'horizon] (coût 100.0 M$). Sortent : A.Dosunmu, A.Mitchell, D.Avdija, V.Wembanyama, F.Wagner, Y.Lendeborg, T.da Silva, Q.Jackson, N.Traore. Transferts ensuite : GW7 Day 6 : S.Castle → C.Coward (MEM, 11.0 M$) ; GW7 Day 6 : C.Flagg → J.Tatum (BOS, 16.0 M$). Titulaires : GW7 Day 1 [~266 pts] : C.Flagg (C), D.Jenkins, D.Acuff Jr., S.Castle, K.George | GW7 Day 2 [~167 pts] : M.Thomas, J.McDaniels, J.Holiday, D.Clingan, A.Bailey | GW7 Day 3 [~213 pts] : C.Flagg, D.Jenkins, J.McDaniels, D.Acuff Jr., S.Castle | GW7 Day 4 [~162 pts] : M.Thomas, J.Holiday, D.Clingan, A.Bailey, K.George | GW7 Day 5 [~93 pts] : C.Flagg, S.Castle (3 vide(s)) | GW7 Day 6 [~198 pts] : J.Tatum, D.Jenkins, C.Coward, J.Holiday, D.Clingan | GW7 Day 7 [~173 pts] : M.Thomas, J.McDaniels, D.Acuff Jr., A.Bailey, K.George. Places vides : 3 cette semaine, 0 la semaine suivante. (calculé le 30/11 à 21h35)
-⭐ All-Star (si c'est bien « budget illimité pour un Gameday, puis retour à ton équipe ») : gain par soir GW7 Day 1 (14 équipes) +86 | GW7 Day 2 (16 équipes) +84 | GW7 Day 3 (22 équipes) +64 | GW7 Day 4 (6 équipes) +168 | GW7 Day 5 (4 équipes) +185 | GW7 Day 6 (4 équipes) +136 | GW7 Day 7 (14 équipes) +102. Meilleur soir : GW7 Day 5, 233 pts attendus au lieu de 48, avec V.Wembanyama, C.Flagg, S.Castle, J.Johnson, D.Daniels.
+Changements depuis le calcul de 22h25 : nouveau transfert N.Traore → J.Holiday, plus de transfert T.da Silva → D.Clingan. Raison probable : pas de nouvelle info : simple écart entre plans presque équivalents.
+Wildcard (indicatif) : une équipe refaite avant la prochaine deadline rapporterait +307 pts sur cette semaine et la suivante, avec 9 joueur(s) changé(s) (G.Antetokounmpo (MIA), C.Flagg (DAL), D.Mitchell (MIA), J.Fears (NOP), K.George (WAS), J.Holiday (POR), J.Smith (CHI), A.Wiggins (ATL), K.Williams (OKC)) → garde-la (seuil conseillé : +400 pts). Seuil du moment : +400 pts (il baisse jusqu'à +150 à la fin de la fenêtre, le dim. 07/02 20h30, car la wildcard est perdue si elle n'est pas jouée ; au début, le garder vaut cher en cas de série de blessures).
+🃏 Moment de la wildcard, à horizon égal (7 jours de profit après la wildcard, points non pondérés) : GW7 Day 1 +198 | GW7 Day 2 +186 | GW7 Day 3 +123 | GW7 Day 4 +102 | GW7 Day 5 -4 | GW7 Day 6 +162. Meilleur : GW7 Day 1 (deadline mar. 01/12 00h30, 9 joueur(s) changé(s), dont +198 pts sur les 7 jours qui suivent). Fenêtre actuelle de la wildcard : à jouer au plus tard avant la deadline du dim. 07/02 20h30, sinon elle est perdue. DÉTAIL de la wildcard GW7 Day 1 — équipe : A.Thompson (DET, 10.0 M$) [40 pts/match ; ce soir 40 ; 4 matchs sur l'horizon], D.Mitchell (MIA, 9.9 M$) [41 pts/match ; ce soir 0 ; 5 matchs sur l'horizon], J.Holiday (POR, 9.5 M$) [34 pts/match ; ce soir 0 ; 4 matchs sur l'horizon], J.Fears (NOP, 9.1 M$) [40 pts/match ; ce soir 42 ; 5 matchs sur l'horizon], D.Acuff Jr. (SAC, 8.6 M$) [45 pts/match ; ce soir 48 ; 5 matchs sur l'horizon], C.Flagg (DAL, 14.6 M$) [56 pts/match ; ce soir 53 ; 3 matchs sur l'horizon], K.Towns (NYK, 14.5 M$) [51 pts/match ; ce soir 0 ; 5 matchs sur l'horizon], D.Clingan (POR, 11.4 M$) [38 pts/match ; ce soir 0 ; 4 matchs sur l'horizon], J.Smith (CHI, 8.0 M$) [33 pts/match ; ce soir 0 ; 5 matchs sur l'horizon], K.Williams (OKC, 5.1 M$) [23 pts/match ; ce soir 25 ; 5 matchs sur l'horizon] (coût 100.7 M$). Sortent : A.Dosunmu, A.Mitchell, D.Avdija, V.Wembanyama, F.Wagner, Y.Lendeborg, T.da Silva, Q.Jackson, N.Traore. Transferts ensuite : GW7 Day 7 : C.Flagg → Y.Lendeborg (GSW, 7.9 M$) ; GW7 Day 7 : D.Clingan → F.Wagner (ORL, 12.9 M$) ; GW8 Day 1 : K.Towns → G.Antetokounmpo (MIA, 18.6 M$) ; GW8 Day 5 : G.Antetokounmpo → V.Wembanyama (SAS, 19.7 M$). Titulaires : GW7 Day 1 [~262 pts] : C.Flagg (C), A.Thompson, J.Fears, K.Williams, D.Acuff Jr. | GW7 Day 2 [~190 pts] : J.Smith, D.Mitchell, K.Towns, J.Holiday, D.Clingan | GW7 Day 3 [~233 pts] : C.Flagg, A.Thompson, J.Fears, K.Towns, D.Acuff Jr. | GW7 Day 4 [~146 pts] : J.Smith, D.Mitchell, J.Holiday, D.Clingan (1 vide(s)) | GW7 Day 5 [~48 pts] : C.Flagg (4 vide(s)) | GW7 Day 6 [~111 pts] : A.Thompson, J.Holiday, D.Clingan (2 vide(s)) | GW7 Day 7 [~161 pts] : K.Towns, K.Williams, F.Wagner, D.Acuff Jr. (1 vide(s)) | GW8 Day 1 [~262 pts] : J.Smith, Y.Lendeborg, D.Mitchell, G.Antetokounmpo (C), J.Fears | GW8 Day 2 [~0 pts] : — (5 vide(s)) | GW8 Day 3 [~244 pts] : Y.Lendeborg, D.Mitchell, G.Antetokounmpo, F.Wagner, D.Acuff Jr. | GW8 Day 4 [~223 pts] : Y.Lendeborg, D.Mitchell, G.Antetokounmpo, F.Wagner, J.Holiday | GW8 Day 5 [~201 pts] : J.Smith, A.Thompson, J.Fears, D.Acuff Jr., V.Wembanyama. Places vides : 8 cette semaine, 5 la semaine suivante.
+⭐ All-Star (si c'est bien « budget illimité pour un Gameday, puis retour à ton équipe ») : gain par soir GW7 Day 1 (14 équipes) +86 | GW7 Day 2 (16 équipes) +88 | GW7 Day 3 (22 équipes) +64 | GW7 Day 4 (6 équipes) +170 | GW7 Day 5 (4 équipes) +185 | GW7 Day 6 (4 équipes) +143 | GW7 Day 7 (14 équipes) +82. Meilleur soir : GW7 Day 5, 233 pts attendus au lieu de 48, avec V.Wembanyama, C.Flagg, S.Castle, J.Johnson, D.Daniels.
 🏆 Ligue First Team : 82e sur 647 (+3 depuis le 29/11), 24 pts du rang juste devant, 1009 pts du 1er · devant toi, 75 sur 81 ont déjà joué leur wildcard et 42 leur All-Star · tes joueurs chez les 81 équipes devant toi : D.Acuff Jr. 76, Y.Lendeborg 72, V.Wembanyama 63, F.Wagner 61, Q.Jackson 11, A.Dosunmu 11, D.Avdija 10, A.Mitchell 9, T.da Silva 8, N.Traore 1
-📅 Jours creux du plan conseillé — semaine suivante : aucune place vide | semaine d'après (Gameweek 9, sans transfert) : 34 matchs pour ton effectif, 7 place(s) vide(s) ; joueurs dispo par jour : 5-2-8-4-6-4-5
+📅 Jours creux du plan conseillé — semaine suivante : Day 1 1 vide(s), Day 2 5 vide(s), Day 5 2 vide(s) | semaine d'après (Gameweek 9, sans transfert) : 36 matchs pour ton effectif, 7 place(s) vide(s) ; joueurs dispo par jour : 7-1-9-3-7-4-5
+🧩 Combler les 8 place(s) vide(s) de la semaine suivante est possible : Day 1 : V.Wembanyama → C.Flagg ; Day 2 : N.Traore → D.Mitchell ; Day 1 : C.Flagg → J.Randle, T.da Silva → J.Smith. Semaine suivante +77 pts, au total -30 pts par rapport au plan conseillé (cette semaine + suivante pondérée).
 🛡️ Effet adversaire (points fantasy concédés par poste, déjà dans les prévisions) — face aux arrières, les plus perméables : MIA +12 %, LAL +7 %, NOP +5 % ; les plus dures : DET -10 %, BOS -9 %, ATL -7 % | face aux intérieurs, les plus perméables : ATL +11 %, CHI +7 %, DEN +6 % ; les plus dures : SAS -10 %, LAL -7 %, POR -7 %
 📉 Vont perdre des minutes (retour d'un coéquipier blessé) : B.Hield (CHI) -22 % dès le 03/12 (retour : J.Giddey, N.Powell) ; J.Fears (NOP) -20 % dès le 07/12 (retour : D.Murray) ; P.Reed (DET) -20 % dès le 02/12 (retour : J.Duren) ; I.Joe (DET) -18 % dès le 02/12 (retour : C.Cunningham) ; L.Shamet (NYK) -16 % dès le 01/12 (retour : J.Hart) ; D.Melton (GSW) -15 % dès le 07/12 (retour : M.Moody, S.Curry) ; C.Martin (DAL) -14 % dès le 02/12 (retour : D.Lively II) ; J.Champagnie (SAS) -14 % dès le 04/12 (retour : T.Harris, V.Wembanyama)
 📈 Profitent d'une blessure (minutes libérées) : L.Kornet (SAS) +60 % sur 2 j. (absent : T.Harris, V.Wembanyama) ; J.Hayes (UTA) +60 % sur 5 j. (absent : J.Jackson Jr., L.Markkanen) ; T.Jackson-Davis (TOR) +57 % sur 4 j. (absent : K.Leonard, R.Barrett) ; O.Prosper (MEM) +52 % sur 4 j. (absent : C.Boozer, G.Jackson, J.Grant) ; H.Barnes (SAS) +52 % sur 2 j. (absent : T.Harris, V.Wembanyama) ; T.Bryant (CLE) +45 % sur 3 j. (absent : E.Mobley) ; B.Sensabaugh (UTA) +42 % sur 5 j. (absent : J.Jackson Jr., L.Markkanen) ; K.Johnson (SAS) +37 % sur 2 j. (absent : T.Harris, V.Wembanyama)
@@ -34,11 +36,12 @@ Wildcard (indicatif) : une équipe refaite avant la prochaine deadline rapporter
 
 ▶ TRANSFERTS
   Avant la deadline de Gameweek 7 - Day 1 (mar. 01/12 00h30) ← MAINTENANT :
-  - Vendre V.Wembanyama (SAS)         → Acheter C.Flagg (DAL) (14.6 M$, proj. 56.4)  [🟢 Fort : +74 pts vs garder V.Wembanyama · plan B à 12 pts]
+  - Vendre V.Wembanyama (SAS)         → Acheter C.Flagg (DAL) (14.6 M$, proj. 56.4)  [🟢 Fort : +63 pts vs garder V.Wembanyama · plan B à 7 pts]
   Avant la deadline de Gameweek 7 - Day 2 (mer. 02/12 00h30) :
-  - Vendre T.da Silva (ORL)           → Acheter D.Clingan (POR) (11.4 M$, proj. 37.9)  [🟢 Fort : +101 pts vs garder T.da Silva · plan B à 2 pts]
-  Gain attendu (cette semaine + suivante pondérée) : +129 pts vs ne rien faire
+  - Vendre N.Traore (BKN)             → Acheter J.Holiday (POR) (9.5 M$, proj. 34.3)  [🟢 Fort : +138 pts vs garder N.Traore · plan B à 7 pts]
+  Gain attendu (cette semaine + suivante pondérée) : +266 pts vs ne rien faire
   Relance l'assistant avant chaque deadline : le conseil est recalculé avec les dernières blessures.
+  Prévu la semaine suivante (indicatif) : Day 1 : A.Mitchell→J.Walter, D.Avdija→G.Antetokounmpo
 
 ▶ TES JOUEURS, DU MOINS UTILE AU PLUS UTILE (points attendus ; semaine suivante pondérée × 0.8)
   N.Traore (BKN)                6.6 M$ | 24.3 pts/match, fiabilité 0.56 | cette semaine 2 m.    0 pts | suivante 3 m.    0 pts |  0.0 pts/M$
@@ -54,16 +57,23 @@ Wildcard (indicatif) : une équipe refaite avant la prochaine deadline rapporter
 
 ▶ PLAN JOUR PAR JOUR (cette Gameweek)
   Day 1  deadline mar. 01/12 00h30 : C.Flagg (C), A.Mitchell, D.Acuff Jr. (B2B)  (2 place(s) vide(s))  [~182 pts] ← après V.Wembanyama→C.Flagg
-  Day 2  deadline mer. 02/12 00h30 : Y.Lendeborg, Q.Jackson, A.Dosunmu, D.Avdija, D.Clingan  [~177 pts] ← après T.da Silva→D.Clingan
+  Day 2  deadline mer. 02/12 00h30 : Y.Lendeborg, Q.Jackson, A.Dosunmu, J.Holiday, D.Avdija  [~173 pts] ← après N.Traore→J.Holiday
   Day 3  deadline jeu. 03/12 00h30 : C.Flagg, A.Dosunmu (B2B), A.Mitchell, F.Wagner, D.Acuff Jr.  [~215 pts]
-  Day 4  deadline ven. 04/12 01h00 : D.Avdija, D.Clingan  (3 place(s) vide(s))  [~78 pts]
+  Day 4  deadline ven. 04/12 01h00 : J.Holiday, D.Avdija  (3 place(s) vide(s))  [~75 pts]
   Day 5  deadline sam. 05/12 00h30 : C.Flagg  (4 place(s) vide(s))  [~48 pts]
-  Day 6  deadline dim. 06/12 01h00 : D.Avdija, D.Clingan  (3 place(s) vide(s))  [~80 pts]
-  Day 7  deadline dim. 06/12 21h00 : A.Dosunmu, A.Mitchell, F.Wagner, D.Acuff Jr.  (1 place(s) vide(s))  [~165 pts]
+  Day 6  deadline dim. 06/12 01h00 : J.Holiday, D.Avdija  (3 place(s) vide(s))  [~74 pts]
+  Day 7  deadline dim. 06/12 21h00 : A.Dosunmu, A.Mitchell, F.Wagner, T.da Silva, D.Acuff Jr.  [~185 pts]
 
-Projection Gameweek (jours restants) : ~946 pts  |  sans transfert : ~808 pts
+▶ SEMAINE SUIVANTE, JOUR PAR JOUR (indicatif, avec les transferts prévus) : 8 place(s) vide(s) au total
+  Day 1  deadline mar. 08/12 00h30 : Y.Lendeborg, Q.Jackson, G.Antetokounmpo (C), J.Walter  (1 place(s) vide(s))  [~208 pts] ← après A.Mitchell→J.Walter, D.Avdija→G.Antetokounmpo
+  Day 2  deadline mer. 09/12 01h30 : —  (5 place(s) vide(s))  [~0 pts]
+  Day 3  deadline ven. 11/12 00h30 : Y.Lendeborg, G.Antetokounmpo, A.Dosunmu, F.Wagner, D.Acuff Jr.  [~243 pts]
+  Day 4  deadline sam. 12/12 22h30 : Y.Lendeborg, G.Antetokounmpo, A.Dosunmu, F.Wagner, J.Holiday  [~224 pts]
+  Day 5  deadline dim. 13/12 20h30 : Q.Jackson, D.Acuff Jr., J.Walter  (2 place(s) vide(s))  [~88 pts]
+
+Projection Gameweek (jours restants) : ~953 pts  |  sans transfert : ~808 pts
 Sources : joueurs = en ligne, calendrier (fantasy) = en ligne, calendrier (NBA) = non utilisé, mon équipe = my-team (connecté, à jour en direct)
 
 Rapport enregistré : /home/runner/work/assistant-nba-fantasy/assistant-nba-fantasy/rapport.html
 ----------------------------------------
-Terminé le 30/11/2026 à 22:25:09 (code de sortie : 0)
+Terminé le 30/11/2026 à 22:33:40 (code de sortie : 0)
