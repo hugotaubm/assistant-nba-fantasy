@@ -616,7 +616,7 @@ Par rang dans la hiérarchie ESPN (1 = titulaire) :
 Projetés ≥ 20 pts mais 0 minute (absents / pas utilisés) : 1120 sur 4900
   - L.Doncic (LAL) (event 9) : projeté 65.5, statut actuel a, news : -
   - L.Doncic (LAL) (event 19) : projeté 65.5, statut actuel a, news : -
-  - G.Antetokounmpo (MIA) (event 33) : projeté 60.2, statut actuel a, news : -
+  - G.Antetokounmpo (MIA) (event 33) : projeté 60.2, statut actuel d, news : Lower Leg expected back 2026-12-01
   - V.Wembanyama (SAS) (event 34) : projeté 58.9, statut actuel i, news : Back expected back 2026-12-02
   - C.Cunningham (DET) (event 29) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-02
   - C.Cunningham (DET) (event 35) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-02
@@ -675,8 +675,8 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
-  statut i | chances ce Gameday 25 | prochain 25 : 42 joueurs
-      J.Landale (ATL) : Toe expected back 2026-12-01
+  statut i | chances ce Gameday 25 | prochain 25 : 39 joueurs
+      J.Landale (ATL) : Toe expected back 2026-12-04
       M.Robinson (BOS) : Illness expected back 2026-11-30
       M.Wagner (BKN) : Knee expected back 2026-12-02
       D.Schröder (CHA) : Hamstring expected back 2026-12-12
@@ -695,16 +695,16 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
+  statut d | chances ce Gameday 100 | prochain 75 : 11 joueurs
+      L.Miller (CHI) : Hamstring expected back 2026-12-01
+      D.Gafford (DAL) : Shoulder expected back 2026-11-30
+      A.Gordon (DEN) : Rest expected back 2026-11-30
+      J.Murray (DEN) : Rest expected back 2026-11-30
   statut i | chances ce Gameday 100 | prochain 25 : 7 joueurs
       P.George (BOS) : Rest expected back 2026-12-02
       S.Jones (DEN) : Thumb expected back 2026-12-02
       T.Murphy III (NOP) : Knee expected back 2026-12-02
       Y.Missi (NOP) : Knee expected back 2026-12-02
-  statut d | chances ce Gameday 100 | prochain 75 : 7 joueurs
-      L.Miller (CHI) : Hamstring expected back 2026-12-01
-      D.Gafford (DAL) : Shoulder expected back 2026-11-30
-      A.Gordon (DEN) : Rest expected back 2026-11-30
-      J.Murray (DEN) : Rest expected back 2026-11-30
   statut i | chances ce Gameday 0 | prochain 25 : 5 joueurs
       S.Curry (GSW) : Abdomen expected back 2026-12-07
       M.Moody (GSW) : Knee expected back 2026-12-07
@@ -722,12 +722,15 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
   statut d | chances ce Gameday None | prochain 75 : 2 joueurs
       K.Huerter (DET) : Calf expected back 2026-11-30
       P.Reed (DET) : Wrist expected back 2026-11-30
+  statut d | chances ce Gameday 25 | prochain 75 : 2 joueurs
+      I.Stewart (MEM) : Hip expected back 2026-12-01
+      J.Jaquez Jr. (MIL) : Ankle expected back 2026-11-30
   statut i | chances ce Gameday 100 | prochain 75 : 1 joueurs
       I.Crawford (HOU) : Knee expected back 2026-12-01
+  statut d | chances ce Gameday 0 | prochain 75 : 1 joueurs
+      T.Haliburton (IND) : Hamstring expected back 2026-12-01
   statut d | chances ce Gameday 0 | prochain 0 : 1 joueurs
       J.Grant (MEM) : Calf expected back 2026-12-12
-  statut d | chances ce Gameday 25 | prochain 75 : 1 joueurs
-      J.Jaquez Jr. (MIL) : Ankle expected back 2026-11-30
   statut i | chances ce Gameday 75 | prochain 0 : 1 joueurs
       M.Turner (MIL) : Knee expected back 2027-01-12
   statut i | chances ce Gameday None | prochain 25 : 1 joueurs

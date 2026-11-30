@@ -1,14 +1,14 @@
 {
- "lu": "2026-11-30T21:26:28.710324+00:00",
+ "lu": "2026-11-30T22:36:25.489279+00:00",
  "joueurs": {
   "jock landale": {
    "nom": "Jock Landale",
    "statut": "Out",
    "blessure": "Right Leg Toe",
-   "retour_espn": "2026-12-01",
+   "retour_espn": "2026-12-04",
    "retour_commentaire": null,
-   "commentaire": "Landale (toe) has been ruled out for Sunday's game against the Knicks.",
-   "date": "2026-11-29"
+   "commentaire": "Landale (toe) is out for Tuesday's game against Miami.",
+   "date": "2026-11-30"
   },
   "asa newell": {
    "nom": "Asa Newell",
@@ -361,14 +361,23 @@
    "commentaire": "Crawford (knee) has been ruled out for Monday's game against the Lakers due to a left knee hyperextension.",
    "date": "2026-11-30"
   },
-  "quenton jackson": {
-   "nom": "Quenton Jackson",
+  "t j mcconnell": {
+   "nom": "T.J. McConnell",
    "statut": "Day-To-Day",
-   "blessure": "Other Personal",
+   "blessure": "Left Leg Hamstring",
    "retour_espn": "2026-12-01",
    "retour_commentaire": null,
-   "commentaire": "Jackson has been ruled out for Saturday's game against the Bulls due to personal reasons.",
-   "date": "2026-11-29"
+   "commentaire": "McConnell (hamstring) is questionable for Tuesday's game against Cleveland.",
+   "date": "2026-11-30"
+  },
+  "tyrese haliburton": {
+   "nom": "Tyrese Haliburton",
+   "statut": "Out",
+   "blessure": "Left Leg Hamstring",
+   "retour_espn": "2026-12-01",
+   "retour_commentaire": null,
+   "commentaire": "Haliburton (hamstring) is probable for Tuesday's game against the Cavaliers.",
+   "date": "2026-11-30"
   },
   "johnny furphy": {
    "nom": "Johnny Furphy",
@@ -417,11 +426,20 @@
   },
   "zach edey": {
    "nom": "Zach Edey",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Left Leg Ankle",
+   "retour_espn": "2026-12-02",
+   "retour_commentaire": null,
+   "commentaire": "Edey (ankle) has been ruled out for Tuesday's game against the 76ers.",
+   "date": "2026-11-30"
+  },
+  "isaiah stewart": {
+   "nom": "Isaiah Stewart",
+   "statut": "Day-To-Day",
+   "blessure": "Right Torso Hip",
    "retour_espn": "2026-12-01",
    "retour_commentaire": null,
-   "commentaire": "Edey (ankle) has been ruled out for Sunday's game against the Lakers.",
+   "commentaire": "Stewart (hip) is questionable for Tuesday's game against the 76ers.",
    "date": "2026-11-30"
   },
   "scotty pippen": {
@@ -468,6 +486,24 @@
    "retour_commentaire": null,
    "commentaire": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
    "date": "2026-11-07"
+  },
+  "pelle larsson": {
+   "nom": "Pelle Larsson",
+   "statut": "Day-To-Day",
+   "blessure": "Left Torso Hip",
+   "retour_espn": "2026-12-01",
+   "retour_commentaire": null,
+   "commentaire": "Larsson (hip) is listed as questionable for Tuesday's game against the Hawks.",
+   "date": "2026-11-30"
+  },
+  "giannis antetokounmpo": {
+   "nom": "Giannis Antetokounmpo",
+   "statut": "Day-To-Day",
+   "blessure": "Left Leg Lower Leg",
+   "retour_espn": "2026-12-01",
+   "retour_commentaire": null,
+   "commentaire": "Antetokounmpo (lower leg) is listed as questionable for Tuesday's game against Atlanta.",
+   "date": "2026-11-30"
   },
   "kasparas jakucionis": {
    "nom": "Kasparas Jakucionis",
@@ -595,22 +631,22 @@
    "commentaire": "Murray (ankle) is out for Friday's game against Memphis.",
    "date": "2026-11-13"
   },
+  "andre drummond": {
+   "nom": "Andre Drummond",
+   "statut": "Out",
+   "blessure": "Head Concussion",
+   "retour_espn": "2026-12-02",
+   "retour_commentaire": null,
+   "commentaire": "Drummond (concussion) has been ruled out for Tuesday's game against Chicago.",
+   "date": "2026-11-30"
+  },
   "josh hart": {
    "nom": "Josh Hart",
    "statut": "Day-To-Day",
    "blessure": "Left Leg Calf",
    "retour_espn": "2026-12-01",
    "retour_commentaire": null,
-   "commentaire": "Hart (calf) won't play in Sunday's game against the Hawks.",
-   "date": "2026-11-30"
-  },
-  "andre drummond": {
-   "nom": "Andre Drummond",
-   "statut": "Day-To-Day",
-   "blessure": "Head Concussion",
-   "retour_espn": "2026-12-01",
-   "retour_commentaire": null,
-   "commentaire": "Drummond (concussion) has been ruled out for Sunday's game against the Hawks.",
+   "commentaire": "Hart (calf) is questionable for Tuesday's game against the Bulls.",
    "date": "2026-11-30"
   },
   "jaylin williams": {
@@ -721,40 +757,13 @@
    "commentaire": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
    "date": "2026-11-29"
   },
-  "joel embiid": {
-   "nom": "Joel Embiid",
-   "statut": "Day-To-Day",
-   "blessure": "Right Leg Foot",
-   "retour_espn": "2026-12-01",
-   "retour_commentaire": null,
-   "commentaire": "Embiid (foot) participated in Monday's practice, and head coach Nick Nurse said he thinks the big man will play in Tuesday's game against Memphis, Noah Levick of NBC Sports Philadelphia reports.",
-   "date": "2026-11-30"
-  },
-  "lebron james": {
-   "nom": "LeBron James",
-   "statut": "Day-To-Day",
-   "blessure": "Torso Back",
-   "retour_espn": "2026-12-01",
-   "retour_commentaire": null,
-   "commentaire": "James (back) participated in Monday's practice, and head coach Nick Nurse said he thinks the veteran forward will play in Tuesday's game against the Grizzlies, Noah Levick of NBC Sports Philadelphia reports.",
-   "date": "2026-11-30"
-  },
   "dean wade": {
    "nom": "Dean Wade",
-   "statut": "Day-To-Day",
-   "blessure": "Leg Hamstring",
-   "retour_espn": "2026-12-01",
-   "retour_commentaire": null,
-   "commentaire": "Wade (hamstring) didn't participate in Monday's practice, Ky Carlin of USA Today reports.",
-   "date": "2026-11-30"
-  },
-  "jaylen brown": {
-   "nom": "Jaylen Brown",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Left Leg Hamstring",
-   "retour_espn": "2026-12-01",
+   "retour_espn": "2026-12-02",
    "retour_commentaire": null,
-   "commentaire": "Brown (hamstring) didn't participate in Monday's practice, Ky Carlin of USA Today reports.",
+   "commentaire": "Wade (hamstring) won't play in Tuesday's game against the Grizzlies.",
    "date": "2026-11-30"
   },
   "dominick barlow": {
@@ -763,8 +772,17 @@
    "blessure": "Torso Back",
    "retour_espn": "2026-12-01",
    "retour_commentaire": null,
-   "commentaire": "Barlow is out for Saturday's game against the Rockets due to lower-back injury management.",
-   "date": "2026-11-29"
+   "commentaire": "Barlow (back) is listed as probable for Tuesday's game against Memphis.",
+   "date": "2026-11-30"
+  },
+  "jaylen brown": {
+   "nom": "Jaylen Brown",
+   "statut": "Out",
+   "blessure": "Left Leg Hamstring",
+   "retour_espn": "2026-12-02",
+   "retour_commentaire": null,
+   "commentaire": "Brown (hamstring) won't play Tuesday against Memphis.",
+   "date": "2026-11-30"
   },
   "ariel hukporti": {
    "nom": "Ariel Hukporti",
@@ -918,6 +936,15 @@
    "retour_commentaire": null,
    "commentaire": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports.",
    "date": "2026-10-05"
+  },
+  "allen graves": {
+   "nom": "Allen Graves",
+   "statut": "Day-To-Day",
+   "blessure": "Left Torso Hip",
+   "retour_espn": "2026-12-01",
+   "retour_commentaire": null,
+   "commentaire": "Graves is questionable for Tuesday's game at Houston due to a left hip pointer, Vivek Jacob of the Raptors' official site reports.",
+   "date": "2026-11-30"
   },
   "kawhi leonard": {
    "nom": "Kawhi Leonard",
