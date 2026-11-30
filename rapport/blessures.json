@@ -1,5 +1,5 @@
 {
- "lu": "2026-11-30T19:34:30.704504+00:00",
+ "lu": "2026-11-30T20:34:58.225590+00:00",
  "joueurs": {
   "jock landale": {
    "nom": "Jock Landale",
@@ -52,8 +52,17 @@
    "blessure": "Other Illness",
    "retour_espn": "2026-11-30",
    "retour_commentaire": null,
-   "commentaire": "Robinson (illness) has been ruled out for Sunday's game against the Spurs, Zack Cox of the Boston Herald reports.",
-   "date": "2026-11-29"
+   "commentaire": "Robinson (illness) is questionable for Monday's game against Dallas, Justin Turpin of WEEI.com reports.",
+   "date": "2026-11-30"
+  },
+  "paul george": {
+   "nom": "Paul George",
+   "statut": "Out",
+   "blessure": "Other Rest",
+   "retour_espn": "2026-12-02",
+   "retour_commentaire": null,
+   "commentaire": "George (rest) has been ruled out for Monday's game against the Mavericks, Justin Turpin of WEEI.com reports.",
+   "date": "2026-11-30"
   },
   "moritz wagner": {
    "nom": "Moritz Wagner",
@@ -451,6 +460,24 @@
    "commentaire": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
    "date": "2026-11-07"
   },
+  "kasparas jakucionis": {
+   "nom": "Kasparas Jakucionis",
+   "statut": "Out",
+   "blessure": "Left Leg Ankle",
+   "retour_espn": "2026-12-02",
+   "retour_commentaire": null,
+   "commentaire": "Jakucionis (ankle) has been ruled out for Monday's game against the Spurs.",
+   "date": "2026-11-30"
+  },
+  "jaime jaquez": {
+   "nom": "Jaime Jaquez Jr.",
+   "statut": "Day-To-Day",
+   "blessure": "Right Leg Ankle",
+   "retour_espn": "2026-11-30",
+   "retour_commentaire": null,
+   "commentaire": "Jaquez (ankle) has been downgraded to questionable for Monday's game against the Spurs.",
+   "date": "2026-11-30"
+  },
   "myles turner": {
    "nom": "Myles Turner",
    "statut": "Out",
@@ -505,13 +532,13 @@
    "commentaire": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
    "date": "2026-10-29"
   },
-  "zion williamson": {
-   "nom": "Zion Williamson",
-   "statut": "Day-To-Day",
-   "blessure": "Left Leg Thigh",
-   "retour_espn": "2026-11-30",
+  "trey murphy": {
+   "nom": "Trey Murphy III",
+   "statut": "Out",
+   "blessure": "Leg Knee",
+   "retour_espn": "2026-12-02",
    "retour_commentaire": null,
-   "commentaire": "Williamson (thigh) is out for Sunday's game against the Trail Blazers.",
+   "commentaire": "Murphy produced 30 points (9-16 FG, 4-8 3Pt, 8-8 FT), five rebounds, three assists and one steal in 35 minutes during Sunday's 112-109 loss to Portland.",
    "date": "2026-11-30"
   },
   "bennedict mathurin": {
@@ -810,6 +837,33 @@
    "retour_commentaire": null,
    "commentaire": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
    "date": "2026-10-21"
+  },
+  "keldon johnson": {
+   "nom": "Keldon Johnson",
+   "statut": "Day-To-Day",
+   "blessure": "Left Leg Knee",
+   "retour_espn": "2026-11-30",
+   "retour_commentaire": null,
+   "commentaire": "Johnson (knee) is questionable for Monday's game against Milwaukee due to left knee soreness.",
+   "date": "2026-11-30"
+  },
+  "dylan harper": {
+   "nom": "Dylan Harper",
+   "statut": "Out",
+   "blessure": "Left Torso Hip",
+   "retour_espn": "2026-12-02",
+   "retour_commentaire": null,
+   "commentaire": "Harper (hip) has been ruled out for Monday's game against Milwaukee due to left hip external rotator management.",
+   "date": "2026-11-30"
+  },
+  "victor wembanyama": {
+   "nom": "Victor Wembanyama",
+   "statut": "Out",
+   "blessure": "Torso Back",
+   "retour_espn": "2026-12-02",
+   "retour_commentaire": null,
+   "commentaire": "Wembanyama (back) has been ruled out for Monday's game against Milwaukee.",
+   "date": "2026-11-30"
   },
   "tobias harris": {
    "nom": "Tobias Harris",
