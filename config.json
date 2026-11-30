@@ -37,11 +37,7 @@
     "V.Wembanyama"
   ],
   "malus_back_to_back": 0.92,
-  "idees": [
-    "D.Avdija>?@1+N.Traore>?@2",
-    "F.Wagner>K.George@1+D.Avdija>?@2",
-    "D.Avdija>?@2+N.Traore>?@2"
-  ],
+  "idees": [],
   "transferts_payants": false,
   "seuil_joker": 300,
   "seuil_joker_debut": 400,
