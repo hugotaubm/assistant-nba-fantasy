@@ -95,7 +95,7 @@ def sonde():
         _, _, fx = appel("GET", f"fixtures/?event={ev}")
         eqs = {t["id"]: t["short_name"] for t in boot["teams"]}
         for f in fx if isinstance(fx, list) else []:
-            if False: print(f"  match {eqs.get(f['team_a'])} {f.get('team_a_score')} @ {eqs.get(f['team_h'])} {f.get('team_h_score')} | "
+            print(f"  match {eqs.get(f['team_a'])} {f.get('team_a_score')} @ {eqs.get(f['team_h'])} {f.get('team_h_score')} | "
                   f"commencé {f.get('started')} fini {f.get('finished') or f.get('finished_provisional')} | {f.get('kickoff_time')}")
     except Exception as ex:
         print(f"(direct indisponible : {ex!r})")
