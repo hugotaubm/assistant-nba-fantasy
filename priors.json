@@ -4421,13 +4421,9 @@
 "age": 26,
 "b2b_n": 0,
 "min_proj": 33.1,
-"rang_poste": 5,
+"rang_poste": 1,
 "poste_espn": "PG",
-"devant": [
-"Andrew Nembhard",
-"T.J. McConnell",
-"Braden Smith"
-],
+"devant": [],
 "presaison_matchs": 3,
 "presaison_min": 18.0
 },
@@ -4447,9 +4443,10 @@
 "presence": 0.87,
 "age": 34,
 "min_proj": 17.8,
-"rang_poste": 2,
+"rang_poste": 3,
 "poste_espn": "PG",
 "devant": [
+"Tyrese Haliburton",
 "Andrew Nembhard"
 ]
 },
@@ -4491,9 +4488,11 @@
 "presence": 0.82,
 "age": 26,
 "min_proj": 30.7,
-"rang_poste": 1,
+"rang_poste": 2,
 "poste_espn": "PG",
-"devant": [],
+"devant": [
+"Tyrese Haliburton"
+],
 "presaison_matchs": 3,
 "presaison_min": 19.3
 },
@@ -4516,9 +4515,9 @@
 "rang_poste": 6,
 "poste_espn": "PG",
 "devant": [
+"Tyrese Haliburton",
 "Andrew Nembhard",
-"T.J. McConnell",
-"Braden Smith"
+"T.J. McConnell"
 ],
 "presaison_matchs": 4,
 "presaison_min": 19.2
@@ -4717,10 +4716,10 @@
 "age": 23,
 "b2b_n": 0,
 "rang_poste": 3,
-"poste_espn": "PG",
+"poste_espn": "SG",
 "devant": [
-"Andrew Nembhard",
-"T.J. McConnell"
+"Kelly Oubre Jr.",
+"Quenton Jackson"
 ],
 "presaison_matchs": 4,
 "presaison_min": 15.8
@@ -5892,12 +5891,10 @@
 "b2b_presence": 0.83,
 "presence": 0.83,
 "age": 25,
-"rang_poste": 4,
-"poste_espn": "SF",
+"rang_poste": 2,
+"poste_espn": "PF",
 "devant": [
-"Ajay Mitchell",
-"Alex Caruso",
-"Kenrich Williams"
+"Aday Mara"
 ]
 },
 "289": {
@@ -6650,11 +6647,10 @@
 "min_proj": 26.8,
 "presaison_matchs": 3,
 "presaison_min": 17.3,
-"rang_poste": 3,
-"poste_espn": "PG",
+"rang_poste": 2,
+"poste_espn": "SG",
 "devant": [
-"Jalen Suggs",
-"Jevon Carter"
+"Anthony Black"
 ]
 },
 "324": {
@@ -7309,7 +7305,7 @@
 "b2b_presence": 1.0,
 "presence": 0.53,
 "age": 23,
-"rang_poste": 4,
+"rang_poste": 5,
 "poste_espn": "PG",
 "devant": [
 "Keyonte George",
@@ -8101,7 +8097,7 @@
 "rang_poste": 2,
 "poste_espn": "SG",
 "devant": [
-"Jared McCain"
+"Bennett Stirtz"
 ],
 "presaison_matchs": 3,
 "presaison_min": 16.0
@@ -8170,8 +8166,8 @@
 "poste_espn": "PF",
 "devant": [
 "Aday Mara",
-"Kenrich Williams",
-"Jaylin Williams"
+"Micah Peavy",
+"Kenrich Williams"
 ]
 },
 "397": {
@@ -8191,9 +8187,9 @@
 "age": 31,
 "min_proj": 15.4,
 "rang_poste": 2,
-"poste_espn": "PF",
+"poste_espn": "SF",
 "devant": [
-"Aday Mara"
+"Ajay Mitchell"
 ],
 "presaison_matchs": 4,
 "presaison_min": 16.5
@@ -8218,8 +8214,8 @@
 "poste_espn": "SF",
 "devant": [
 "Ajay Mitchell",
-"Alex Caruso",
-"Kenrich Williams"
+"Kenrich Williams",
+"Alex Caruso"
 ],
 "presaison_matchs": 3,
 "presaison_min": 21.7
@@ -8241,10 +8237,10 @@
 "age": 24,
 "min_proj": 19.0,
 "rang_poste": 3,
-"poste_espn": "PF",
+"poste_espn": "C",
 "devant": [
-"Aday Mara",
-"Kenrich Williams"
+"Isaiah Hartenstein",
+"Aday Mara"
 ]
 },
 "400": {
@@ -8267,7 +8263,7 @@
 "poste_espn": "PG",
 "devant": [
 "Shai Gilgeous-Alexander",
-"Bennett Stirtz",
+"Jared McCain",
 "Ajay Mitchell"
 ],
 "presaison_matchs": 2,
@@ -8311,7 +8307,7 @@
 "poste_espn": "PG",
 "devant": [
 "Shai Gilgeous-Alexander",
-"Bennett Stirtz",
+"Jared McCain",
 "Ajay Mitchell"
 ]
 },
@@ -8332,8 +8328,8 @@
 "poste_espn": "SF",
 "devant": [
 "Ajay Mitchell",
-"Alex Caruso",
-"Kenrich Williams"
+"Kenrich Williams",
+"Alex Caruso"
 ],
 "presaison_matchs": 5,
 "presaison_min": 23.6
@@ -8347,7 +8343,7 @@
 "malus_b2b": 1.022,
 "age": 20,
 "b2b_n": 0,
-"rang_poste": 4,
+"rang_poste": 5,
 "poste_espn": "C",
 "devant": [
 "Isaiah Hartenstein",
@@ -8371,9 +8367,11 @@
 "presence": 0.94,
 "age": 22,
 "min_proj": 24.7,
-"rang_poste": 1,
-"poste_espn": "SG",
-"devant": [],
+"rang_poste": 2,
+"poste_espn": "PG",
+"devant": [
+"Shai Gilgeous-Alexander"
+],
 "presaison_matchs": 4,
 "presaison_min": 18.2
 },
@@ -8427,11 +8425,9 @@
 "malus_b2b": 1.022,
 "age": 23,
 "b2b_n": 0,
-"rang_poste": 2,
-"poste_espn": "PG",
-"devant": [
-"Shai Gilgeous-Alexander"
-],
+"rang_poste": 1,
+"poste_espn": "SG",
+"devant": [],
 "presaison_matchs": 5,
 "presaison_min": 27.4
 },
@@ -8458,10 +8454,11 @@
 "presence": 0.94,
 "age": 35,
 "min_proj": 25.1,
-"rang_poste": 2,
+"rang_poste": 3,
 "poste_espn": "PF",
 "devant": [
-"Franz Wagner"
+"Franz Wagner",
+"Tristan da Silva"
 ],
 "presaison_matchs": 3,
 "presaison_min": 15.3
@@ -8548,8 +8545,8 @@
 "poste_espn": "SG",
 "devant": [
 "Anthony Black",
-"Desmond Bane",
-"Kevin Porter Jr."
+"Kevin Porter Jr.",
+"Desmond Bane"
 ],
 "presaison_matchs": 4,
 "presaison_min": 17.5
@@ -8618,8 +8615,8 @@
 "poste_espn": "PF",
 "devant": [
 "Franz Wagner",
-"Nikola Vucevic",
-"Tristan da Silva"
+"Tristan da Silva",
+"Nikola Vucevic"
 ]
 },
 "419": {
@@ -8642,8 +8639,8 @@
 "poste_espn": "PF",
 "devant": [
 "Franz Wagner",
-"Nikola Vucevic",
-"Tristan da Silva"
+"Tristan da Silva",
+"Nikola Vucevic"
 ],
 "presaison_matchs": 4,
 "presaison_min": 21.8
@@ -10222,9 +10219,9 @@
 "rang_poste": 6,
 "poste_espn": "SG",
 "devant": [
-"Jared McCain",
+"Bennett Stirtz",
 "Alex Caruso",
-"Bennett Stirtz"
+"Jared McCain"
 ],
 "presaison_matchs": 5,
 "presaison_min": 22.2
@@ -10421,9 +10418,9 @@
 "rang_poste": 8,
 "poste_espn": "PF",
 "devant": [
+"Devin Vassell",
 "Julian Champagnie",
-"Carter Bryant",
-"Harrison Barnes"
+"Carter Bryant"
 ]
 },
 "505": {
@@ -10524,7 +10521,7 @@
 "rang_poste": 2,
 "poste_espn": "SF",
 "devant": [
-"Devin Vassell"
+"Dylan Harper"
 ],
 "presaison_matchs": 5,
 "presaison_min": 18.0
@@ -10545,9 +10542,11 @@
 "presence": 1.0,
 "age": 25,
 "min_proj": 26.7,
-"rang_poste": 1,
+"rang_poste": 2,
 "poste_espn": "PF",
-"devant": [],
+"devant": [
+"Devin Vassell"
+],
 "presaison_matchs": 4,
 "presaison_min": 21.5
 },
@@ -10592,7 +10591,7 @@
 "age": 26,
 "min_proj": 27.5,
 "rang_poste": 1,
-"poste_espn": "SF",
+"poste_espn": "PF",
 "devant": [],
 "presaison_matchs": 4,
 "presaison_min": 22.0
@@ -10654,9 +10653,10 @@
 "b2b_presence": 1.0,
 "presence": 0.9,
 "age": 20,
-"rang_poste": 2,
+"rang_poste": 3,
 "poste_espn": "PF",
 "devant": [
+"Devin Vassell",
 "Julian Champagnie"
 ],
 "presaison_matchs": 4,
@@ -10678,13 +10678,9 @@
 "presence": 0.96,
 "age": 20,
 "min_proj": 29.3,
-"rang_poste": 5,
-"poste_espn": "PG",
-"devant": [
-"De'Aaron Fox",
-"Jordan McLaughlin",
-"Ja'Kobi Gillespie"
-],
+"rang_poste": 1,
+"poste_espn": "SF",
+"devant": [],
 "presaison_matchs": 4,
 "presaison_min": 21.8
 },
@@ -10707,9 +10703,9 @@
 "rang_poste": 7,
 "poste_espn": "PF",
 "devant": [
+"Devin Vassell",
 "Julian Champagnie",
-"Carter Bryant",
-"Harrison Barnes"
+"Carter Bryant"
 ],
 "presaison_matchs": 4,
 "presaison_min": 12.0
@@ -10723,11 +10719,12 @@
 "malus_b2b": 1.022,
 "age": 22,
 "b2b_n": 0,
-"rang_poste": 3,
+"rang_poste": 4,
 "poste_espn": "PG",
 "devant": [
 "De'Aaron Fox",
-"Jordan McLaughlin"
+"Jordan McLaughlin",
+"Dylan Harper"
 ],
 "presaison_matchs": 5,
 "presaison_min": 14.0
@@ -11220,9 +11217,11 @@
 "presence": 0.91,
 "age": 26,
 "min_proj": 16.8,
-"rang_poste": 1,
+"rang_poste": 2,
 "poste_espn": "C",
-"devant": [],
+"devant": [
+"Jusuf Nurkic"
+],
 "presaison_matchs": 4,
 "presaison_min": 18.2
 },
@@ -11299,9 +11298,10 @@
 "b2b_presence": 1.0,
 "presence": 0.5,
 "age": 28,
-"rang_poste": 2,
+"rang_poste": 3,
 "poste_espn": "C",
 "devant": [
+"Jusuf Nurkic",
 "Jaxson Hayes"
 ],
 "presaison_matchs": 4,
@@ -11323,13 +11323,9 @@
 "presence": 0.78,
 "age": 32,
 "min_proj": 23.1,
-"rang_poste": 4,
+"rang_poste": 1,
 "poste_espn": "C",
-"devant": [
-"Jaxson Hayes",
-"Mo Bamba",
-"Kyle Filipowski"
-],
+"devant": [],
 "presaison_matchs": 1,
 "presaison_min": 11.0
 },
@@ -11923,6 +11919,6 @@
 "_source": "saison régulière 2025-26 (ESPN), mis à jour le 20/10/2026"
 },
 "roles": {
-"_source": "ESPN (hiérarchie + présaison), mis à jour le 30/11/2026"
+"_source": "ESPN (hiérarchie + présaison), mis à jour le 01/12/2026"
 }
 }
