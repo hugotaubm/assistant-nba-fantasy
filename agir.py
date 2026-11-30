@@ -348,6 +348,10 @@ def auto_titulaires(fenetre_min=150):
     if len(cible) != 5 or set(cible) == set(actuels):
         print(f"{heure} {plan.get('prochaine_nom')} : cinq déjà en place" if len(cible) == 5 else f"{heure} : cinq incomplet, rien fait")
         return
+    if any(c.get("name") in ("rich", "wildcard") and (c.get("is_pending") or c.get("status_for_entry") == "active")
+           for c in mt.get("chips", [])):
+        print(f"{heure} : All-Star ou wildcard actif ce soir, cinq laissé tel quel")
+        return
     ch = next((c for c in mt.get("chips", []) if c.get("name") == "phcapt"), {})
     cap = next((p["element"] for p in picks if p.get("is_captain")), None)
     if (ch.get("is_pending") or ch.get("status_for_entry") == "active") and cap not in cible:
