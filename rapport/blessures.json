@@ -1,5 +1,5 @@
 {
- "lu": "2026-11-30T20:34:58.225590+00:00",
+ "lu": "2026-11-30T20:53:02.405339+00:00",
  "joueurs": {
   "jock landale": {
    "nom": "Jock Landale",
@@ -100,13 +100,22 @@
    "commentaire": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.",
    "date": "2026-11-08"
   },
+  "leonard miller": {
+   "nom": "Leonard Miller",
+   "statut": "Day-To-Day",
+   "blessure": "Right Leg Hamstring",
+   "retour_espn": "2026-12-01",
+   "retour_commentaire": null,
+   "commentaire": "Miller (hamstring) is listed as questionable for Tuesday's game against New York.",
+   "date": "2026-11-30"
+  },
   "norman powell": {
    "nom": "Norman Powell",
    "statut": "Out",
    "blessure": "Right Leg Hamstring",
-   "retour_espn": "2026-12-01",
+   "retour_espn": "2026-12-03",
    "retour_commentaire": null,
-   "commentaire": "Powell (hamstring) is \"getting better\" but did not participate in Monday's practice, K.C. Johnson of Chicago Sports Network reports.",
+   "commentaire": "Powell (hamstring) has been ruled out for Tuesday's game against the Knicks.",
    "date": "2026-11-30"
   },
   "josh giddey": {
@@ -115,7 +124,7 @@
    "blessure": "Right Leg Ankle",
    "retour_espn": "2026-12-01",
    "retour_commentaire": null,
-   "commentaire": "Giddey (ankle) participated in Monday's practice, K.C. Johnson of Chicago Sports Network reports.",
+   "commentaire": "Giddey (ankle) is listed as probable for Tuesday's game against New York.",
    "date": "2026-11-30"
   },
   "caleb wilson": {
@@ -313,7 +322,7 @@
    "blessure": "Right Torso Abdomen",
    "retour_espn": "2026-12-07",
    "retour_commentaire": null,
-   "commentaire": "Curry (abdomen) told reporters he expects to return to play next week, Brett Siegel of ClutchPoints.com reports.",
+   "commentaire": "Curry is expected to join the Warriors in full practices at the end of the week and could return as soon as next Monday against the Pelicans, Nick Friedell of The Athletic reports.",
    "date": "2026-11-30"
   },
   "kristaps porzingis": {
@@ -532,23 +541,41 @@
    "commentaire": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
    "date": "2026-10-29"
   },
-  "trey murphy": {
-   "nom": "Trey Murphy III",
-   "statut": "Out",
-   "blessure": "Leg Knee",
-   "retour_espn": "2026-12-02",
-   "retour_commentaire": null,
-   "commentaire": "Murphy produced 30 points (9-16 FG, 4-8 3Pt, 8-8 FT), five rebounds, three assists and one steal in 35 minutes during Sunday's 112-109 loss to Portland.",
-   "date": "2026-11-30"
-  },
   "bennedict mathurin": {
    "nom": "Bennedict Mathurin",
    "statut": "Out",
    "blessure": "Left Leg Foot",
    "retour_espn": "2026-11-30",
    "retour_commentaire": null,
-   "commentaire": "Mathurin (foot) has been ruled out for Sunday's game against Portland.",
-   "date": "2026-11-29"
+   "commentaire": "Mathurin (foot) is probable for Monday's game against the Kings.",
+   "date": "2026-11-30"
+  },
+  "herbert jones": {
+   "nom": "Herbert Jones",
+   "statut": "Out",
+   "blessure": "Right Leg Knee",
+   "retour_espn": "2026-12-02",
+   "retour_commentaire": null,
+   "commentaire": "Jones (knee) has been ruled out for Monday's game against the Kings.",
+   "date": "2026-11-30"
+  },
+  "yves missi": {
+   "nom": "Yves Missi",
+   "statut": "Out",
+   "blessure": "Left Leg Knee",
+   "retour_espn": "2026-12-02",
+   "retour_commentaire": null,
+   "commentaire": "Missi has been ruled out for Monday's game against the Kings due to left knee soreness.",
+   "date": "2026-11-30"
+  },
+  "trey murphy": {
+   "nom": "Trey Murphy III",
+   "statut": "Out",
+   "blessure": "Leg Knee",
+   "retour_espn": "2026-12-02",
+   "retour_commentaire": null,
+   "commentaire": "Murphy (knees) has been ruled out for Monday's game against the Kings.",
+   "date": "2026-11-30"
   },
   "julian reese": {
    "nom": "Julian Reese",

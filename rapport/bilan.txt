@@ -700,11 +700,11 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       S.Jones (DEN) : Thumb expected back 2026-12-02
       T.Murphy III (NOP) : Knee expected back 2026-12-02
       Y.Missi (NOP) : Knee expected back 2026-12-02
-  statut d | chances ce Gameday 100 | prochain 75 : 6 joueurs
+  statut d | chances ce Gameday 100 | prochain 75 : 7 joueurs
+      L.Miller (CHI) : Hamstring expected back 2026-12-01
       D.Gafford (DAL) : Shoulder expected back 2026-11-30
       A.Gordon (DEN) : Rest expected back 2026-11-30
       J.Murray (DEN) : Rest expected back 2026-11-30
-      C.Braun (DEN) : Illness expected back 2026-11-30
   statut i | chances ce Gameday 0 | prochain 25 : 5 joueurs
       S.Curry (GSW) : Abdomen expected back 2026-12-07
       M.Moody (GSW) : Knee expected back 2026-12-07
