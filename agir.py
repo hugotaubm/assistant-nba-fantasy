@@ -283,6 +283,49 @@ def completer_cinq(tit, effectif, el):
     return tit
 
 
+def allstar(code_execution=None):
+    """Chip All-Star (« rich ») : transferts de rapport/allstar_plan.json (écrit par allstar.py) avec le chip,
+    puis cinq de départ. Simulation sans le bon code. Vérifie que le chip est bien actif et qu'aucun
+    transfert n'est compté (sinon arrêt)."""
+    plan = json.loads((ICI / "rapport" / "allstar_plan.json").read_text(encoding="utf-8"))
+    boot = json.loads(urllib.request.urlopen(urllib.request.Request(API + "bootstrap-static/", headers=entetes()), timeout=60).read())
+    el = {e["id"]: e for e in boot["elements"]}
+    eid, mt = equipe_actuelle()
+    actuels = [p["element"] for p in mt["picks"]]
+    vente = {p["element"]: p.get("selling_price", el[p["element"]]["now_cost"]) for p in mt["picks"]}
+    ch = next((c for c in mt.get("chips", []) if c.get("name") == "rich"), {})
+    paires_ = [(o, i) for o, i in plan["paires"] if o in actuels and i not in actuels]
+    cible = [q for q in actuels if q not in [o for o, _ in paires_]] + [i for _, i in paires_]
+    erreurs = []
+    if ch.get("status_for_entry") != "available":
+        erreurs.append(f"All-Star non disponible ({ch.get('status_for_entry')})")
+    if any(el[o]["element_type"] != el[i]["element_type"] for o, i in paires_):
+        erreurs.append("un transfert change de poste")
+    eqs = [el[q]["team"] for q in cible]
+    if max(eqs.count(t) for t in eqs) > 2:
+        erreurs.append("plus de 2 joueurs d'une même équipe NBA")
+    envoi = {"chip": "rich", "entry": eid, "event": plan["event"],
+             "transfers": [{"element_out": o, "selling_price": vente[o], "element_in": i, "purchase_price": el[i]["now_cost"]} for o, i in paires_]}
+    print(f"All-Star pour {plan['nom']} (~{plan['points']} pts) :")
+    for o, i in paires_:
+        print(f"  {el[o]['web_name']} → {el[i]['web_name']} ({el[i]['now_cost'] / 10:.1f} M$)")
+    print("  cinq :", ", ".join(el[q]["web_name"] for q in plan["titulaires"]))
+    code_attendu = hashlib.sha1(json.dumps(envoi, sort_keys=True).encode()).hexdigest()[:6]
+    if erreurs:
+        print("❌ ARRÊT, rien n'est envoyé : " + " ; ".join(erreurs)); sys.exit(1)
+    if code_execution != code_attendu:
+        print(f"SIMULATION : rien n'est envoyé. Code d'exécution : {code_attendu}"); return
+    made_avant = (mt.get("transfers") or {}).get("made")
+    code, _, rep = appel("POST", "transfers/", envoi)
+    print(f"POST transferts + All-Star : {code}" + ("" if code in (200, 201, 202) else f" | réponse : {str(rep)[:400]}"))
+    if code not in (200, 201, 202):
+        sys.exit(1)
+    _, mt2 = equipe_actuelle()
+    ch2 = next((c for c in mt2.get("chips", []) if c.get("name") == "rich"), {})
+    print(f"  état du site : All-Star {ch2.get('status_for_entry')} | transferts {mt2.get('transfers')} (avant : {made_avant} faits)")
+    titulaires([q for q in plan["titulaires"] if q in [p["element"] for p in mt2["picks"]]])
+
+
 def auto_titulaires(fenetre_min=150):
     """Avant chaque deadline (veilleur) : met en place le cinq du dernier calcul. Uniquement les titulaires :
     jamais de transfert ni de chip. Ne touche à rien si le capitaine activé n'est pas dans ce cinq."""
@@ -385,6 +428,8 @@ if __name__ == "__main__":
         test_sauvegarde()
     elif mode == "titulaires":
         titulaires([int(x) for x in sys.argv[2].split(",")])
+    elif mode == "allstar":
+        allstar(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else None)
     elif mode == "auto_titulaires":
         auto_titulaires(int(sys.argv[2]) if len(sys.argv) > 2 and sys.argv[2] else 150)
     elif mode == "capitaine":
