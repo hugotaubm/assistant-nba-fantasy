@@ -675,7 +675,7 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
-  statut i | chances ce Gameday 25 | prochain 25 : 41 joueurs
+  statut i | chances ce Gameday 25 | prochain 25 : 42 joueurs
       J.Landale (ATL) : Toe expected back 2026-12-01
       M.Robinson (BOS) : Illness expected back 2026-11-30
       M.Wagner (BKN) : Knee expected back 2026-12-02
@@ -715,12 +715,13 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       R.Zikarsky (MIN) : Ankle expected back 2026-12-04
       J.Reese (NOP) : Knee expected back 2026-12-01
       K.Johnson (SAS) : Knee expected back 2026-11-30
+  statut i | chances ce Gameday 75 | prochain 25 : 3 joueurs
+      J.Hart (NYK) : Calf expected back 2026-12-01
+      Z.LaVine (SAC) : Knee expected back 2026-12-02
+      S.Mykhailiuk (UTA) : Calf expected back 2026-12-01
   statut d | chances ce Gameday None | prochain 75 : 2 joueurs
       K.Huerter (DET) : Calf expected back 2026-11-30
       P.Reed (DET) : Wrist expected back 2026-11-30
-  statut i | chances ce Gameday 75 | prochain 25 : 2 joueurs
-      J.Hart (NYK) : Calf expected back 2026-12-01
-      S.Mykhailiuk (UTA) : Calf expected back 2026-12-01
   statut i | chances ce Gameday 100 | prochain 75 : 1 joueurs
       I.Crawford (HOU) : Knee expected back 2026-12-01
   statut d | chances ce Gameday 0 | prochain 0 : 1 joueurs
@@ -731,8 +732,6 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Turner (MIL) : Knee expected back 2027-01-12
   statut i | chances ce Gameday None | prochain 25 : 1 joueurs
       H.Jones (NOP) : Knee expected back 2026-12-02
-  statut i | chances ce Gameday 75 | prochain 75 : 1 joueurs
-      Z.LaVine (SAC) : Knee expected back 2026-11-30
   statut s | chances ce Gameday 100 | prochain 25 : 1 joueurs
       F.Okpara (WAS) : Suspension expected back 2026-12-12
 

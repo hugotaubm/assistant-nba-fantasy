@@ -1,5 +1,5 @@
 {
- "lu": "2026-11-30T21:05:03.014099+00:00",
+ "lu": "2026-11-30T21:24:59.732757+00:00",
  "joueurs": {
   "jock landale": {
    "nom": "Jock Landale",
@@ -847,13 +847,22 @@
    "commentaire": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",
    "date": "2026-08-24"
   },
+  "maxime raynaud": {
+   "nom": "Maxime Raynaud",
+   "statut": "Out",
+   "blessure": "Right Leg Knee",
+   "retour_espn": "2026-12-02",
+   "retour_commentaire": null,
+   "commentaire": "Raynaud (knee) was recalled from the G League's Stockton Kings on Monday, James Ham of ESPN 1320 Sacramento reports.",
+   "date": "2026-11-30"
+  },
   "zach lavine": {
    "nom": "Zach LaVine",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Right Leg Knee",
-   "retour_espn": "2026-11-30",
+   "retour_espn": "2026-12-02",
    "retour_commentaire": null,
-   "commentaire": "LaVine (knee) has been ruled out for Sunday's game against Minnesota.",
+   "commentaire": "LaVine (knee) has been ruled out for Monday's game against the Pelicans.",
    "date": "2026-11-30"
   },
   "ben simmons": {
