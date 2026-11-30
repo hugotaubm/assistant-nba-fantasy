@@ -1,8 +1,8 @@
-Calcul lancé le 30/11/2026 à 23:36:24
+Calcul lancé le 30/11/2026 à 23:47:01
 ----------------------------------------
 Récupération des données…
 Optimisation (jusqu'à deux minutes)…
-  (force des conseils : 19 s)
+  (force des conseils : 21 s)
 
 === Gameweek 7 — prochaine deadline : Gameweek 7 - Day 1 le mar. 01/12 00h30 (heure de Paris) ===
 Équipe lue depuis : my-team (connecté, à jour en direct) | Banque : 0.1 M$ | Transferts gratuits restants : 2 | Capitaine dispo : non
@@ -11,7 +11,6 @@ Optimisation (jusqu'à deux minutes)…
   - J.Randle joue le Day 1 mais est sur ton banc (conseillé titulaire)
   - D.Acuff Jr. joue le Day 1 mais est sur ton banc (conseillé titulaire)
 
-Changements depuis le calcul de 22h33 : nouveau transfert S.Gilgeous-Alexander → D.Daniels, nouveau transfert A.Mitchell → J.Holiday, plus de transfert V.Wembanyama → C.Flagg, plus de transfert N.Traore → J.Holiday, titulaires modifiés. Raison probable : pas de nouvelle info : simple écart entre plans presque équivalents.
 ⭐ All-Star (si c'est bien « budget illimité pour un Gameday, puis retour à ton équipe ») : gain par soir GW7 Day 1 (14 équipes) +1 | GW7 Day 2 (16 équipes) +124 | GW7 Day 3 (22 équipes) +14 | GW7 Day 4 (6 équipes) +147 | GW7 Day 5 (4 équipes) +142 | GW7 Day 6 (4 équipes) +131 | GW7 Day 7 (14 équipes) +18. Meilleur soir : GW7 Day 4, 233 pts attendus au lieu de 86, avec G.Antetokounmpo, D.Mitchell, T.Young, J.Harden, B.Adebayo.
 🏆 Ligue First Team : 82e sur 647 (+3 depuis le 29/11), 24 pts du rang juste devant, 1009 pts du 1er · devant toi, 75 sur 81 ont déjà joué leur wildcard et 42 leur All-Star · tes joueurs chez les 81 équipes devant toi : D.Acuff Jr. 76, C.Flagg 23, L.Doncic 9, A.Mitchell 9, T.Young 3, A.Sengun 3, J.Randle 2, S.Gilgeous-Alexander 1, N.Jokic 1, J.Tatum 1
 📅 Jours creux du plan conseillé — semaine suivante : Day 1 3 vide(s), Day 2 5 vide(s), Day 5 1 vide(s) | semaine d'après (Gameweek 9, sans transfert) : 37 matchs pour ton effectif, 3 place(s) vide(s) ; joueurs dispo par jour : 6-3-7-4-6-5-6
@@ -67,4 +66,4 @@ Sources : joueurs = en ligne, calendrier (fantasy) = en ligne, calendrier (NBA) 
 
 Rapport enregistré : /home/runner/work/assistant-nba-fantasy/assistant-nba-fantasy/rapport.html
 ----------------------------------------
-Terminé le 30/11/2026 à 23:36:46 (code de sortie : 0)
+Terminé le 30/11/2026 à 23:47:25 (code de sortie : 0)

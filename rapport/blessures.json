@@ -1,5 +1,5 @@
 {
- "lu": "2026-11-30T22:36:25.489279+00:00",
+ "lu": "2026-11-30T22:47:02.556713+00:00",
  "joueurs": {
   "jock landale": {
    "nom": "Jock Landale",
@@ -208,6 +208,15 @@
    "commentaire": "Biberovic (heel) is out for Friday's game against the Suns.",
    "date": "2026-11-26"
   },
+  "jamal murray": {
+   "nom": "Jamal Murray",
+   "statut": "Out",
+   "blessure": "Other Rest",
+   "retour_espn": "2026-12-02",
+   "retour_commentaire": null,
+   "commentaire": "Murray (knee) is questionable for Monday's game against Detroit due to left knee injury management.",
+   "date": "2026-11-30"
+  },
   "spencer jones": {
    "nom": "Spencer Jones",
    "statut": "Out",
@@ -242,15 +251,6 @@
    "retour_espn": "2026-11-30",
    "retour_commentaire": null,
    "commentaire": "Braun is questionable for Monday's game against the Pistons due to an illness.",
-   "date": "2026-11-30"
-  },
-  "jamal murray": {
-   "nom": "Jamal Murray",
-   "statut": "Day-To-Day",
-   "blessure": "Other Rest",
-   "retour_espn": "2026-11-30",
-   "retour_commentaire": null,
-   "commentaire": "Murray (knee) is questionable for Monday's game against Detroit due to left knee injury management.",
    "date": "2026-11-30"
   },
   "paul reed": {
@@ -315,6 +315,33 @@
    "retour_commentaire": "2026-12-22",
    "commentaire": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
    "date": "2026-11-24"
+  },
+  "brandin podziemski": {
+   "nom": "Brandin Podziemski",
+   "statut": "Day-To-Day",
+   "blessure": "Left Leg Knee",
+   "retour_espn": "2026-12-01",
+   "retour_commentaire": null,
+   "commentaire": "Podziemski (knee) is questionable for Tuesday's game against the Jazz.",
+   "date": "2026-11-30"
+  },
+  "gui santos": {
+   "nom": "Gui Santos",
+   "statut": "Day-To-Day",
+   "blessure": "Left Leg Knee",
+   "retour_espn": "2026-12-01",
+   "retour_commentaire": null,
+   "commentaire": "Santos (knee) is available for Sunday's game against the Clippers.",
+   "date": "2026-11-30"
+  },
+  "de anthony melton": {
+   "nom": "De'Anthony Melton",
+   "statut": "Day-To-Day",
+   "blessure": "Right Leg Ankle",
+   "retour_espn": "2026-12-01",
+   "retour_commentaire": null,
+   "commentaire": "Melton is questionable for Tuesday's game against the Jazz due to right ankle soreness.",
+   "date": "2026-11-30"
   },
   "stephen curry": {
    "nom": "Stephen Curry",

@@ -215,7 +215,11 @@
  },
  "40": {
   "resume": "✅ J.Randle, C.Flagg, N.Jokic (B2B), L.Doncic (B2B), D.Acuff Jr. (B2B)\n🔁 Aucun transfert\n⭐ Capitaine : non\n⚠️ J.Randle joue le Day 1 mais est sur ton banc (conseillé titulaire)\n⚠️ D.Acuff Jr. joue le Day 1 mais est sur ton banc (conseillé titulaire)",
-  "resume_envoye": "J.Randle joue le Day 1 mais est sur ton banc (conseillé titulaire)\nD.Acuff Jr. joue le Day 1 mais est sur ton banc (conseillé titulaire)\n✅ J.Randle, C.Flagg, N.Jokic (B2B), L.Doncic (B2B), D.Acuff Jr. (B2B)\n🔁 Aucun transfert\n⭐ Capitaine : non\n⚠️ J.Randle joue le Day 1 mais est sur ton banc (conseillé titulaire)\n⚠️ D.Acuff Jr. joue le Day 1 mais est sur ton banc (conseillé titulaire)",
-  "a": "2026-11-30T21:04:57.982162+00:00"
+  "resume_envoye": "✅ J.Randle, C.Flagg, N.Jokic (B2B), L.Doncic (B2B), D.Acuff Jr. (B2B)\n🔁 Aucun transfert\n⭐ Capitaine : non\n⚠️ J.Randle joue le Day 1 mais est sur ton banc (conseillé titulaire)\n⚠️ D.Acuff Jr. joue le Day 1 mais est sur ton banc (conseillé titulaire)",
+  "a": "2026-11-30T21:04:57.982162+00:00",
+  "c": [
+   "J.Randle joue le Day 1 mais est sur ton banc (conseillé titulaire)",
+   "D.Acuff Jr. joue le Day 1 mais est sur ton banc (conseillé titulaire)"
+  ]
  }
 }
