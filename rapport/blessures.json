@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-01T22:02:18.096016+00:00",
+ "lu": "2026-12-01T22:44:37.971732+00:00",
  "joueurs": {
   "nickeil alexander walker": {
    "nom": "Nickeil Alexander-Walker",
@@ -54,15 +54,6 @@
    "retour_commentaire": null,
    "commentaire": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
    "date": "2026-09-21"
-  },
-  "paul george": {
-   "nom": "Paul George",
-   "statut": "Day-To-Day",
-   "blessure": "Other Rest",
-   "retour_espn": "2026-12-02",
-   "retour_commentaire": null,
-   "commentaire": "George (rest) has been ruled out for Monday's game against the Mavericks, Justin Turpin of WEEI.com reports.",
-   "date": "2026-12-01"
   },
   "moritz wagner": {
    "nom": "Moritz Wagner",
@@ -126,6 +117,15 @@
    "retour_commentaire": "2026-12-24",
    "commentaire": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
    "date": "2026-11-12"
+  },
+  "james harden": {
+   "nom": "James Harden",
+   "statut": "Day-To-Day",
+   "blessure": "Other Illness",
+   "retour_espn": "2026-12-01",
+   "retour_commentaire": null,
+   "commentaire": "Harden (illness) is listed as questionable for Tuesday's game against the Pacers.",
+   "date": "2026-12-01"
   },
   "norchad omier": {
    "nom": "Norchad Omier",
@@ -199,49 +199,31 @@
    "commentaire": "Biberovic (heel) is out for Friday's game against the Suns.",
    "date": "2026-11-26"
   },
-  "spencer jones": {
-   "nom": "Spencer Jones",
-   "statut": "Day-To-Day",
-   "blessure": "Left Arm Thumb",
-   "retour_espn": "2026-12-02",
-   "retour_commentaire": null,
-   "commentaire": "Jones (thumb) has been ruled out for Monday's game at Detroit.",
-   "date": "2026-12-01"
-  },
-  "jamal murray": {
-   "nom": "Jamal Murray",
-   "statut": "Day-To-Day",
-   "blessure": "Leg Knee",
-   "retour_espn": "2026-12-02",
-   "retour_commentaire": null,
-   "commentaire": "Murray (knee) is out for Monday's game against Detroit, Bennett Durando of The Denver Post reports.",
-   "date": "2026-12-01"
-  },
-  "aaron gordon": {
-   "nom": "Aaron Gordon",
-   "statut": "Day-To-Day",
-   "blessure": "Other Rest",
-   "retour_espn": "2026-12-02",
-   "retour_commentaire": null,
-   "commentaire": "Gordon (knee/rest) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports.",
-   "date": "2026-12-01"
-  },
-  "demar derozan": {
-   "nom": "DeMar DeRozan",
-   "statut": "Day-To-Day",
-   "blessure": "Torso Back",
-   "retour_espn": "2026-12-02",
-   "retour_commentaire": null,
-   "commentaire": "DeRozan (back) has been ruled out for Monday's game against Detroit, Bennett Durando of The Denver Post reports.",
-   "date": "2026-12-01"
-  },
   "christian braun": {
    "nom": "Christian Braun",
    "statut": "Day-To-Day",
    "blessure": "Other Illness",
    "retour_espn": "2026-12-02",
    "retour_commentaire": null,
-   "commentaire": "Braun (illness) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports.",
+   "commentaire": "Braun (illness) is listed as questionable for Wednesday's game versus Philadelphia.",
+   "date": "2026-12-01"
+  },
+  "spencer jones": {
+   "nom": "Spencer Jones",
+   "statut": "Out",
+   "blessure": "Left Arm Thumb",
+   "retour_espn": "2026-12-06",
+   "retour_commentaire": null,
+   "commentaire": "Jones (thumb) has been ruled out for Wednesday's game against the 76ers.",
+   "date": "2026-12-01"
+  },
+  "cade cunningham": {
+   "nom": "Cade Cunningham",
+   "statut": "Out",
+   "blessure": "Leg Knee",
+   "retour_espn": "2026-12-02",
+   "retour_commentaire": null,
+   "commentaire": "Cunningham (knee) is listed as questionable for Wednesday's game versus Memphis.",
    "date": "2026-12-01"
   },
   "paul reed": {
@@ -250,7 +232,7 @@
    "blessure": "Right Arm Wrist",
    "retour_espn": "2026-12-02",
    "retour_commentaire": null,
-   "commentaire": "Reed (wrist) has been ruled out for Monday's game against the Nuggets.",
+   "commentaire": "Reed (wrist) is questionable for Wednesday's game against the Grizzlies.",
    "date": "2026-12-01"
   },
   "kevin huerter": {
@@ -259,25 +241,16 @@
    "blessure": "Left Leg Calf",
    "retour_espn": "2026-12-02",
    "retour_commentaire": null,
-   "commentaire": "Huerter (calf) is out for Monday's meeting with the Nuggets.",
+   "commentaire": "Huerter (calf) is questionable for Wednesday's game against the Grizzlies.",
    "date": "2026-12-01"
   },
   "jalen duren": {
    "nom": "Jalen Duren",
    "statut": "Out",
    "blessure": "Right Leg Hamstring",
-   "retour_espn": "2026-12-02",
+   "retour_espn": "2026-12-05",
    "retour_commentaire": null,
    "commentaire": "Duren (hamstring) has been ruled out for Monday's game against the Nuggets.",
-   "date": "2026-11-30"
-  },
-  "cade cunningham": {
-   "nom": "Cade Cunningham",
-   "statut": "Out",
-   "blessure": "Leg Knee",
-   "retour_espn": "2026-12-02",
-   "retour_commentaire": null,
-   "commentaire": "Cunningham (knee) has been ruled out for Monday's game against Denver.",
    "date": "2026-11-30"
   },
   "ebuka okorie": {
@@ -586,13 +559,13 @@
    "commentaire": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
    "date": "2026-10-29"
   },
-  "yves missi": {
-   "nom": "Yves Missi",
+  "bennedict mathurin": {
+   "nom": "Bennedict Mathurin",
    "statut": "Day-To-Day",
-   "blessure": "Left Leg Knee",
+   "blessure": "Leg Foot",
    "retour_espn": "2026-12-02",
    "retour_commentaire": null,
-   "commentaire": "Missi has been ruled out for Monday's game against the Kings due to left knee soreness.",
+   "commentaire": "Mathurin (foot) is questionable for Wednesday's game against the Lakers.",
    "date": "2026-12-01"
   },
   "trey murphy": {
@@ -601,7 +574,7 @@
    "blessure": "Leg Knee",
    "retour_espn": "2026-12-02",
    "retour_commentaire": null,
-   "commentaire": "Murphy (knees) has been ruled out for Monday's game against the Kings.",
+   "commentaire": "Murphy (knees) is probable for Wednesday's game against the Lakers.",
    "date": "2026-12-01"
   },
   "herbert jones": {
@@ -610,7 +583,16 @@
    "blessure": "Right Leg Knee",
    "retour_espn": "2026-12-02",
    "retour_commentaire": null,
-   "commentaire": "Jones (knee) has been ruled out for Monday's game against the Kings.",
+   "commentaire": "Jones (knee) is questionable for Wednesday's game against the Lakers.",
+   "date": "2026-12-01"
+  },
+  "yves missi": {
+   "nom": "Yves Missi",
+   "statut": "Day-To-Day",
+   "blessure": "Left Leg Knee",
+   "retour_espn": "2026-12-02",
+   "retour_commentaire": null,
+   "commentaire": "Missi has been ruled out for Monday's game against the Kings due to left knee soreness.",
    "date": "2026-12-01"
   },
   "julian reese": {
