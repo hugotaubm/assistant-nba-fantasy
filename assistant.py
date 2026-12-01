@@ -452,8 +452,8 @@ def projeter(boot, cfg, saison_commencee, saison=None):
             dispo_prochain = 0.0
             info = None
         elif e["web_name"] in cfg.get("presents_prochain", []) and cfg.get("absents_prochain_event") == PROCHAIN[0]:
-            dispo_prochain = 1.0   # annoncé présent au prochain match (info donnée à la main)
-            info = None
+            # annoncé présent et rétabli (info donnée à la main) : plus de décote blessure, ni ce soir ni après
+            dispo_prochain, dispo, retour, info = 1.0, 1.0, None, None
         # ESPN plus à jour que le jeu pour le prochain match (« questionable » = 50 %, etc.) : on la suit
         # quand elle est plus optimiste, sinon un joueur incertain sort du cinq alors qu'il peut jouer
         if info and statut != "a" and info.get("date") and info["date"] >= (dt.date.today() - dt.timedelta(days=1)).isoformat():
