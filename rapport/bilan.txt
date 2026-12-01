@@ -672,10 +672,10 @@ CALIBRATION DU MODÈLE (points réels / points attendus, par rang)
   rang 3+  : 2981 joueurs-matchs | réel   15824 / attendu   13122 = 1.21 → facteur appliqué 1.150
   rang ?   :  644 joueurs-matchs | réel    1833 / attendu    2827 = 0.65 → facteur appliqué 0.750
 Erreur restante du modèle par tranche de prix (après la calibration par rang) :
-  10-15 M$  : 1529 joueurs-matchs | réel   47652 / attendu   46070 = 1.03 → facteur appliqué 1.034
-  7-10 M$   : 2057 joueurs-matchs | réel   42419 / attendu   40944 = 1.04 → facteur appliqué 1.036
-  < 7 M$    : 4491 joueurs-matchs | réel   31573 / attendu   30215 = 1.04 → facteur appliqué 1.044
-  ≥ 15 M$   :  476 joueurs-matchs | réel   21582 / attendu   20626 = 1.05 → facteur appliqué 1.045
+  10-15 M$  : 1529 joueurs-matchs | réel   47652 / attendu   46081 = 1.03 → facteur appliqué 1.034
+  7-10 M$   : 2057 joueurs-matchs | réel   42419 / attendu   40953 = 1.04 → facteur appliqué 1.035
+  < 7 M$    : 4491 joueurs-matchs | réel   31573 / attendu   30218 = 1.04 → facteur appliqué 1.044
+  ≥ 15 M$   :  476 joueurs-matchs | réel   21582 / attendu   20632 = 1.05 → facteur appliqué 1.045
 
 Vérification du barème (points du jeu vs formule des projections) :
   Statistiques fournies par le jeu : ['assists', 'blocks', 'can_auto_sub_in', 'can_auto_sub_out', 'in_dreamteam', 'minutes', 'played', 'points_scored', 'rebounds', 'steals', 'total_points']
@@ -685,7 +685,7 @@ Vérification du barème (points du jeu vs formule des projections) :
 ======================================================================
 STATUTS DU JEU (joueurs non disponibles à 100 %)
 ======================================================================
-  statut i | chances ce Gameday 25 | prochain 25 : 56 joueurs
+  statut i | chances ce Gameday 25 | prochain 25 : 52 joueurs
       J.Landale (ATL) : Toe expected back 2026-12-04
       P.George (BOS) : Rest expected back 2026-12-02
       M.Wagner (BKN) : Knee expected back 2026-12-07
@@ -695,12 +695,12 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
-  statut i | chances ce Gameday 0 | prochain 0 : 33 joueurs
+  statut i | chances ce Gameday 0 | prochain 0 : 31 joueurs
       M.Gueye (ATL) : Foot expected back 2026-12-12
       A.Newell (ATL) : Toe expected back 2027-03-17
       C.McCollum (ATL) : Calf expected back 2026-12-19
       N.Traore (BKN) : Hamstring expected back 2027-01-27
-  statut u | chances ce Gameday 0 | prochain 0 : 15 joueurs
+  statut u | chances ce Gameday 0 | prochain 0 : 17 joueurs
       K.Gilbert (ATL) : Knee expected back 2027-01-01
       H.Veesaar (ATL) : Knee expected back 2027-07-01
       R.Dillingham (CHI) : Wrist expected back 2027-01-01
@@ -715,16 +715,25 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       B.Podziemski (GSW) : Knee expected back 2026-12-01
       G.Santos (GSW) : Knee expected back 2026-12-01
       D.Melton (GSW) : Ankle expected back 2026-12-01
-  statut i | chances ce Gameday 75 | prochain 25 : 3 joueurs
+  statut i | chances ce Gameday 75 | prochain 25 : 4 joueurs
       K.Huerter (DET) : Calf expected back 2026-12-02
       P.Reed (DET) : Wrist expected back 2026-12-02
+      I.Crawford (HOU) : Knee expected back 2026-12-06
       J.Jaquez Jr. (MIL) : Ankle expected back 2026-12-02
-  statut i | chances ce Gameday 75 | prochain 75 : 1 joueurs
-      I.Crawford (HOU) : Knee expected back 2026-12-01
+  statut i | chances ce Gameday 25 | prochain 75 : 3 joueurs
+      Y.Niederhäuser (LAC) : Toe expected back 2026-12-02
+      L.Ball (MIN) : Ankle expected back 2026-12-02
+      J.Hart (NYK) : Calf expected back 2026-12-02
+  statut d | chances ce Gameday 100 | prochain 75 : 1 joueurs
+      N.Alexander-Walker (ATL) : Illness expected back 2026-12-01
+  statut i | chances ce Gameday None | prochain 0 : 1 joueurs
+      N.Omier (CLE) : Foot expected back 2027-01-13
+  statut i | chances ce Gameday 100 | prochain 25 : 1 joueurs
+      F.VanVleet (HOU) : Rest expected back 2026-12-06
   statut d | chances ce Gameday 0 | prochain 0 : 1 joueurs
       J.Grant (MEM) : Calf expected back 2026-12-12
-  statut d | chances ce Gameday 100 | prochain 75 : 1 joueurs
-      J.Clarkson (NYK) : Foot expected back 2026-12-01
+  statut i | chances ce Gameday 100 | prochain 75 : 1 joueurs
+      J.Clarkson (NYK) : Foot expected back 2026-12-02
   statut d | chances ce Gameday 25 | prochain 75 : 1 joueurs
       C.Youngblood (POR) : Heel expected back 2026-12-01
   statut s | chances ce Gameday 25 | prochain 25 : 1 joueurs
