@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-01T20:51:35.460085+00:00",
+ "lu": "2026-12-01T21:09:47.457533+00:00",
  "joueurs": {
   "nickeil alexander walker": {
    "nom": "Nickeil Alexander-Walker",
@@ -811,6 +811,15 @@
    "commentaire": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
    "date": "2026-09-11"
   },
+  "robert williams": {
+   "nom": "Robert Williams III",
+   "statut": "Out",
+   "blessure": "Other Illness",
+   "retour_espn": "2026-12-03",
+   "retour_commentaire": null,
+   "commentaire": "Williams (illness) is out for Tuesday's game against the Timberwolves.",
+   "date": "2026-12-01"
+  },
   "chris youngblood": {
    "nom": "Chris Youngblood",
    "statut": "Out",
@@ -818,15 +827,6 @@
    "retour_espn": "2026-12-01",
    "retour_commentaire": null,
    "commentaire": "Youngblood (heel) is listed as questionable for Tuesday's game against the Timberwolves.",
-   "date": "2026-12-01"
-  },
-  "robert williams": {
-   "nom": "Robert Williams III",
-   "statut": "Day-To-Day",
-   "blessure": "Other Illness",
-   "retour_espn": "2026-12-01",
-   "retour_commentaire": null,
-   "commentaire": "Williams (illness) is questionable for Tuesday's game against the Timberwolves.",
    "date": "2026-12-01"
   },
   "yang hansen": {
