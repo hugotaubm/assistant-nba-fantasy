@@ -725,23 +725,21 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut i | chances ce Gameday 100 | prochain 25 : 8 joueurs
+  statut i | chances ce Gameday 100 | prochain 25 : 10 joueurs
       T.Haliburton (IND) : Hamstring expected back 2026-12-07
       T.McConnell (IND) : Hamstring expected back 2026-12-07
+      B.Ingram (LAC) : Achilles expected back 2026-12-06
       K.Jakučionis (MIL) : Coach's Decision expected back 2026-12-06
-      D.Barlow (PHI) : Back expected back 2026-12-04
-  statut i | chances ce Gameday 75 | prochain 25 : 4 joueurs
+  statut i | chances ce Gameday 75 | prochain 25 : 5 joueurs
+      Y.Niederhäuser (LAC) : Toe expected back 2026-12-06
       L.Ball (MIN) : Ankle expected back 2026-12-06
       B.Mathurin (NOP) : Foot expected back 2026-12-07
       J.Clarkson (NYK) : Foot expected back 2026-12-06
-      C.Youngblood (POR) : Heel expected back 2026-12-03
-  statut d | chances ce Gameday 100 | prochain 75 : 3 joueurs
-      L.James (PHI) : Back expected back 2026-12-02
+  statut d | chances ce Gameday 100 | prochain 75 : 4 joueurs
+      R.Hachimura (LAC) : Hamstring expected back 2026-12-02
+      R.Gobert (MIN) : Foot expected back 2026-12-02
       J.Green (PHX) : Illness expected back 2026-12-02
       S.Barnes (TOR) : Knee expected back 2026-12-02
-  statut i | chances ce Gameday 75 | prochain 75 : 2 joueurs
-      Y.Niederhäuser (LAC) : Toe expected back 2026-12-02
-      J.Hart (NYK) : Calf expected back 2026-12-02
   statut d | chances ce Gameday None | prochain 75 : 2 joueurs
       C.Ryan (MIL) : Ankle expected back 2026-12-02
       M.Dia (NOP) : Hip expected back 2026-12-02
@@ -752,6 +750,8 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       J.Landale (ATL) : Toe expected back 2026-12-02
   statut d | chances ce Gameday 0 | prochain 0 : 1 joueurs
       J.Grant (MEM) : Calf expected back 2026-12-12
+  statut i | chances ce Gameday 75 | prochain 75 : 1 joueurs
+      J.Hart (NYK) : Calf expected back 2026-12-02
   statut s | chances ce Gameday 25 | prochain 25 : 1 joueurs
       F.Okpara (WAS) : Suspension expected back 2026-12-12
 

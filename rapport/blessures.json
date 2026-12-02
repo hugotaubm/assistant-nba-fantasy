@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-02T21:09:01.452140+00:00",
+ "lu": "2026-12-02T22:41:09.241196+00:00",
  "joueurs": {
   "jock landale": {
    "nom": "Jock Landale",
@@ -229,7 +229,7 @@
   "cade cunningham": {
    "nom": "Cade Cunningham",
    "statut": "Out",
-   "blessure": "Leg Knee",
+   "blessure": "Right Leg Knee",
    "retour_espn": "2026-12-05",
    "retour_commentaire": null,
    "commentaire": "Cunningham (knee) is listed as out for Wednesday's game versus Memphis.",
@@ -363,11 +363,29 @@
   },
   "yanic konan niederhauser": {
    "nom": "Yanic Konan Niederhauser",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Right Leg Toe",
+   "retour_espn": "2026-12-06",
+   "retour_commentaire": null,
+   "commentaire": "Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports.",
+   "date": "2026-12-02"
+  },
+  "rui hachimura": {
+   "nom": "Rui Hachimura",
+   "statut": "Day-To-Day",
+   "blessure": "Leg Hamstring",
    "retour_espn": "2026-12-02",
    "retour_commentaire": null,
-   "commentaire": "Niederhauser (toe) has been downgraded to out for Tuesday's game against the Suns, Tomer Azarly of ClutchPoints.com reports.",
+   "commentaire": "Hachimura (hamstring) is questionable for Wednesday's game against Minnesota, NBA writer Justin Russo reports.",
+   "date": "2026-12-02"
+  },
+  "brandon ingram": {
+   "nom": "Brandon Ingram",
+   "statut": "Out",
+   "blessure": "Leg Achilles",
+   "retour_espn": "2026-12-06",
+   "retour_commentaire": null,
+   "commentaire": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",
    "date": "2026-12-02"
   },
   "bradley beal": {
@@ -577,6 +595,15 @@
    "commentaire": "Murray (ankle) is out for Friday's game against Memphis.",
    "date": "2026-11-13"
   },
+  "josh hart": {
+   "nom": "Josh Hart",
+   "statut": "Day-To-Day",
+   "blessure": "Left Leg Calf",
+   "retour_espn": "2026-12-02",
+   "retour_commentaire": null,
+   "commentaire": "Hart (calf) is listed as probable for Wednesday's game versus Milwaukee.",
+   "date": "2026-12-02"
+  },
   "jordan clarkson": {
    "nom": "Jordan Clarkson",
    "statut": "Out",
@@ -593,15 +620,6 @@
    "retour_espn": "2026-12-06",
    "retour_commentaire": null,
    "commentaire": "Drummond (concussion) has been ruled out for Wednesday's game against Milwaukee.",
-   "date": "2026-12-02"
-  },
-  "josh hart": {
-   "nom": "Josh Hart",
-   "statut": "Day-To-Day",
-   "blessure": "Left Leg Calf",
-   "retour_espn": "2026-12-02",
-   "retour_commentaire": null,
-   "commentaire": "Hart (calf) is listed as questionable for Wednesday's game against the Bucks.",
    "date": "2026-12-02"
   },
   "jaylin williams": {
@@ -685,6 +703,15 @@
    "commentaire": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
    "date": "2026-11-29"
   },
+  "lebron james": {
+   "nom": "LeBron James",
+   "statut": "Out",
+   "blessure": "Torso Back",
+   "retour_espn": "2026-12-04",
+   "retour_commentaire": null,
+   "commentaire": "James (back) won't play in Wednesday's game against the Nuggets, Adam Aaronson of PhillyVoice.com reports.",
+   "date": "2026-12-02"
+  },
   "dominick barlow": {
    "nom": "Dominick Barlow",
    "statut": "Out",
@@ -719,15 +746,6 @@
    "retour_espn": "2026-12-04",
    "retour_commentaire": null,
    "commentaire": "Embiid (foot) is listed as out for Wednesday's game versus Denver.",
-   "date": "2026-12-02"
-  },
-  "lebron james": {
-   "nom": "LeBron James",
-   "statut": "Day-To-Day",
-   "blessure": "Torso Back",
-   "retour_espn": "2026-12-02",
-   "retour_commentaire": null,
-   "commentaire": "James (back) is doubtful for Wednesday's game against Denver.",
    "date": "2026-12-02"
   },
   "ariel hukporti": {
