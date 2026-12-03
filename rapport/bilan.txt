@@ -715,7 +715,7 @@ Vérification du barème (points du jeu vs formule des projections) :
 ======================================================================
 STATUTS DU JEU (joueurs non disponibles à 100 %)
 ======================================================================
-  statut i | chances ce Gameday 25 | prochain 25 : 51 joueurs
+  statut i | chances ce Gameday 25 | prochain 25 : 50 joueurs
       M.Wagner (BKN) : Knee expected back 2026-12-07
       D.Schröder (CHA) : Hamstring expected back 2026-12-12
       N.Powell (CHI) : Hamstring expected back 2026-12-10
@@ -745,15 +745,6 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       K.Knueppel (CHA) : Hamstring expected back 2026-12-12
       C.Wilson (CHI) : Hand expected back 2026-12-13
       N.Tomlin (CLE) : Back expected back 2026-12-15
-  statut d | chances ce Gameday 75 | prochain 75 : 4 joueurs
-      C.Ryan (MIL) : Ankle expected back 2026-12-02
-      M.Dia (NOP) : Hip expected back 2026-12-02
-      J.Reese (NOP) : Knee expected back 2026-12-04
-      J.Green (PHX) : Illness expected back 2026-12-07
-  statut d | chances ce Gameday 25 | prochain 75 : 3 joueurs
-      L.Miller (CHI) : Hamstring expected back 2026-12-03
-      J.Harden (CLE) : Illness expected back 2026-12-03
-      S.Curry (GSW) : Abdomen expected back 2026-12-07
   statut i | chances ce Gameday 75 | prochain 25 : 3 joueurs
       R.Hachimura (LAC) : Hamstring expected back 2026-12-06
       R.Gobert (MIN) : Foot expected back 2026-12-06
@@ -762,11 +753,18 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Thybulle (LAL) : Ribs expected back 2026-12-06
       K.Towns (NYK) : Achilles expected back 2026-12-06
       T.Jackson-Davis (TOR) : Ankle expected back 2026-12-07
+  statut d | chances ce Gameday 75 | prochain 75 : 3 joueurs
+      C.Ryan (MIL) : Ankle expected back 2026-12-05
+      J.Reese (NOP) : Knee expected back 2026-12-04
+      J.Green (PHX) : Illness expected back 2026-12-07
+  statut d | chances ce Gameday 25 | prochain 75 : 2 joueurs
+      J.Harden (CLE) : Illness expected back 2026-12-03
+      S.Curry (GSW) : Abdomen expected back 2026-12-07
   statut d | chances ce Gameday 100 | prochain 75 : 2 joueurs
-      Q.Jackson (IND) : Foot expected back 2026-12-02
+      Q.Jackson (IND) : Foot expected back 2026-12-07
       A.Mitchell (OKC) : Undisclosed expected back 2026-12-06
   statut d | chances ce Gameday None | prochain 75 : 1 joueurs
-      D.Garland (LAC) : Groin expected back 2026-12-02
+      D.Garland (LAC) : Groin expected back 2026-12-06
   statut d | chances ce Gameday 0 | prochain 0 : 1 joueurs
       J.Grant (MEM) : Calf expected back 2026-12-12
   statut s | chances ce Gameday 25 | prochain 25 : 1 joueurs

@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-03T10:17:58.419474+00:00",
+ "lu": "2026-12-03T21:33:37.347495+00:00",
  "joueurs": {
   "asa newell": {
    "nom": "Asa Newell",
@@ -72,15 +72,6 @@
    "retour_commentaire": "2026-12-06",
    "commentaire": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.",
    "date": "2026-11-08"
-  },
-  "leonard miller": {
-   "nom": "Leonard Miller",
-   "statut": "Day-To-Day",
-   "blessure": "Right Leg Hamstring",
-   "retour_espn": "2026-12-03",
-   "retour_commentaire": null,
-   "commentaire": "Miller (hamstring) is questionable for Thursday's game against the Cavaliers.",
-   "date": "2026-12-02"
   },
   "norman powell": {
    "nom": "Norman Powell",
@@ -289,6 +280,15 @@
    "commentaire": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
    "date": "2026-12-02"
   },
+  "quenton jackson": {
+   "nom": "Quenton Jackson",
+   "statut": "Day-To-Day",
+   "blessure": "Leg Foot",
+   "retour_espn": "2026-12-07",
+   "retour_commentaire": null,
+   "commentaire": "Jackson did not return to Wednesday's 127-119 win over Atlanta due to left foot soreness, logging 14 minutes.",
+   "date": "2026-12-03"
+  },
   "t j mcconnell": {
    "nom": "T.J. McConnell",
    "statut": "Day-To-Day",
@@ -296,15 +296,6 @@
    "retour_espn": "2026-12-07",
    "retour_commentaire": null,
    "commentaire": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
-   "date": "2026-12-03"
-  },
-  "quenton jackson": {
-   "nom": "Quenton Jackson",
-   "statut": "Day-To-Day",
-   "blessure": "Leg Foot",
-   "retour_espn": "2026-12-02",
-   "retour_commentaire": null,
-   "commentaire": "Jackson (foot) is questionable to return to Wednesday's game against Atlanta.",
    "date": "2026-12-03"
   },
   "tyrese haliburton": {
@@ -334,6 +325,15 @@
    "commentaire": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
    "date": "2026-10-28"
   },
+  "darius garland": {
+   "nom": "Darius Garland",
+   "statut": "Day-To-Day",
+   "blessure": "Right Groin Groin",
+   "retour_espn": "2026-12-06",
+   "retour_commentaire": null,
+   "commentaire": "Garland did not return to Wednesday's 124-122 loss to Minnesota due to right groin soreness, finishing with eight points, three rebounds and eight assists in 20 minutes.",
+   "date": "2026-12-03"
+  },
   "brandon ingram": {
    "nom": "Brandon Ingram",
    "statut": "Day-To-Day",
@@ -350,15 +350,6 @@
    "retour_espn": "2026-12-06",
    "retour_commentaire": null,
    "commentaire": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",
-   "date": "2026-12-03"
-  },
-  "darius garland": {
-   "nom": "Darius Garland",
-   "statut": "Day-To-Day",
-   "blessure": "Right Groin Groin",
-   "retour_espn": "2026-12-02",
-   "retour_commentaire": null,
-   "commentaire": "Garland (groin) is questionable to return to Wednesday's game against Minnesota, Ohm Youngmisuk of ESPN.com reports.",
    "date": "2026-12-03"
   },
   "yanic konan niederhauser": {
@@ -448,14 +439,14 @@
    "blessure": "Other Coach's Decision",
    "retour_espn": "2026-12-06",
    "retour_commentaire": null,
-   "commentaire": "Jakucionis (ankle) is starting the Wisconsin Herd's game against the Cleveland Charge on Wednesday.",
-   "date": "2026-12-02"
+   "commentaire": "Milwaukee recalled Jakucionis from the G League's Wisconsin Herd on Wednesday.",
+   "date": "2026-12-03"
   },
   "cormac ryan": {
    "nom": "Cormac Ryan",
    "statut": "Day-To-Day",
    "blessure": "Left Leg Ankle",
-   "retour_espn": "2026-12-02",
+   "retour_espn": "2026-12-05",
    "retour_commentaire": null,
    "commentaire": "Ryan contributed 14 points (4-9 FG, 3-7 3Pt, 3-5 FT), six rebounds and one steal in 26 minutes during Wednesday's 125-104 preseason defeat against the Bulls.",
    "date": "2026-12-02"
@@ -541,15 +532,6 @@
    "commentaire": "Phoenix traded Green (illness) to New Orleans on Wednesday in exchange for Dejounte Murray, a second-round pick and a second-round pick swap, Shams Charania of ESPN reports.",
    "date": "2026-12-03"
   },
-  "malik dia": {
-   "nom": "Malik Dia",
-   "statut": "Day-To-Day",
-   "blessure": "Left Torso Hip",
-   "retour_espn": "2026-12-02",
-   "retour_commentaire": null,
-   "commentaire": "Dia was transferred Monday from the G League's Laketown Squadron to New Orleans.",
-   "date": "2026-12-02"
-  },
   "julian reese": {
    "nom": "Julian Reese",
    "statut": "Day-To-Day",
@@ -599,7 +581,7 @@
    "nom": "Jaylin Williams",
    "statut": "Out",
    "blessure": "Torso Back",
-   "retour_espn": "2026-12-09",
+   "retour_espn": "2026-12-10",
    "retour_commentaire": null,
    "commentaire": "Williams (back) is listed as out for Wednesday's game against Brooklyn.",
    "date": "2026-12-01"
@@ -748,22 +730,13 @@
    "commentaire": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
    "date": "2026-09-11"
   },
-  "chris youngblood": {
-   "nom": "Chris Youngblood",
-   "statut": "Out",
-   "blessure": "Right Leg Heel",
-   "retour_espn": "2026-12-03",
-   "retour_commentaire": null,
-   "commentaire": "Youngblood (heel) is listed as questionable for Thursday's game against the Jazz.",
-   "date": "2026-12-03"
-  },
   "robert williams": {
    "nom": "Robert Williams III",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Other Illness",
-   "retour_espn": "2026-12-03",
+   "retour_espn": "2026-12-05",
    "retour_commentaire": null,
-   "commentaire": "Williams (illness) is questionable for Thursday's game against the Jazz.",
+   "commentaire": "Williams (illness) has been ruled out for Thursday's game against the Jazz.",
    "date": "2026-12-03"
   },
   "yang hansen": {
