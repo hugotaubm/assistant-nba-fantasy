@@ -7271,12 +7271,12 @@
 "presence": 0.94,
 "age": 24,
 "min_proj": 29.2,
-"rang_poste": 4,
+"rang_poste": 5,
 "poste_espn": "SG",
 "devant": [
 "Trey Murphy III",
-"Saddiq Bey",
-"Bryce McGowens"
+"Jalen Green",
+"Saddiq Bey"
 ],
 "presaison_matchs": 4,
 "presaison_min": 16.8
@@ -7350,13 +7350,9 @@
 "presence": 0.62,
 "age": 30,
 "min_proj": 32.4,
-"rang_poste": 4,
+"rang_poste": 1,
 "poste_espn": "PG",
-"devant": [
-"Jeremiah Fears",
-"Jordan Poole",
-"AJ Johnson"
-],
+"devant": [],
 "presaison_matchs": 1,
 "presaison_min": 19.0
 },
@@ -7530,10 +7526,11 @@
 "b2b_presence": 1.0,
 "presence": 0.76,
 "age": 23,
-"rang_poste": 3,
+"rang_poste": 4,
 "poste_espn": "SG",
 "devant": [
 "Trey Murphy III",
+"Jalen Green",
 "Saddiq Bey"
 ],
 "presaison_matchs": 4,
@@ -7556,9 +7553,9 @@
 "age": 27,
 "min_proj": 27.1,
 "rang_poste": 2,
-"poste_espn": "SG",
+"poste_espn": "SF",
 "devant": [
-"Trey Murphy III"
+"Herbert Jones"
 ],
 "presaison_matchs": 4,
 "presaison_min": 17.8
@@ -7579,10 +7576,11 @@
 "presence": 0.82,
 "age": 27,
 "min_proj": 22.1,
-"rang_poste": 2,
+"rang_poste": 3,
 "poste_espn": "PG",
 "devant": [
-"Jeremiah Fears"
+"Jeremiah Fears",
+"Jalen Green"
 ],
 "presaison_matchs": 4,
 "presaison_min": 16.2
@@ -7628,10 +7626,11 @@
 "b2b_presence": 0.71,
 "presence": 0.64,
 "age": 21,
-"rang_poste": 3,
+"rang_poste": 4,
 "poste_espn": "PG",
 "devant": [
 "Jeremiah Fears",
+"Jalen Green",
 "Jordan Poole"
 ],
 "presaison_matchs": 2,
@@ -9271,10 +9270,11 @@
 "presence": 0.93,
 "age": 30,
 "min_proj": 21.8,
-"rang_poste": 2,
+"rang_poste": 3,
 "poste_espn": "SG",
 "devant": [
-"Jalen Green"
+"Devin Booker",
+"Dejounte Murray"
 ],
 "presaison_matchs": 4,
 "presaison_min": 16.8
@@ -9314,12 +9314,12 @@
 "b2b_presence": 0.85,
 "presence": 0.86,
 "age": 30,
-"rang_poste": 6,
+"rang_poste": 7,
 "poste_espn": "PG",
 "devant": [
+"Dejounte Murray",
 "Devin Booker",
-"Collin Gillespie",
-"Luke Kennard"
+"Collin Gillespie"
 ],
 "presaison_matchs": 4,
 "presaison_min": 12.0
@@ -9352,12 +9352,12 @@
 "b2b_presence": 0.67,
 "presence": 0.84,
 "age": 27,
-"rang_poste": 5,
+"rang_poste": 6,
 "poste_espn": "PG",
 "devant": [
+"Dejounte Murray",
 "Devin Booker",
-"Collin Gillespie",
-"Luke Kennard"
+"Collin Gillespie"
 ],
 "presaison_matchs": 5,
 "presaison_min": 16.6
@@ -9402,9 +9402,11 @@
 "presence": 0.87,
 "age": 24,
 "min_proj": 32.4,
-"rang_poste": 1,
-"poste_espn": "SG",
-"devant": [],
+"rang_poste": 2,
+"poste_espn": "PG",
+"devant": [
+"Jeremiah Fears"
+],
 "presaison_matchs": 4,
 "presaison_min": 22.2
 },
@@ -9467,9 +9469,10 @@
 "presence": 0.99,
 "age": 27,
 "min_proj": 26.8,
-"rang_poste": 2,
+"rang_poste": 3,
 "poste_espn": "PG",
 "devant": [
+"Dejounte Murray",
 "Devin Booker"
 ],
 "presaison_matchs": 4,
@@ -9492,7 +9495,7 @@
 "age": 29,
 "min_proj": 35.8,
 "rang_poste": 1,
-"poste_espn": "PG",
+"poste_espn": "SG",
 "devant": [],
 "presaison_matchs": 3,
 "presaison_min": 21.7
@@ -9575,7 +9578,7 @@
 "b2b_presence": 1.0,
 "presence": 0.72,
 "age": 22,
-"rang_poste": 6,
+"rang_poste": 5,
 "poste_espn": "SF",
 "devant": [
 "Dillon Brooks",
@@ -11918,6 +11921,6 @@
 "_source": "saison régulière 2025-26 (ESPN), mis à jour le 20/10/2026"
 },
 "roles": {
-"_source": "ESPN (hiérarchie + présaison), mis à jour le 03/12/2026"
+"_source": "ESPN (hiérarchie + présaison), mis à jour le 04/12/2026"
 }
 }
