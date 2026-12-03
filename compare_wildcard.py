@@ -25,7 +25,7 @@ except Exception:
 a.opportunites(joueurs, saison, joue, list(jours) + gw_suiv["events"], cfg0)
 equipe, banque, prix_vente, gratuits, cap_dispo, _ = a.mon_equipe(mt, cfg0, joueurs, boot, gw)
 # horizon long à poids égal : cette semaine, la suivante et celle d'après comptent pareil
-cfg = dict(cfg0, poids_futur=1.0, poids_semaine3=1.0, temps_max_calcul=60)
+cfg = dict(cfg0, poids_futur=1.0, poids_semaine3=1.0, temps_max_calcul=60, transferts_semaine3=True)
 args = (joueurs, equipe, banque, prix_vente, gratuits, cap_dispo, jours, joue, gw_suiv, cfg)
 tot = lambda r: sum(jp["points"] for jp in r["plan"] + r["plan2"] + r.get("plan3", []))
 soirs = lambda r: " | ".join("-".join(str(len(jp["titulaires"])) for jp in r[k]) for k in ("plan", "plan2", "plan3") if r.get(k))

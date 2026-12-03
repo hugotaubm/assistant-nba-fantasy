@@ -829,7 +829,7 @@ def optimiser(joueurs, equipe, banque, prix_vente, gratuits, cap_dispo, jours, j
             add(("s", i, d)); add(("in", i, d))
             if ev_jour(cand[i], tous[d]["id"], joue, dates[tous[d]["id"]]) > 0:
                 add(("y", i, d)); add(("c", i, d))
-    for w in (0, 1):
+    for w in (0, 1, 2):
         add(("hit", w))
     libres = {0: gratuits, 1: cfg["transferts_gratuits_par_defaut"]}
     if assurance and transferts:
@@ -886,7 +886,7 @@ def optimiser(joueurs, equipe, banque, prix_vente, gratuits, cap_dispo, jours, j
                     ub[S[i]] = 0      # pas acheté avant
             # petit bonus d'attente : à gain égal, on attend (plus d'infos sur les blessures)
             obj[v_in] = cfg["bonus_attente"] * (dernier_jour[sem[d]] - d)
-        if sem[d] == 2 or (not transferts and not (d == 0 and libre)) or (
+        if (sem[d] == 2 and not cfg.get("transferts_semaine3")) or (not transferts and not (d == 0 and libre)) or (
                 jours_transfert is not None and sem[d] == 0 and tous[d]["id"] not in jours_transfert):
             for i in range(n):
                 ub[idx[("in", i, d)]] = 0   # jours_transfert : jours autorisés pour les transferts de cette semaine
@@ -902,7 +902,7 @@ def optimiser(joueurs, equipe, banque, prix_vente, gratuits, cap_dispo, jours, j
         r = libres[w] - k + 1
         val = lambda dd: (assurance.get(tous[dd]["id"]) or [0] * 3)[r - 1] if dd < D and sem[dd] == w else 0.0
         obj[v] = poids[d] * max(0.0, val(d) - val(d + 1))
-    for w, g in ((0, gratuits), (1, cfg["transferts_gratuits_par_defaut"])):
+    for w, g in ((0, gratuits), (1, cfg["transferts_gratuits_par_defaut"]), (2, cfg["transferts_gratuits_par_defaut"])):
         h = idx[("hit", w)]
         ub[h] = 10 if (transferts and cfg["transferts_payants"]) else 0; integ[h] = 1
         obj[h] = 100 * (1.0 if w == 0 else cfg["poids_futur"])
