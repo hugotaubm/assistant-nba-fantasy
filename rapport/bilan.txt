@@ -648,11 +648,11 @@ Par prix :
   < 7 M$                 366 matchs | 0 min : 130 | biais  -5.6 | réel/projeté 0.75 | minutes 17.8
   ≥ 15 M$                602 matchs | 0 min : 118 | biais  -3.0 | réel/projeté 0.94 | minutes 33.0
 Par rang dans la hiérarchie ESPN (1 = titulaire) :
-  rang 1                 2900 matchs | 0 min : 359 | biais  -1.0 | réel/projeté 0.97 | minutes 30.0
-  rang 2                 1371 matchs | 0 min : 205 | biais  -4.4 | réel/projeté 0.82 | minutes 21.0
-  rang 3                 168 matchs | 0 min : 49 | biais -10.2 | réel/projeté 0.57 | minutes 14.2
-  rang 4                  68 matchs | 0 min : 30 | biais -15.0 | réel/projeté 0.50 | minutes 17.4
-  rang 5                  64 matchs | 0 min : 46 | biais -13.5 | réel/projeté 0.44 | minutes 13.9
+  rang 1                 2902 matchs | 0 min : 372 | biais  -1.0 | réel/projeté 0.97 | minutes 30.0
+  rang 2                 1348 matchs | 0 min : 200 | biais  -4.6 | réel/projeté 0.82 | minutes 21.0
+  rang 3                 212 matchs | 0 min : 55 | biais  -8.5 | réel/projeté 0.65 | minutes 16.4
+  rang 4                  22 matchs | 0 min :  6 | biais -14.0 | réel/projeté 0.38 | minutes 12.5
+  rang 5                  87 matchs | 0 min : 56 | biais -16.1 | réel/projeté 0.39 | minutes 14.0
   rang 6                 342 matchs | 0 min : 255 | biais  -2.9 | réel/projeté 0.91 | minutes 24.9
   rang 7                 174 matchs | 0 min : 135 | biais  -1.2 | réel/projeté 0.97 | minutes 25.5
   rang 8                 108 matchs | 0 min : 80 | biais  -7.0 | réel/projeté 0.79 | minutes 24.7
@@ -715,16 +715,16 @@ Vérification du barème (points du jeu vs formule des projections) :
 ======================================================================
 STATUTS DU JEU (joueurs non disponibles à 100 %)
 ======================================================================
-  statut i | chances ce Gameday 25 | prochain 25 : 50 joueurs
-      M.Wagner (BKN) : Knee expected back 2026-12-07
-      D.Schröder (CHA) : Hamstring expected back 2026-12-12
-      N.Powell (CHI) : Hamstring expected back 2026-12-10
-      E.Mobley (CLE) : Toe expected back 2026-12-10
   statut u | chances ce Gameday None | prochain None : 48 joueurs
       T.DeVries (BOS) : -
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
+  statut i | chances ce Gameday 25 | prochain 25 : 46 joueurs
+      M.Wagner (BKN) : Knee expected back 2026-12-07
+      D.Schröder (CHA) : Hamstring expected back 2026-12-12
+      N.Powell (CHI) : Hamstring expected back 2026-12-10
+      E.Mobley (CLE) : Toe expected back 2026-12-10
   statut u | chances ce Gameday 0 | prochain 0 : 32 joueurs
       A.Newell (ATL) : Toe expected back 2027-03-17
       K.Gilbert (ATL) : Knee expected back 2027-01-01
@@ -745,6 +745,10 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       K.Knueppel (CHA) : Hamstring expected back 2026-12-12
       C.Wilson (CHI) : Hand expected back 2026-12-13
       N.Tomlin (CLE) : Back expected back 2026-12-15
+  statut d | chances ce Gameday 25 | prochain 75 : 3 joueurs
+      J.Harden (CLE) : Illness expected back 2026-12-03
+      T.Lawal (DAL) : Groin expected back 2026-12-04
+      S.Curry (GSW) : Abdomen expected back 2026-12-07
   statut i | chances ce Gameday 75 | prochain 25 : 3 joueurs
       R.Hachimura (LAC) : Hamstring expected back 2026-12-06
       R.Gobert (MIN) : Foot expected back 2026-12-06
@@ -757,9 +761,6 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       C.Ryan (MIL) : Ankle expected back 2026-12-05
       J.Reese (NOP) : Knee expected back 2026-12-04
       J.Green (PHX) : Illness expected back 2026-12-07
-  statut d | chances ce Gameday 25 | prochain 75 : 2 joueurs
-      J.Harden (CLE) : Illness expected back 2026-12-03
-      S.Curry (GSW) : Abdomen expected back 2026-12-07
   statut d | chances ce Gameday 100 | prochain 75 : 2 joueurs
       Q.Jackson (IND) : Foot expected back 2026-12-07
       A.Mitchell (OKC) : Undisclosed expected back 2026-12-06

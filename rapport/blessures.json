@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-03T21:33:37.347495+00:00",
+ "lu": "2026-12-03T23:16:25.261767+00:00",
  "joueurs": {
   "asa newell": {
    "nom": "Asa Newell",
@@ -133,7 +133,7 @@
    "blessure": "Left Leg Leg",
    "retour_espn": "2026-12-04",
    "retour_commentaire": null,
-   "commentaire": "Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy.",
+   "commentaire": "Sasser (leg) is listed as doubtful for Friday's game against the Spurs.",
    "date": "2026-12-03"
   },
   "caleb martin": {
@@ -142,17 +142,17 @@
    "blessure": "Left Leg Ankle",
    "retour_espn": "2026-12-04",
    "retour_commentaire": null,
-   "commentaire": "Martin (ankle) has been ruled out for Wednesday's game against the Magic.",
+   "commentaire": "Martin (ankle) is doubtful for Friday's game against the Spurs.",
    "date": "2026-12-03"
   },
   "tobi lawal": {
    "nom": "Tobi Lawal",
    "statut": "Out",
    "blessure": "Right Groin Groin",
-   "retour_espn": "2026-12-14",
+   "retour_espn": "2026-12-04",
    "retour_commentaire": null,
-   "commentaire": "Lawal (groin) won't play Wednesday versus the Magic.",
-   "date": "2026-12-01"
+   "commentaire": "Lawal (groin) is questionable for Friday's game against San Antonio.",
+   "date": "2026-12-03"
   },
   "tarik biberovic": {
    "nom": "Tarik Biberovic",
@@ -658,50 +658,23 @@
    "commentaire": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
    "date": "2026-11-29"
   },
-  "joel embiid": {
-   "nom": "Joel Embiid",
-   "statut": "Day-To-Day",
-   "blessure": "Leg Foot",
-   "retour_espn": "2026-12-04",
-   "retour_commentaire": null,
-   "commentaire": "Embiid (foot) is listed as out for Wednesday's game versus Denver.",
-   "date": "2026-12-03"
-  },
-  "dominick barlow": {
-   "nom": "Dominick Barlow",
-   "statut": "Day-To-Day",
-   "blessure": "Torso Back",
-   "retour_espn": "2026-12-04",
-   "retour_commentaire": null,
-   "commentaire": "Barlow (back) is out for Wednesday's game against the Nuggets, Austin Krell of Vertical 76 reports.",
-   "date": "2026-12-03"
-  },
-  "lebron james": {
-   "nom": "LeBron James",
-   "statut": "Day-To-Day",
-   "blessure": "Torso Back",
-   "retour_espn": "2026-12-04",
-   "retour_commentaire": null,
-   "commentaire": "James (back) won't play in Wednesday's game against the Nuggets, Adam Aaronson of PhillyVoice.com reports.",
-   "date": "2026-12-03"
-  },
   "dean wade": {
    "nom": "Dean Wade",
    "statut": "Out",
    "blessure": "Left Leg Hamstring",
-   "retour_espn": "2026-12-04",
+   "retour_espn": "2026-12-08",
    "retour_commentaire": null,
-   "commentaire": "Wade (hamstring) has been ruled out for Wednesday's game against Denver.",
-   "date": "2026-12-02"
+   "commentaire": "Wade (hamstring) has been ruled out for Friday's game against Atlanta.",
+   "date": "2026-12-03"
   },
   "jaylen brown": {
    "nom": "Jaylen Brown",
    "statut": "Out",
    "blessure": "Left Leg Hamstring",
-   "retour_espn": "2026-12-04",
+   "retour_espn": "2026-12-08",
    "retour_commentaire": null,
-   "commentaire": "Brown (hamstring) has been ruled out for Wednesday's game against Denver,",
-   "date": "2026-12-02"
+   "commentaire": "Brown (hamstring) is out for Friday's game against Atlanta.",
+   "date": "2026-12-03"
   },
   "ariel hukporti": {
    "nom": "Ariel Hukporti",
