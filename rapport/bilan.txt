@@ -717,9 +717,9 @@ CALIBRATION DU MODÈLE (points réels / points attendus, par rang)
   rang 3+  : 3184 joueurs-matchs | réel   16734 / attendu   13940 = 1.20 → facteur appliqué 1.150
   rang ?   :  697 joueurs-matchs | réel    2002 / attendu    2957 = 0.68 → facteur appliqué 0.750
 Erreur restante du modèle par tranche de prix (après la calibration par rang) :
-  10-15 M$  : 1631 joueurs-matchs | réel   51008 / attendu   49212 = 1.04 → facteur appliqué 1.036
-  7-10 M$   : 2212 joueurs-matchs | réel   45811 / attendu   44112 = 1.04 → facteur appliqué 1.038
-  < 7 M$    : 4838 joueurs-matchs | réel   34208 / attendu   32635 = 1.05 → facteur appliqué 1.048
+  10-15 M$  : 1631 joueurs-matchs | réel   51008 / attendu   49213 = 1.04 → facteur appliqué 1.036
+  7-10 M$   : 2212 joueurs-matchs | réel   45811 / attendu   44117 = 1.04 → facteur appliqué 1.038
+  < 7 M$    : 4838 joueurs-matchs | réel   34208 / attendu   32638 = 1.05 → facteur appliqué 1.048
   ≥ 15 M$   :  509 joueurs-matchs | réel   23095 / attendu   22022 = 1.05 → facteur appliqué 1.048
 
 Vérification du barème (points du jeu vs formule des projections) :
@@ -730,7 +730,7 @@ Vérification du barème (points du jeu vs formule des projections) :
 ======================================================================
 STATUTS DU JEU (joueurs non disponibles à 100 %)
 ======================================================================
-  statut i | chances ce Gameday 25 | prochain 25 : 56 joueurs
+  statut i | chances ce Gameday 25 | prochain 25 : 55 joueurs
       M.Gueye (ATL) : Foot expected back 2026-12-12
       M.Wagner (BKN) : Knee expected back 2026-12-07
       K.Knueppel (CHA) : Hamstring expected back 2026-12-12
@@ -755,14 +755,18 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut d | chances ce Gameday 75 | prochain 75 : 8 joueurs
+  statut d | chances ce Gameday 75 | prochain 75 : 7 joueurs
       T.Lawal (DAL) : Groin expected back 2026-12-04
       S.Curry (GSW) : Abdomen expected back 2026-12-07
-      Q.Jackson (IND) : Foot expected back 2026-12-07
       D.Garland (LAC) : Groin expected back 2026-12-06
+      C.Ryan (MIL) : Ankle expected back 2026-12-05
   statut i | chances ce Gameday 0 | prochain 25 : 2 joueurs
       C.McCollum (ATL) : Calf expected back 2026-12-19
       T.Biberovic (DAL) : Heel expected back 2026-12-19
+  statut i | chances ce Gameday 25 | prochain 0 : 1 joueurs
+      M.Moody (GSW) : Knee expected back 2026-12-30
+  statut i | chances ce Gameday 75 | prochain 0 : 1 joueurs
+      Q.Jackson (IND) : Foot expected back 2027-02-26
   statut d | chances ce Gameday 0 | prochain 0 : 1 joueurs
       J.Grant (MEM) : Calf expected back 2026-12-12
   statut d | chances ce Gameday 100 | prochain 75 : 1 joueurs

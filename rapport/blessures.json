@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-04T11:26:44.385343+00:00",
+ "lu": "2026-12-04T21:00:31.792454+00:00",
  "joueurs": {
   "asa newell": {
    "nom": "Asa Newell",
@@ -239,7 +239,7 @@
    "nom": "Moses Moody",
    "statut": "Out",
    "blessure": "Left Leg Knee",
-   "retour_espn": "2026-12-07",
+   "retour_espn": "2026-12-30",
    "retour_commentaire": null,
    "commentaire": "Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN reports.",
    "date": "2026-10-16"
@@ -273,12 +273,12 @@
   },
   "quenton jackson": {
    "nom": "Quenton Jackson",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Leg Foot",
-   "retour_espn": "2026-12-07",
-   "retour_commentaire": null,
-   "commentaire": "Jackson did not return to Wednesday's 127-119 win over Atlanta due to left foot soreness, logging 14 minutes.",
-   "date": "2026-12-03"
+   "retour_espn": "2027-02-26",
+   "retour_commentaire": "2027-02-26",
+   "commentaire": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
+   "date": "2026-12-04"
   },
   "t j mcconnell": {
    "nom": "T.J. McConnell",
@@ -316,6 +316,15 @@
    "commentaire": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
    "date": "2026-10-28"
   },
+  "yanic konan niederhauser": {
+   "nom": "Yanic Konan Niederhauser",
+   "statut": "Out",
+   "blessure": "Right Leg Toe",
+   "retour_espn": "2026-12-10",
+   "retour_commentaire": null,
+   "commentaire": "Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",
+   "date": "2026-12-04"
+  },
   "darius garland": {
    "nom": "Darius Garland",
    "statut": "Day-To-Day",
@@ -342,15 +351,6 @@
    "retour_commentaire": null,
    "commentaire": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",
    "date": "2026-12-03"
-  },
-  "yanic konan niederhauser": {
-   "nom": "Yanic Konan Niederhauser",
-   "statut": "Out",
-   "blessure": "Right Leg Toe",
-   "retour_espn": "2026-12-06",
-   "retour_commentaire": null,
-   "commentaire": "Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports.",
-   "date": "2026-12-02"
   },
   "bradley beal": {
    "nom": "Bradley Beal",
@@ -541,6 +541,15 @@
    "commentaire": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
    "date": "2026-11-25"
   },
+  "andre drummond": {
+   "nom": "Andre Drummond",
+   "statut": "Out",
+   "blessure": "Head Concussion",
+   "retour_espn": "2026-12-06",
+   "retour_commentaire": null,
+   "commentaire": "Drummond (concussion) was assigned to the G League's Westchester Knicks and recalled Thursday.",
+   "date": "2026-12-04"
+  },
   "karl anthony towns": {
    "nom": "Karl-Anthony Towns",
    "statut": "Day-To-Day",
@@ -558,15 +567,6 @@
    "retour_commentaire": null,
    "commentaire": "Clarkson (foot) has been ruled out for Wednesday's game against Milwaukee.",
    "date": "2026-12-03"
-  },
-  "andre drummond": {
-   "nom": "Andre Drummond",
-   "statut": "Out",
-   "blessure": "Head Concussion",
-   "retour_espn": "2026-12-06",
-   "retour_commentaire": null,
-   "commentaire": "Drummond (concussion) has been ruled out for Wednesday's game against Milwaukee.",
-   "date": "2026-12-02"
   },
   "ajay mitchell": {
    "nom": "Ajay Mitchell",
@@ -626,10 +626,10 @@
    "nom": "Paolo Banchero",
    "statut": "Out",
    "blessure": "Right Leg Ankle",
-   "retour_espn": "2026-12-06",
-   "retour_commentaire": "2027-01-10",
-   "commentaire": "Banchero (ankle) has been participating in on-court work and remains \"right on schedule,\" Jason Beede of the Orlando Sentinel reports.",
-   "date": "2026-11-29"
+   "retour_espn": "2026-12-14",
+   "retour_commentaire": null,
+   "commentaire": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
+   "date": "2026-12-04"
   },
   "izaiyah nelson": {
    "nom": "Izaiyah Nelson",
@@ -766,6 +766,15 @@
    "commentaire": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
    "date": "2026-10-21"
   },
+  "tobias harris": {
+   "nom": "Tobias Harris",
+   "statut": "Out",
+   "blessure": "Left Leg Calf",
+   "retour_espn": "2026-12-13",
+   "retour_commentaire": null,
+   "commentaire": "Harris was assigned to the G League's Austin Spurs and recalled Thursday.",
+   "date": "2026-12-04"
+  },
   "jayden quaintance": {
    "nom": "Jayden Quaintance",
    "statut": "Out",
@@ -775,14 +784,14 @@
    "commentaire": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
    "date": "2026-12-03"
   },
-  "tobias harris": {
-   "nom": "Tobias Harris",
+  "kawhi leonard": {
+   "nom": "Kawhi Leonard",
    "statut": "Out",
-   "blessure": "Left Leg Calf",
+   "blessure": "Left Leg Knee",
    "retour_espn": "2026-12-13",
    "retour_commentaire": null,
-   "commentaire": "Harris (calf) is out for Friday's game against the Mavericks.",
-   "date": "2026-12-03"
+   "commentaire": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
+   "date": "2026-12-04"
   },
   "collin murray boyles": {
    "nom": "Collin Murray-Boyles",
@@ -819,15 +828,6 @@
    "retour_commentaire": null,
    "commentaire": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic",
    "date": "2026-12-03"
-  },
-  "kawhi leonard": {
-   "nom": "Kawhi Leonard",
-   "statut": "Out",
-   "blessure": "Left Leg Knee",
-   "retour_espn": "2026-12-07",
-   "retour_commentaire": null,
-   "commentaire": "Leonard (knee) is anticipated to be cleared for live contact this week, Blake Murphy of Sportsnet.ca reports.",
-   "date": "2026-12-02"
   },
   "rj barrett": {
    "nom": "RJ Barrett",
