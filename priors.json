@@ -3589,9 +3589,10 @@
 "b2b_presence": 0.92,
 "presence": 0.88,
 "age": 26,
-"rang_poste": 2,
+"rang_poste": 3,
 "poste_espn": "PG",
 "devant": [
+"Stephen Curry",
 "De'Anthony Melton"
 ],
 "presaison_matchs": 5,
@@ -3613,13 +3614,9 @@
 "presence": 0.81,
 "age": 38,
 "min_proj": 32.0,
-"rang_poste": 7,
+"rang_poste": 1,
 "poste_espn": "PG",
-"devant": [
-"De'Anthony Melton",
-"Brandon Williams",
-"Brandin Podziemski"
-],
+"devant": [],
 "presaison_matchs": 5,
 "presaison_min": 18.0
 },
@@ -3800,12 +3797,12 @@
 "fppg": 10.44,
 "fiabilite": 0.92,
 "source": "selon le prix",
-"rang_poste": 6,
+"rang_poste": 7,
 "poste_espn": "PG",
 "devant": [
+"Stephen Curry",
 "De'Anthony Melton",
-"Brandon Williams",
-"Brandin Podziemski"
+"Brandon Williams"
 ],
 "presaison_matchs": 6,
 "presaison_min": 7.8
@@ -3876,9 +3873,11 @@
 "presence": 0.75,
 "age": 28,
 "min_proj": 23.1,
-"rang_poste": 1,
+"rang_poste": 2,
 "poste_espn": "PG",
-"devant": [],
+"devant": [
+"Stephen Curry"
+],
 "presaison_matchs": 5,
 "presaison_min": 18.4
 },
@@ -8974,8 +8973,8 @@
 "poste_espn": "C",
 "devant": [
 "Joel Embiid",
-"Dominick Barlow",
-"Jabari Walker"
+"Adem Bona",
+"Dominick Barlow"
 ],
 "presaison_matchs": 1,
 "presaison_min": 5.0
@@ -9008,10 +9007,11 @@
 "b2b_presence": 1.0,
 "presence": 0.96,
 "age": 23,
-"rang_poste": 2,
-"poste_espn": "C",
+"rang_poste": 3,
+"poste_espn": "PF",
 "devant": [
-"Joel Embiid"
+"LeBron James",
+"Dean Wade"
 ]
 },
 "438": {
@@ -9074,12 +9074,10 @@
 "presence": 0.93,
 "age": 23,
 "min_proj": 17.2,
-"rang_poste": 4,
+"rang_poste": 2,
 "poste_espn": "C",
 "devant": [
-"Joel Embiid",
-"Dominick Barlow",
-"Jabari Walker"
+"Joel Embiid"
 ]
 },
 "441": {
@@ -9191,8 +9189,8 @@
 "poste_espn": "C",
 "devant": [
 "Joel Embiid",
-"Dominick Barlow",
-"Jabari Walker"
+"Adem Bona",
+"Dominick Barlow"
 ]
 },
 "447": {
@@ -9270,11 +9268,10 @@
 "presence": 0.93,
 "age": 30,
 "min_proj": 21.8,
-"rang_poste": 3,
+"rang_poste": 2,
 "poste_espn": "SG",
 "devant": [
-"Devin Booker",
-"Dejounte Murray"
+"Devin Booker"
 ],
 "presaison_matchs": 4,
 "presaison_min": 16.8
@@ -9318,8 +9315,8 @@
 "poste_espn": "PG",
 "devant": [
 "Dejounte Murray",
-"Devin Booker",
-"Collin Gillespie"
+"Collin Gillespie",
+"Luke Kennard"
 ],
 "presaison_matchs": 4,
 "presaison_min": 12.0
@@ -9356,8 +9353,8 @@
 "poste_espn": "PG",
 "devant": [
 "Dejounte Murray",
-"Devin Booker",
-"Collin Gillespie"
+"Collin Gillespie",
+"Luke Kennard"
 ],
 "presaison_matchs": 5,
 "presaison_min": 16.6
@@ -9469,11 +9466,10 @@
 "presence": 0.99,
 "age": 27,
 "min_proj": 26.8,
-"rang_poste": 3,
+"rang_poste": 2,
 "poste_espn": "PG",
 "devant": [
-"Dejounte Murray",
-"Devin Booker"
+"Dejounte Murray"
 ],
 "presaison_matchs": 4,
 "presaison_min": 17.8
@@ -11921,6 +11917,6 @@
 "_source": "saison régulière 2025-26 (ESPN), mis à jour le 20/10/2026"
 },
 "roles": {
-"_source": "ESPN (hiérarchie + présaison), mis à jour le 04/12/2026"
+"_source": "ESPN (hiérarchie + présaison), mis à jour le 05/12/2026"
 }
 }
