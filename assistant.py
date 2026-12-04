@@ -977,7 +977,8 @@ def optimiser(joueurs, equipe, banque, prix_vente, gratuits, cap_dispo, jours, j
     final = plan[-1]["effectif"]
     hits = int(round(x[idx[("hit", 0)]]))
     hits2 = int(round(x[idx[("hit", 1)]]))
-    return dict(final=final, depart=depart, plan=plan, plan2=plan2, plan3=plan3, pts_semaine=sum(p["points"] for p in plan),
+    return dict(ecart=getattr(res, "mip_gap", None), duree_max_atteinte=res.status == 1,
+                final=final, depart=depart, plan=plan, plan2=plan2, plan3=plan3, pts_semaine=sum(p["points"] for p in plan),
                 score=-res.fun, hits=hits, hits2=hits2, sortants=[p for p in depart if p not in final],
                 entrants=[p for p in final if p not in depart],
                 transferts=[(jp["event"], jp["sortants"], jp["entrants"]) for jp in plan if jp["entrants"]],

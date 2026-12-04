@@ -25,20 +25,20 @@ except Exception:
 a.opportunites(joueurs, saison, joue, list(jours) + gw_suiv["events"], cfg0)
 equipe, banque, prix_vente, gratuits, cap_dispo, _ = a.mon_equipe(mt, cfg0, joueurs, boot, gw)
 # horizon long à poids égal : cette semaine, la suivante et celle d'après comptent pareil
-cfg = dict(cfg0, poids_futur=1.0, poids_semaine3=1.0, temps_max_calcul=60, transferts_semaine3=True)
+cfg = dict(cfg0, poids_futur=1.0, poids_semaine3=1.0, temps_max_calcul=int(__import__('os').environ.get('DUREE', '60')), transferts_semaine3=True)
 args = (joueurs, equipe, banque, prix_vente, gratuits, cap_dispo, jours, joue, gw_suiv, cfg)
 tot = lambda r: sum(jp["points"] for jp in r["plan"] + r["plan2"] + r.get("plan3", []))
 soirs = lambda r: " | ".join("-".join(str(len(jp["titulaires"])) for jp in r[k]) for k in ("plan", "plan2", "plan3") if r.get(k))
 nom = lambda q: joueurs[q]["nom"]
 base = a.optimiser(*args, transferts=True)
 print(f"Horizon : {len(base['plan'])} + {len(base['plan2'])} + {len(base.get('plan3', []))} soirs")
-print(f"SANS wildcard : {tot(base):.0f} pts | joueurs par soir {soirs(base)}")
-cands = list(jours[:3]) + gw_suiv["events"][:1]
+print(f"SANS wildcard : {tot(base):.0f} pts | joueurs par soir {soirs(base)} | écart d'optimalité {base['ecart']} (temps max atteint : {base['duree_max_atteinte']})")
+cands = [e for e in list(jours[:3]) + gw_suiv["events"][:1] if not __import__('os').environ.get('SEUL') or e['name'] == __import__('os').environ['SEUL']]
 for ev in cands:
     f = a.optimiser(*args, transferts=True, joker_ev=ev["id"])
     if not f:
         continue
     jp = next(x for x in f["plan"] + f["plan2"] if x["event"]["id"] == ev["id"])
-    print(f"WILDCARD {ev['name']} : {tot(f):.0f} pts ({tot(f) - tot(base):+.0f}) | joueurs par soir {soirs(f)}")
+    print(f"WILDCARD {ev['name']} : {tot(f):.0f} pts ({tot(f) - tot(base):+.0f}) | joueurs par soir {soirs(f)} | écart {f['ecart']} (temps max : {f['duree_max_atteinte']})")
     print(f"   équipe : {', '.join(nom(q) for q in sorted(jp['effectif'], key=lambda q: (joueurs[q]['poste'], -joueurs[q]['prix'])))}")
     print(f"   sortent : {', '.join(nom(q) for q in equipe if q not in jp['effectif'])}")
