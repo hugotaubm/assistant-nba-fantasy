@@ -34,7 +34,7 @@ jobs:
           if [ "${{ inputs.mode }}" = "wildcard" ] && [ -n "${{ inputs.code }}" ]; then
             python agir.py wildcard --executer "${{ inputs.code }}" 2>&1 | tee sortie.txt
           elif [ "${{ inputs.mode }}" = "compare_wildcard" ]; then
-            pip install -q -r requirements.txt && DUREE="${{ inputs.code }}" SEUL="Gameweek 8 - Day 1" python compare_wildcard.py 2>&1 | grep -v "^  \!" | tee sortie.txt
+            pip install -q -r requirements.txt && DUREE=120 DETAIL=1 SEUL="${{ inputs.code }}" python compare_wildcard.py 2>&1 | grep -v "^  \!" | tee sortie.txt
           elif [ "${{ inputs.mode }}" = "calendrier" ]; then
             pip install -q -r requirements.txt && python calendrier_suiv.py 2>&1 | grep -v "^  \!" | tee sortie.txt
           elif [ "${{ inputs.mode }}" = "allstar" ]; then

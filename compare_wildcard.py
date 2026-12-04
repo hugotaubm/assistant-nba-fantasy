@@ -42,3 +42,22 @@ for ev in cands:
     print(f"WILDCARD {ev['name']} : {tot(f):.0f} pts ({tot(f) - tot(base):+.0f}) | joueurs par soir {soirs(f)} | écart {f['ecart']} (temps max : {f['duree_max_atteinte']})")
     print(f"   équipe : {', '.join(nom(q) for q in sorted(jp['effectif'], key=lambda q: (joueurs[q]['poste'], -joueurs[q]['prix'])))}")
     print(f"   sortent : {', '.join(nom(q) for q in equipe if q not in jp['effectif'])}")
+
+
+def detail(r, titre):
+    """Plan jour par jour : transferts, titulaires, capitaine, points."""
+    print(f"--- {titre} : {tot(r):.0f} pts")
+    for jp in r["plan"] + r["plan2"] + r.get("plan3", []):
+        ev = jp["event"]
+        tr = ", ".join(f"{nom(a_)}→{nom(b_)}" for a_, b_ in a.paires(jp["sortants"], jp["entrants"], joueurs))
+        tit = ", ".join(nom(q) + (" (C)" if q == jp["capitaine"] else "") for q in jp["titulaires"]) or "—"
+        print(f"  {ev['name'].replace('Gameweek ', 'GW').replace(' - ', ' ')} {a.paris(a.z(ev['deadline_time']))[:9]} ~{jp['points']:.0f} : {tit}" + (f" | transferts : {tr}" if tr else ""))
+
+
+import os
+if os.environ.get("DETAIL"):
+    detail(base, "SANS wildcard")
+    for ev in cands:
+        f = a.optimiser(*args, transferts=True, joker_ev=ev["id"])
+        if f:
+            detail(f, f"AVEC wildcard {ev['name']}")
