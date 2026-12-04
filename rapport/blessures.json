@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-04T21:00:31.792454+00:00",
+ "lu": "2026-12-04T22:41:46.286270+00:00",
  "joueurs": {
   "asa newell": {
    "nom": "Asa Newell",
@@ -181,6 +181,24 @@
    "commentaire": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
    "date": "2026-12-02"
   },
+  "ebuka okorie": {
+   "nom": "Ebuka Okorie",
+   "statut": "Out",
+   "blessure": "Left Torso Oblique",
+   "retour_espn": "2026-12-05",
+   "retour_commentaire": "2026-12-18",
+   "commentaire": "Okorie (oblique) is questionable for Saturday's game versus Boston.",
+   "date": "2026-12-04"
+  },
+  "cade cunningham": {
+   "nom": "Cade Cunningham",
+   "statut": "Out",
+   "blessure": "Right Leg Knee",
+   "retour_espn": "2026-12-13",
+   "retour_commentaire": null,
+   "commentaire": "Cunningham (knee) won't play Saturday against the Celtics.",
+   "date": "2026-12-04"
+  },
   "jalen duren": {
    "nom": "Jalen Duren",
    "statut": "Out",
@@ -189,24 +207,6 @@
    "retour_commentaire": "2026-12-09",
    "commentaire": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
    "date": "2026-12-02"
-  },
-  "cade cunningham": {
-   "nom": "Cade Cunningham",
-   "statut": "Out",
-   "blessure": "Right Leg Knee",
-   "retour_espn": "2026-12-05",
-   "retour_commentaire": null,
-   "commentaire": "Cunningham (knee) is listed as out for Wednesday's game versus Memphis.",
-   "date": "2026-12-02"
-  },
-  "ebuka okorie": {
-   "nom": "Ebuka Okorie",
-   "statut": "Out",
-   "blessure": "Left Torso Oblique",
-   "retour_espn": "2026-12-13",
-   "retour_commentaire": "2026-12-08",
-   "commentaire": "The Pistons announced Tuesday that Okorie (oblique) will miss at least two weeks, per Eric Vincent of ClutchPoints.com.",
-   "date": "2026-11-24"
   },
   "taurean prince": {
    "nom": "Taurean Prince",
@@ -252,24 +252,6 @@
    "retour_commentaire": null,
    "commentaire": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",
    "date": "2026-10-16"
-  },
-  "fred vanvleet": {
-   "nom": "Fred VanVleet",
-   "statut": "Day-To-Day",
-   "blessure": "Other Rest",
-   "retour_espn": "2026-12-06",
-   "retour_commentaire": null,
-   "commentaire": "VanVleet (rest) is out for Tuesday's game against Toronto.",
-   "date": "2026-12-02"
-  },
-  "isaiah crawford": {
-   "nom": "Isaiah Crawford",
-   "statut": "Day-To-Day",
-   "blessure": "Left Leg Knee",
-   "retour_espn": "2026-12-06",
-   "retour_commentaire": null,
-   "commentaire": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
-   "date": "2026-12-02"
   },
   "quenton jackson": {
    "nom": "Quenton Jackson",

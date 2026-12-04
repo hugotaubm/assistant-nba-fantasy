@@ -679,12 +679,12 @@ Projetés ≥ 20 pts mais 0 minute (absents / pas utilisés) : 1249 sur 5377
   - G.Antetokounmpo (MIA) (event 33) : projeté 60.2, statut actuel a, news : -
   - V.Wembanyama (SAS) (event 34) : projeté 58.9, statut actuel a, news : -
   - V.Wembanyama (SAS) (event 40) : projeté 58.9, statut actuel a, news : -
-  - C.Cunningham (DET) (event 29) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-05
-  - C.Cunningham (DET) (event 35) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-05
-  - C.Cunningham (DET) (event 37) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-05
-  - C.Cunningham (DET) (event 39) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-05
-  - C.Cunningham (DET) (event 40) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-05
-  - C.Cunningham (DET) (event 42) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-05
+  - C.Cunningham (DET) (event 29) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-13
+  - C.Cunningham (DET) (event 35) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-13
+  - C.Cunningham (DET) (event 37) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-13
+  - C.Cunningham (DET) (event 39) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-13
+  - C.Cunningham (DET) (event 40) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-13
+  - C.Cunningham (DET) (event 42) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-13
   - S.Gilgeous-Alexander (OKC) (event 33) : projeté 55.4, statut actuel a, news : -
 Plus grosses surestimations :
   - S.Curry (GSW) (event 22) : projeté 44.0, réel 3.0 en 5 min
@@ -730,7 +730,7 @@ Vérification du barème (points du jeu vs formule des projections) :
 ======================================================================
 STATUTS DU JEU (joueurs non disponibles à 100 %)
 ======================================================================
-  statut i | chances ce Gameday 25 | prochain 25 : 55 joueurs
+  statut i | chances ce Gameday 25 | prochain 25 : 53 joueurs
       M.Gueye (ATL) : Foot expected back 2026-12-12
       M.Wagner (BKN) : Knee expected back 2026-12-07
       K.Knueppel (CHA) : Hamstring expected back 2026-12-12
@@ -745,11 +745,11 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       K.Gilbert (ATL) : Knee expected back 2027-01-01
       H.Veesaar (ATL) : Knee expected back 2027-07-01
       R.Dillingham (CHI) : Wrist expected back 2027-01-01
-  statut i | chances ce Gameday 0 | prochain 0 : 14 joueurs
+  statut i | chances ce Gameday 0 | prochain 0 : 13 joueurs
       N.Traore (BKN) : Hamstring expected back 2027-01-27
       T.Prince (DET) : Knee expected back 2026-12-26
-      E.Okorie (DET) : Oblique expected back 2026-12-13
       B.Sheppard (IND) : Knee expected back 2027-01-02
+      J.Furphy (IND) : Knee expected back 2026-12-13
   statut u | chances ce Gameday 100 | prochain 100 : 12 joueurs
       I.McKneely (ATL) : -
       T.Enaruna (CLE) : -
@@ -763,6 +763,8 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
   statut i | chances ce Gameday 0 | prochain 25 : 2 joueurs
       C.McCollum (ATL) : Calf expected back 2026-12-19
       T.Biberovic (DAL) : Heel expected back 2026-12-19
+  statut d | chances ce Gameday 0 | prochain 75 : 1 joueurs
+      E.Okorie (DET) : Oblique expected back 2026-12-05
   statut i | chances ce Gameday 25 | prochain 0 : 1 joueurs
       M.Moody (GSW) : Knee expected back 2026-12-30
   statut i | chances ce Gameday 75 | prochain 0 : 1 joueurs
