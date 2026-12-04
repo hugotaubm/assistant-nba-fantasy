@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-03T23:16:25.261767+00:00",
+ "lu": "2026-12-04T11:26:44.385343+00:00",
  "joueurs": {
   "asa newell": {
    "nom": "Asa Newell",
@@ -90,15 +90,6 @@
    "retour_commentaire": "2026-12-24",
    "commentaire": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
    "date": "2026-11-12"
-  },
-  "james harden": {
-   "nom": "James Harden",
-   "statut": "Day-To-Day",
-   "blessure": "Other Illness",
-   "retour_espn": "2026-12-03",
-   "retour_commentaire": null,
-   "commentaire": "Harden (illness) is questionable for Thursday's game against Chicago.",
-   "date": "2026-12-02"
   },
   "norchad omier": {
    "nom": "Norchad Omier",
@@ -433,6 +424,15 @@
    "commentaire": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
    "date": "2026-11-07"
   },
+  "pelle larsson": {
+   "nom": "Pelle Larsson",
+   "statut": "Day-To-Day",
+   "blessure": "Right Leg Ankle",
+   "retour_espn": "2026-12-07",
+   "retour_commentaire": null,
+   "commentaire": "Larsson (ankle) won't return to Thursday's game against the Wizards, Anthony Chiang of the Miami Herald reports.",
+   "date": "2026-12-04"
+  },
   "kasparas jakucionis": {
    "nom": "Kasparas Jakucionis",
    "statut": "Out",
@@ -766,32 +766,23 @@
    "commentaire": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
    "date": "2026-10-21"
   },
-  "stephon castle": {
-   "nom": "Stephon Castle",
-   "statut": "Day-To-Day",
-   "blessure": "Right Torso Hip",
-   "retour_espn": "2026-12-04",
+  "jayden quaintance": {
+   "nom": "Jayden Quaintance",
+   "statut": "Out",
+   "blessure": "Right Leg Knee",
+   "retour_espn": "2026-12-13",
    "retour_commentaire": null,
-   "commentaire": "Castle (hip) is listed as out for Wednesday's game against the Raptors.",
+   "commentaire": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
    "date": "2026-12-03"
   },
   "tobias harris": {
    "nom": "Tobias Harris",
    "statut": "Out",
    "blessure": "Left Leg Calf",
-   "retour_espn": "2026-12-04",
+   "retour_espn": "2026-12-13",
    "retour_commentaire": null,
-   "commentaire": "Head coach Mitch Johnson said Sunday that Harris (calf) has been ramping up with live reps, and the coach expects him to return to game action \"soon,\" NBA reporter Matthew Tynan reports.",
-   "date": "2026-11-29"
-  },
-  "jayden quaintance": {
-   "nom": "Jayden Quaintance",
-   "statut": "Out",
-   "blessure": "Right Leg Knee",
-   "retour_espn": "2026-12-04",
-   "retour_commentaire": null,
-   "commentaire": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports.",
-   "date": "2026-10-05"
+   "commentaire": "Harris (calf) is out for Friday's game against the Mavericks.",
+   "date": "2026-12-03"
   },
   "collin murray boyles": {
    "nom": "Collin Murray-Boyles",
@@ -849,12 +840,12 @@
   },
   "josh green": {
    "nom": "Josh Green",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Right Leg Ankle",
    "retour_espn": "2026-12-06",
    "retour_commentaire": null,
    "commentaire": "Green (ankle) has been ruled out for Thursday's game against the Trail Blazers.",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   "svi mykhailiuk": {
    "nom": "Svi Mykhailiuk",
