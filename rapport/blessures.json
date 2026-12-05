@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-05T21:32:21.579000+00:00",
+ "lu": "2026-12-05T23:14:21.674109+00:00",
  "joueurs": {
   "luguentz dort": {
    "nom": "Luguentz Dort",
@@ -99,6 +99,15 @@
    "retour_commentaire": "2026-12-24",
    "commentaire": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
    "date": "2026-11-12"
+  },
+  "jarrett allen": {
+   "nom": "Jarrett Allen",
+   "statut": "Day-To-Day",
+   "blessure": "Right Torso Oblique",
+   "retour_espn": "2026-12-06",
+   "retour_commentaire": null,
+   "commentaire": "Allen (oblique) is listed as questionable for Sunday's game versus Orlando.",
+   "date": "2026-12-05"
   },
   "norchad omier": {
    "nom": "Norchad Omier",
@@ -334,15 +343,6 @@
    "commentaire": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
    "date": "2026-08-26"
   },
-  "matisse thybulle": {
-   "nom": "Matisse Thybulle",
-   "statut": "Day-To-Day",
-   "blessure": "Right Torso Ribs",
-   "retour_espn": "2026-12-06",
-   "retour_commentaire": null,
-   "commentaire": "Thybulle won't return to Wednesday's game against the Pelicans, Mike Trudell of Spectrum SportsNet reports. He finished with two points (1-3 FG, 0-2 3Pt), one rebounds, two steals and one block over 11 minutes.",
-   "date": "2026-12-03"
-  },
   "scotty pippen": {
    "nom": "Scotty Pippen Jr.",
    "statut": "Out",
@@ -424,23 +424,14 @@
    "commentaire": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
    "date": "2026-11-30"
   },
-  "rudy gobert": {
-   "nom": "Rudy Gobert",
-   "statut": "Day-To-Day",
-   "blessure": "Leg Foot",
-   "retour_espn": "2026-12-06",
-   "retour_commentaire": null,
-   "commentaire": "Gobert (foot) has been ruled out for Wednesday's game against the Clippers, Law Murray of The Athletic reports.",
-   "date": "2026-12-03"
-  },
   "lamelo ball": {
    "nom": "LaMelo Ball",
    "statut": "Out",
    "blessure": "Left Leg Ankle",
-   "retour_espn": "2026-12-06",
+   "retour_espn": "2026-12-10",
    "retour_commentaire": null,
-   "commentaire": "Head coach Chris Finch said Ball (ankle) won't play in Wednesday's game against the Clippers, Charlie Walton of ZoneCoverage.com reports.",
-   "date": "2026-12-02"
+   "commentaire": "Ball (ankle) has been ruled out for Sunday's game against the Clippers.",
+   "date": "2026-12-05"
   },
   "jaylen clark": {
    "nom": "Jaylen Clark",
@@ -507,29 +498,20 @@
   },
   "jordan clarkson": {
    "nom": "Jordan Clarkson",
-   "statut": "Day-To-Day",
-   "blessure": "Right Leg Foot",
-   "retour_espn": "2026-12-06",
-   "retour_commentaire": null,
-   "commentaire": "Clarkson (foot) didn't participate in Saturday's practice, Jared Schwartz of the New York Post reports.",
-   "date": "2026-12-05"
-  },
-  "karl anthony towns": {
-   "nom": "Karl-Anthony Towns",
-   "statut": "Day-To-Day",
-   "blessure": "Right Leg Achilles",
-   "retour_espn": "2026-12-06",
-   "retour_commentaire": null,
-   "commentaire": "Towns (Achilles) participated in Saturday's practice, Jared Schwartz of the New York Post reports.",
-   "date": "2026-12-05"
-  },
-  "andre drummond": {
-   "nom": "Andre Drummond",
    "statut": "Out",
-   "blessure": "Head Concussion",
+   "blessure": "Right Leg Foot",
+   "retour_espn": "2026-12-10",
+   "retour_commentaire": null,
+   "commentaire": "Clarkson (foot) has been ruled out for Sunday's game against Washington.",
+   "date": "2026-12-05"
+  },
+  "og anunoby": {
+   "nom": "OG Anunoby",
+   "statut": "Day-To-Day",
+   "blessure": "Right Leg Hamstring",
    "retour_espn": "2026-12-06",
    "retour_commentaire": null,
-   "commentaire": "Drummond (concussion) practiced with the Knicks on Saturday, Jared Schwartz of the New York Post reports.",
+   "commentaire": "Anunoby is questionable for Sunday's game against the Wizards due to right hamstring tightness.",
    "date": "2026-12-05"
   },
   "jaden akins": {
@@ -540,15 +522,6 @@
    "retour_commentaire": null,
    "commentaire": "",
    "date": "2026-12-05"
-  },
-  "ajay mitchell": {
-   "nom": "Ajay Mitchell",
-   "statut": "Day-To-Day",
-   "blessure": "Other Undisclosed",
-   "retour_espn": "2026-12-06",
-   "retour_commentaire": null,
-   "commentaire": "Mitchell (undisclosed) did not return to Wednesday's 119-111 loss to the Nets. He finished with 13 points (5-11 FG, 1-4 3Pt, 2-2 FT), two rebounds and four assists over 31 minutes.",
-   "date": "2026-12-03"
   },
   "jaylin williams": {
    "nom": "Jaylin Williams",
@@ -790,7 +763,7 @@
    "blessure": "Right Leg Ankle",
    "retour_espn": "2026-12-16",
    "retour_commentaire": null,
-   "commentaire": "Green (ankle) has been ruled out for Thursday's game against the Trail Blazers.",
+   "commentaire": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
    "date": "2026-12-05"
   },
   "svi mykhailiuk": {
@@ -819,6 +792,15 @@
    "retour_commentaire": "2026-12-22",
    "commentaire": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",
    "date": "2026-10-27"
+  },
+  "deandre ayton": {
+   "nom": "Deandre Ayton",
+   "statut": "Day-To-Day",
+   "blessure": "Other Illness",
+   "retour_espn": "2026-12-06",
+   "retour_commentaire": null,
+   "commentaire": "Ayton (illness) is listed as questionable for Sunday's game against the Knicks.",
+   "date": "2026-12-05"
   },
   "tristan vukcevic": {
    "nom": "Tristan Vukcevic",

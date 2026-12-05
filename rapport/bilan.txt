@@ -745,16 +745,16 @@ Vérification du barème (points du jeu vs formule des projections) :
 ======================================================================
 STATUTS DU JEU (joueurs non disponibles à 100 %)
 ======================================================================
-  statut i | chances ce Gameday 25 | prochain 25 : 51 joueurs
-      M.Gueye (ATL) : Foot expected back 2026-12-19
-      C.McCollum (ATL) : Calf expected back 2026-12-19
-      M.Wagner (BKN) : Knee expected back 2026-12-07
-      K.Knueppel (CHA) : Hamstring expected back 2026-12-12
   statut u | chances ce Gameday None | prochain None : 48 joueurs
       T.DeVries (BOS) : -
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
+  statut i | chances ce Gameday 25 | prochain 25 : 47 joueurs
+      M.Gueye (ATL) : Foot expected back 2026-12-19
+      C.McCollum (ATL) : Calf expected back 2026-12-19
+      M.Wagner (BKN) : Knee expected back 2026-12-07
+      K.Knueppel (CHA) : Hamstring expected back 2026-12-12
   statut u | chances ce Gameday 0 | prochain 0 : 29 joueurs
       A.Newell (ATL) : Toe expected back 2027-03-17
       K.Gilbert (ATL) : Knee expected back 2027-01-01
@@ -770,13 +770,15 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut d | chances ce Gameday 75 | prochain 75 : 7 joueurs
+  statut d | chances ce Gameday 75 | prochain 75 : 6 joueurs
       S.Curry (GSW) : Abdomen expected back 2026-12-07
       D.Garland (LAC) : Groin expected back 2026-12-06
       P.Larsson (MIA) : Ankle expected back 2026-12-07
       C.Ryan (MIL) : Ankle expected back 2026-12-05
-  statut d | chances ce Gameday 100 | prochain 75 : 2 joueurs
+  statut d | chances ce Gameday 100 | prochain 75 : 5 joueurs
       L.Dort (ATL) : Shoulder expected back 2026-12-08
+      J.Allen (CLE) : Oblique expected back 2026-12-06
+      O.Anunoby (NYK) : Hamstring expected back 2026-12-06
       J.Akins (NYK) : Ankle expected back 2026-12-06
   statut d | chances ce Gameday 0 | prochain 0 : 1 joueurs
       J.Grant (MEM) : Calf expected back 2026-12-12
