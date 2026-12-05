@@ -1,6 +1,15 @@
 {
- "lu": "2026-12-04T22:41:46.286270+00:00",
+ "lu": "2026-12-05T11:05:04.554296+00:00",
  "joueurs": {
+  "luguentz dort": {
+   "nom": "Luguentz Dort",
+   "statut": "Day-To-Day",
+   "blessure": "Left Arm Shoulder",
+   "retour_espn": "2026-12-12",
+   "retour_commentaire": null,
+   "commentaire": "Dort (shoulder) won't return to Friday's game against the 76ers.",
+   "date": "2026-12-05"
+  },
   "asa newell": {
    "nom": "Asa Newell",
    "statut": "Out",
@@ -120,30 +129,21 @@
   },
   "marcus sasser": {
    "nom": "Marcus Sasser",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Left Leg Leg",
-   "retour_espn": "2026-12-04",
+   "retour_espn": "2026-12-14",
    "retour_commentaire": null,
-   "commentaire": "Sasser (leg) is listed as doubtful for Friday's game against the Spurs.",
-   "date": "2026-12-03"
+   "commentaire": "Sasser (leg) won't play Friday against the Spurs.",
+   "date": "2026-12-05"
   },
   "caleb martin": {
    "nom": "Caleb Martin",
-   "statut": "Day-To-Day",
-   "blessure": "Left Leg Ankle",
-   "retour_espn": "2026-12-04",
-   "retour_commentaire": null,
-   "commentaire": "Martin (ankle) is doubtful for Friday's game against the Spurs.",
-   "date": "2026-12-03"
-  },
-  "tobi lawal": {
-   "nom": "Tobi Lawal",
    "statut": "Out",
-   "blessure": "Right Groin Groin",
-   "retour_espn": "2026-12-04",
+   "blessure": "Left Leg Ankle",
+   "retour_espn": "2026-12-14",
    "retour_commentaire": null,
-   "commentaire": "Lawal (groin) is questionable for Friday's game against San Antonio.",
-   "date": "2026-12-03"
+   "commentaire": "Martin (ankle) has been ruled out for Friday's game against the Spurs.",
+   "date": "2026-12-05"
   },
   "tarik biberovic": {
    "nom": "Tarik Biberovic",
@@ -685,32 +685,41 @@
    "commentaire": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
    "date": "2026-09-11"
   },
+  "yang hansen": {
+   "nom": "Yang Hansen",
+   "statut": "Out",
+   "blessure": "Left Leg Ankle",
+   "retour_espn": "2026-12-12",
+   "retour_commentaire": null,
+   "commentaire": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
+   "date": "2026-12-05"
+  },
   "robert williams": {
    "nom": "Robert Williams III",
    "statut": "Out",
    "blessure": "Other Illness",
    "retour_espn": "2026-12-05",
    "retour_commentaire": null,
-   "commentaire": "Williams (illness) has been ruled out for Thursday's game against the Jazz.",
-   "date": "2026-12-03"
+   "commentaire": "Williams (illness) is listed as questionable for Saturday's game against the Grizzlies.",
+   "date": "2026-12-05"
   },
-  "yang hansen": {
-   "nom": "Yang Hansen",
-   "statut": "Out",
-   "blessure": "Left Leg Ankle",
+  "jrue holiday": {
+   "nom": "Jrue Holiday",
+   "statut": "Day-To-Day",
+   "blessure": "Left Arm Shoulder",
    "retour_espn": "2026-12-05",
    "retour_commentaire": null,
-   "commentaire": "Hansen (ankle) is listed as out for Thursday's game versus Utah.",
-   "date": "2026-12-03"
+   "commentaire": "Holiday is questionable for Saturday's game against the Grizzlies due to left shoulder soreness.",
+   "date": "2026-12-05"
   },
   "damian lillard": {
    "nom": "Damian Lillard",
    "statut": "Out",
    "blessure": "Right Leg Calf",
-   "retour_espn": "2026-12-05",
+   "retour_espn": "2026-12-12",
    "retour_commentaire": null,
-   "commentaire": "Lillard (calf) is listed as out for Thursday's game against Utah.",
-   "date": "2026-12-03"
+   "commentaire": "Lillard (calf) has been ruled out for Saturday's game against Memphis.",
+   "date": "2026-12-05"
   },
   "vit krejci": {
    "nom": "Vit Krejci",
