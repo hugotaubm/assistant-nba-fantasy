@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-06T11:15:56.195223+00:00",
+ "lu": "2026-12-06T17:39:54.092533+00:00",
  "joueurs": {
   "luguentz dort": {
    "nom": "Luguentz Dort",
@@ -190,6 +190,15 @@
    "commentaire": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
    "date": "2026-12-02"
   },
+  "javonte green": {
+   "nom": "Javonte Green",
+   "statut": "Day-To-Day",
+   "blessure": "Left Groin Groin",
+   "retour_espn": "2026-12-10",
+   "retour_commentaire": null,
+   "commentaire": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
+   "date": "2026-12-06"
+  },
   "paul reed": {
    "nom": "Paul Reed",
    "statut": "Day-To-Day",
@@ -199,20 +208,11 @@
    "commentaire": "Reed (ankle) did not return to Saturday's 117-103 loss to Boston. He finished with two points (1-3 FG), one rebound, two assists and one steal across 12 minutes.",
    "date": "2026-12-06"
   },
-  "javonte green": {
-   "nom": "Javonte Green",
-   "statut": "Out",
-   "blessure": "Left Groin Groin",
-   "retour_espn": "2026-12-13",
-   "retour_commentaire": null,
-   "commentaire": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
-   "date": "2026-12-06"
-  },
   "cade cunningham": {
    "nom": "Cade Cunningham",
    "statut": "Out",
    "blessure": "Right Leg Knee",
-   "retour_espn": "2026-12-13",
+   "retour_espn": "2026-12-10",
    "retour_commentaire": null,
    "commentaire": "Cunningham (knee) won't play Saturday against the Celtics.",
    "date": "2026-12-04"
@@ -221,7 +221,7 @@
    "nom": "Jalen Duren",
    "statut": "Out",
    "blessure": "Left Leg Ankle",
-   "retour_espn": "2026-12-13",
+   "retour_espn": "2026-12-10",
    "retour_commentaire": "2026-12-09",
    "commentaire": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
    "date": "2026-12-02"
@@ -356,7 +356,7 @@
    "nom": "Scotty Pippen Jr.",
    "statut": "Out",
    "blessure": "Torso Back",
-   "retour_espn": "2026-12-12",
+   "retour_espn": "2026-12-08",
    "retour_commentaire": null,
    "commentaire": "Pippen (back) is out for Wednesday's game against the Clippers.",
    "date": "2026-11-24"
@@ -374,7 +374,7 @@
    "nom": "Jerami Grant",
    "statut": "Out",
    "blessure": "Left Leg Calf",
-   "retour_espn": "2026-12-12",
+   "retour_espn": "2026-12-08",
    "retour_commentaire": "2026-12-07",
    "commentaire": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.",
    "date": "2026-11-23"
@@ -423,6 +423,15 @@
    "retour_commentaire": "2027-01-11",
    "commentaire": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
    "date": "2026-11-30"
+  },
+  "jaden mcdaniels": {
+   "nom": "Jaden McDaniels",
+   "statut": "Day-To-Day",
+   "blessure": "Other Illness",
+   "retour_espn": "2026-12-06",
+   "retour_commentaire": null,
+   "commentaire": "McDaniels (illness) has been downgraded to questionable for Sunday's game against the Clippers.",
+   "date": "2026-12-06"
   },
   "lamelo ball": {
    "nom": "LaMelo Ball",
@@ -651,18 +660,18 @@
   },
   "jrue holiday": {
    "nom": "Jrue Holiday",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Left Arm Shoulder",
-   "retour_espn": "2026-12-08",
+   "retour_espn": "2026-12-10",
    "retour_commentaire": null,
    "commentaire": "Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies.",
-   "date": "2026-12-05"
+   "date": "2026-12-06"
   },
   "yang hansen": {
    "nom": "Yang Hansen",
    "statut": "Out",
    "blessure": "Left Leg Ankle",
-   "retour_espn": "2026-12-12",
+   "retour_espn": "2026-12-10",
    "retour_commentaire": null,
    "commentaire": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
    "date": "2026-12-05"
@@ -671,7 +680,7 @@
    "nom": "Damian Lillard",
    "statut": "Out",
    "blessure": "Right Leg Calf",
-   "retour_espn": "2026-12-12",
+   "retour_espn": "2026-12-10",
    "retour_commentaire": null,
    "commentaire": "Lillard (calf) has been ruled out for Saturday's game against Memphis.",
    "date": "2026-12-05"
@@ -795,12 +804,12 @@
   },
   "deandre ayton": {
    "nom": "Deandre Ayton",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Other Illness",
-   "retour_espn": "2026-12-06",
+   "retour_espn": "2026-12-10",
    "retour_commentaire": null,
-   "commentaire": "Ayton (illness) is listed as questionable for Sunday's game against the Knicks.",
-   "date": "2026-12-05"
+   "commentaire": "Ayton (illness) has been ruled out for Sunday's game against the Knicks.",
+   "date": "2026-12-06"
   },
   "tristan vukcevic": {
    "nom": "Tristan Vukcevic",
