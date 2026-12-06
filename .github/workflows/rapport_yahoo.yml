@@ -18,6 +18,10 @@ on:
         description: "Autres joueurs à analyser, séparés par des virgules (résultat dans le journal, rapport inchangé)"
         type: string
         default: ""
+      fin:
+        description: "Fin du duel (AAAA-MM-JJ) si elle n'est pas dimanche — colonne « Sem. »"
+        type: string
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -38,6 +42,7 @@ jobs:
       - name: Rapport
         env:
           JOUEURS: ${{ inputs.joueurs }}
+          YAHOO_FIN: ${{ inputs.fin }}
         run: |
           if [ -n "$JOUEURS" ]; then python rapport_yahoo.py --joueurs "$JOUEURS"
           else python rapport_yahoo.py ${{ github.event_name == 'schedule' && '--si-besoin' || '' }}; fi

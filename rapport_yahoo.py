@@ -117,6 +117,10 @@ def ce_soir(jour):
 def semaine(jour):
     """Matchs restants d'ici dimanche (inclus, dates US), par équipe : la semaine Yahoo va du lundi au dimanche."""
     dimanche = jour + dt.timedelta(days=6 - jour.weekday())
+    # duel sur plusieurs semaines (ex. NBA Cup) : YAHOO_FIN=AAAA-MM-JJ fixe la fin du décompte
+    import os
+    if os.environ.get("YAHOO_FIN", "").strip():
+        dimanche = dt.date.fromisoformat(os.environ["YAHOO_FIN"].strip())
     res = {}
     for jd in calendrier()["leagueSchedule"]["gameDates"]:
         for g in jd["games"]:
