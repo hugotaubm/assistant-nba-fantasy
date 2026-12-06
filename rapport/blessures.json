@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-06T17:39:54.092533+00:00",
+ "lu": "2026-12-06T19:10:58.854494+00:00",
  "joueurs": {
   "luguentz dort": {
    "nom": "Luguentz Dort",
@@ -100,6 +100,15 @@
    "commentaire": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
    "date": "2026-11-12"
   },
+  "meleek thomas": {
+   "nom": "Meleek Thomas",
+   "statut": "Day-To-Day",
+   "blessure": "Other Illness",
+   "retour_espn": "2026-12-06",
+   "retour_commentaire": null,
+   "commentaire": "Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.",
+   "date": "2026-12-06"
+  },
   "jarrett allen": {
    "nom": "Jarrett Allen",
    "statut": "Day-To-Day",
@@ -140,7 +149,7 @@
    "nom": "Marcus Sasser",
    "statut": "Out",
    "blessure": "Left Leg Leg",
-   "retour_espn": "2026-12-14",
+   "retour_espn": "2026-12-10",
    "retour_commentaire": null,
    "commentaire": "Sasser (leg) won't play Friday against the Spurs.",
    "date": "2026-12-05"
@@ -149,7 +158,7 @@
    "nom": "Caleb Martin",
    "statut": "Out",
    "blessure": "Left Leg Ankle",
-   "retour_espn": "2026-12-14",
+   "retour_espn": "2026-12-10",
    "retour_commentaire": null,
    "commentaire": "Martin (ankle) has been ruled out for Friday's game against the Spurs.",
    "date": "2026-12-05"
@@ -617,7 +626,7 @@
    "nom": "Dean Wade",
    "statut": "Out",
    "blessure": "Left Leg Hamstring",
-   "retour_espn": "2026-12-12",
+   "retour_espn": "2026-12-10",
    "retour_commentaire": null,
    "commentaire": "Wade (hamstring) has been ruled out for Friday's game against Atlanta.",
    "date": "2026-12-03"
@@ -626,7 +635,7 @@
    "nom": "Jaylen Brown",
    "statut": "Out",
    "blessure": "Left Leg Hamstring",
-   "retour_espn": "2026-12-12",
+   "retour_espn": "2026-12-10",
    "retour_commentaire": null,
    "commentaire": "Brown (hamstring) is out for Friday's game against Atlanta.",
    "date": "2026-12-03"
@@ -727,8 +736,8 @@
    "blessure": "Left Leg Calf",
    "retour_espn": "2026-12-08",
    "retour_commentaire": null,
-   "commentaire": "Harris was assigned to the G League's Austin Spurs and recalled Thursday.",
-   "date": "2026-12-04"
+   "commentaire": "Harris (calf) was a full participant in Sunday's practice, Tom Orsborn of the San Antonio Express-News reports.",
+   "date": "2026-12-06"
   },
   "jayden quaintance": {
    "nom": "Jayden Quaintance",

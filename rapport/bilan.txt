@@ -765,7 +765,7 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
-  statut i | chances ce Gameday 25 | prochain 25 : 40 joueurs
+  statut i | chances ce Gameday 25 | prochain 25 : 37 joueurs
       M.Gueye (ATL) : Foot expected back 2026-12-19
       C.McCollum (ATL) : Calf expected back 2026-12-19
       M.Wagner (BKN) : Knee expected back 2026-12-07
@@ -790,12 +790,13 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       J.Allen (CLE) : Oblique expected back 2026-12-06
       S.Curry (GSW) : Abdomen expected back 2026-12-07
       T.Eason (HOU) : Illness expected back 2026-12-06
-  statut d | chances ce Gameday 25 | prochain 75 : 5 joueurs
+  statut d | chances ce Gameday 25 | prochain 75 : 8 joueurs
+      C.Martin (DAL) : Ankle expected back 2026-12-10
       C.Cunningham (DET) : Knee expected back 2026-12-10
       J.Duren (DET) : Ankle expected back 2026-12-10
-      J.Holiday (POR) : Shoulder expected back 2026-12-10
-      D.Lillard (POR) : Calf expected back 2026-12-10
-  statut d | chances ce Gameday 100 | prochain 75 : 2 joueurs
+      J.Brown (PHI) : Hamstring expected back 2026-12-10
+  statut d | chances ce Gameday 100 | prochain 75 : 3 joueurs
+      M.Thomas (CLE) : Illness expected back 2026-12-06
       P.Reed (DET) : Ankle expected back 2026-12-10
       J.McDaniels (MIN) : Illness expected back 2026-12-06
   statut d | chances ce Gameday 0 | prochain 75 : 2 joueurs
