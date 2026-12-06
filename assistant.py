@@ -36,6 +36,7 @@ B2B = set()          # (équipe, event) = 2e match d'un back-to-back, rempli par
 MALUS_B2B = [0.92]   # remplacé par config.json « malus_back_to_back »
 PROCHAIN = [None]    # id du prochain Gameday : ses chances de jouer viennent du rapport de blessures du jeu
 JOUE = [{}]          # calendrier (équipe -> events), pour les fonctions d'affichage
+CFG_CAL = [None]     # config, pour les matchs ajoutés à la main au calendrier
 SEMAINE3 = [[]]      # Gamedays de la semaine d'après la suivante (horizon long, sans transfert ; voir optimiser)
 BOOST = {}           # (joueur, event) -> facteur : minutes libérées par un coéquipier blessé (voir opportunites)
 ADVERSAIRE = {}      # (équipe, event) -> équipe adverse
@@ -93,6 +94,7 @@ def lire_config():
     cfg.setdefault("joueurs_bloques", [])
     cfg.setdefault("ajustements", {})
     cfg.setdefault("equipe_manuelle", [])
+    CFG_CAL[0] = cfg
     return cfg
 
 
@@ -246,6 +248,15 @@ def construire_calendrier(boot, fixtures, sched):
                 matchs.append((ev, t, h, a))
     else:
         sys.exit("Aucun calendrier disponible (ni fixtures fantasy, ni calendrier NBA).")
+    # matchs connus mais pas encore au calendrier du jeu (ex. demi-finales de NBA Cup) : config « matchs_ajoutes »
+    # = [["Gameweek 8 - Day 2", "SAS", "MEM"], ...]
+    sigle = {t["short_name"]: t["id"] for t in boot["teams"]}
+    nom_ev = {e["name"]: e["id"] for e in events}
+    for nom_, eq1, eq2 in (CFG_CAL[0] or {}).get("matchs_ajoutes", []):
+        ev = nom_ev.get(nom_)
+        if ev and eq1 in sigle and eq2 in sigle and not any(ev in joue.get(sigle[x], ()) for x in (eq1, eq2)):
+            joue.setdefault(sigle[eq1], set()).add(ev); joue.setdefault(sigle[eq2], set()).add(ev)
+            matchs.append((ev, None, sigle[eq1], sigle[eq2]))
     # 2e match d'un back-to-back : l'équipe a joué la veille (date locale américaine)
     NY = ZoneInfo("America/New_York")
     jours_eq = {}
