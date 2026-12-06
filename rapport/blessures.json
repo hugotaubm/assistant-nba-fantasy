@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-05T23:14:21.674109+00:00",
+ "lu": "2026-12-06T11:15:56.195223+00:00",
  "joueurs": {
   "luguentz dort": {
    "nom": "Luguentz Dort",
@@ -190,6 +190,24 @@
    "commentaire": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
    "date": "2026-12-02"
   },
+  "paul reed": {
+   "nom": "Paul Reed",
+   "statut": "Day-To-Day",
+   "blessure": "Right Leg Ankle",
+   "retour_espn": "2026-12-10",
+   "retour_commentaire": null,
+   "commentaire": "Reed (ankle) did not return to Saturday's 117-103 loss to Boston. He finished with two points (1-3 FG), one rebound, two assists and one steal across 12 minutes.",
+   "date": "2026-12-06"
+  },
+  "javonte green": {
+   "nom": "Javonte Green",
+   "statut": "Out",
+   "blessure": "Left Groin Groin",
+   "retour_espn": "2026-12-13",
+   "retour_commentaire": null,
+   "commentaire": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
+   "date": "2026-12-06"
+  },
   "cade cunningham": {
    "nom": "Cade Cunningham",
    "statut": "Out",
@@ -253,6 +271,24 @@
    "commentaire": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",
    "date": "2026-10-16"
   },
+  "tari eason": {
+   "nom": "Tari Eason",
+   "statut": "Day-To-Day",
+   "blessure": "Other Illness",
+   "retour_espn": "2026-12-06",
+   "retour_commentaire": null,
+   "commentaire": "Eason (illness) is questionable for Sunday's game against the Suns.",
+   "date": "2026-12-05"
+  },
+  "isaiah crawford": {
+   "nom": "Isaiah Crawford",
+   "statut": "Day-To-Day",
+   "blessure": "Left Leg Knee",
+   "retour_espn": "2026-12-06",
+   "retour_commentaire": null,
+   "commentaire": "Crawford (knee) is listed as questionable Sunday's game against Phoenix.",
+   "date": "2026-12-05"
+  },
   "quenton jackson": {
    "nom": "Quenton Jackson",
    "statut": "Out",
@@ -298,38 +334,11 @@
    "commentaire": "Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",
    "date": "2026-12-04"
   },
-  "darius garland": {
-   "nom": "Darius Garland",
-   "statut": "Day-To-Day",
-   "blessure": "Right Groin Groin",
-   "retour_espn": "2026-12-06",
-   "retour_commentaire": null,
-   "commentaire": "Garland did not return to Wednesday's 124-122 loss to Minnesota due to right groin soreness, finishing with eight points, three rebounds and eight assists in 20 minutes.",
-   "date": "2026-12-03"
-  },
-  "brandon ingram": {
-   "nom": "Brandon Ingram",
-   "statut": "Day-To-Day",
-   "blessure": "Leg Achilles",
-   "retour_espn": "2026-12-06",
-   "retour_commentaire": null,
-   "commentaire": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",
-   "date": "2026-12-03"
-  },
-  "rui hachimura": {
-   "nom": "Rui Hachimura",
-   "statut": "Day-To-Day",
-   "blessure": "Leg Hamstring",
-   "retour_espn": "2026-12-06",
-   "retour_commentaire": null,
-   "commentaire": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",
-   "date": "2026-12-03"
-  },
   "bradley beal": {
    "nom": "Bradley Beal",
    "statut": "Out",
    "blessure": "Right Leg Knee",
-   "retour_espn": "2026-12-06",
+   "retour_espn": "2026-12-10",
    "retour_commentaire": null,
    "commentaire": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",
    "date": "2026-10-15"
@@ -403,17 +412,8 @@
    "blessure": "Other Coach's Decision",
    "retour_espn": "2026-12-06",
    "retour_commentaire": null,
-   "commentaire": "Milwaukee recalled Jakucionis from the G League's Wisconsin Herd on Wednesday.",
-   "date": "2026-12-03"
-  },
-  "cormac ryan": {
-   "nom": "Cormac Ryan",
-   "statut": "Day-To-Day",
-   "blessure": "Left Leg Ankle",
-   "retour_espn": "2026-12-05",
-   "retour_commentaire": null,
-   "commentaire": "Ryan contributed 14 points (4-9 FG, 3-7 3Pt, 3-5 FT), six rebounds and one steal in 26 minutes during Wednesday's 125-104 preseason defeat against the Bulls.",
-   "date": "2026-12-02"
+   "commentaire": "Jakucionis (ankle) is listed as probable for Sunday's game against Utah.",
+   "date": "2026-12-05"
   },
   "myles turner": {
    "nom": "Myles Turner",
@@ -634,11 +634,11 @@
   "dejounte murray": {
    "nom": "Dejounte Murray",
    "statut": "Out",
-   "blessure": "Leg Ankle",
+   "blessure": "Not Injury Related",
    "retour_espn": "2026-12-06",
    "retour_commentaire": null,
-   "commentaire": "The Pelicans traded Murray (ankle), a second-round pick and a second-round pick swap to Phoenix in exchange for Jalen Green (illness), Shams Charania of ESPN reports.",
-   "date": "2026-12-03"
+   "commentaire": "Murray is questionable for Sunday's game against the Rockets due to return to competition reconditioning.",
+   "date": "2026-12-05"
   },
   "mark williams": {
    "nom": "Mark Williams",
@@ -757,6 +757,15 @@
    "commentaire": "Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
    "date": "2026-12-03"
   },
+  "svi mykhailiuk": {
+   "nom": "Svi Mykhailiuk",
+   "statut": "Out",
+   "blessure": "Left Leg Calf",
+   "retour_espn": "2026-12-10",
+   "retour_commentaire": null,
+   "commentaire": "Mykhailiuk (calf) has been ruled out for Sunday's game against the Bucks.",
+   "date": "2026-12-06"
+  },
   "josh green": {
    "nom": "Josh Green",
    "statut": "Out",
@@ -765,15 +774,6 @@
    "retour_commentaire": null,
    "commentaire": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
    "date": "2026-12-05"
-  },
-  "svi mykhailiuk": {
-   "nom": "Svi Mykhailiuk",
-   "statut": "Out",
-   "blessure": "Left Leg Calf",
-   "retour_espn": "2026-12-06",
-   "retour_commentaire": null,
-   "commentaire": "Mykhailiuk (calf) has been ruled out for Thursday's game against Portland.",
-   "date": "2026-12-03"
   },
   "lauri markkanen": {
    "nom": "Lauri Markkanen",
