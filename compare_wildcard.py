@@ -33,7 +33,10 @@ nom = lambda q: joueurs[q]["nom"]
 base = a.optimiser(*args, transferts=True)
 print(f"Horizon : {len(base['plan'])} + {len(base['plan2'])} + {len(base.get('plan3', []))} soirs")
 print(f"SANS wildcard : {tot(base):.0f} pts | joueurs par soir {soirs(base)} | écart d'optimalité {base['ecart']} (temps max atteint : {base['duree_max_atteinte']})")
-cands = [e for e in list(jours[:3]) + gw_suiv["events"][:1] if not __import__('os').environ.get('SEUL') or e['name'] == __import__('os').environ['SEUL']]
+import os
+_liste = [x.strip() for x in os.environ.get('SEUL', '').split(',') if x.strip()]
+_tous = list(jours) + gw_suiv["events"] + a.SEMAINE3[0]
+cands = [e for e in _tous if e['name'] in _liste] if _liste else list(jours[:3]) + gw_suiv["events"][:1]
 for ev in cands:
     f = a.optimiser(*args, transferts=True, joker_ev=ev["id"])
     if not f:
