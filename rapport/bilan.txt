@@ -790,11 +790,11 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       C.McCollum (ATL) : Calf expected back 2026-12-19
       M.Wagner (BKN) : Knee expected back 2026-12-10
       K.Knueppel (CHA) : Hamstring expected back 2026-12-12
-  statut d | chances ce Gameday 75 | prochain 75 : 18 joueurs
-      N.Powell (CHI) : Hamstring expected back 2026-12-07
+  statut d | chances ce Gameday 75 | prochain 75 : 16 joueurs
       C.Martin (DAL) : Ankle expected back 2026-12-10
       M.Sasser (DAL) : Leg expected back 2026-12-10
       J.Green (DET) : Groin expected back 2026-12-10
+      P.Reed (DET) : Ankle expected back 2026-12-10
   statut u | chances ce Gameday 100 | prochain 100 : 13 joueurs
       I.McKneely (ATL) : -
       T.Enaruna (CLE) : -
@@ -805,23 +805,23 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Moody (GSW) : Knee expected back 2026-12-30
       Q.Jackson (IND) : Foot expected back 2027-02-26
       B.Sheppard (IND) : Knee expected back 2027-01-02
-  statut d | chances ce Gameday 100 | prochain 75 : 5 joueurs
-      E.Dëmin (BKN) : Back expected back 2026-12-07
-      C.White (CHA) : Back expected back 2026-12-07
-      G.Antetokounmpo (MIA) : Toe expected back 2026-12-07
-      K.Matkovic (NOP) : Achilles expected back 2026-12-07
-  statut i | chances ce Gameday 75 | prochain 25 : 4 joueurs
+  statut i | chances ce Gameday 75 | prochain 25 : 5 joueurs
       L.Dort (ATL) : Shoulder expected back 2026-12-17
+      N.Powell (CHI) : Hamstring expected back 2026-12-10
       M.Thomas (CLE) : Illness expected back 2026-12-10
       J.McDaniels (MIN) : Illness expected back 2026-12-10
-      O.Anunoby (NYK) : Hamstring expected back 2026-12-10
+  statut d | chances ce Gameday 100 | prochain 75 : 3 joueurs
+      C.White (CHA) : Back expected back 2026-12-07
+      G.Antetokounmpo (MIA) : Toe expected back 2026-12-07
+      D.Knecht (NYK) : Knee expected back 2026-12-08
   statut i | chances ce Gameday 25 | prochain 0 : 3 joueurs
       D.Lively II (DAL) : Foot expected back 2026-12-22
       B.Beal (LAC) : Knee expected back 2026-12-31
       T.Jackson-Davis (TOR) : Ankle expected back 2026-12-22
-  statut i | chances ce Gameday 100 | prochain 25 : 2 joueurs
+  statut i | chances ce Gameday 100 | prochain 25 : 3 joueurs
       G.Payton II (GSW) : Knee expected back 2026-12-10
       J.Furphy (IND) : Knee expected back 2026-12-10
+      K.Matkovic (NOP) : Achilles expected back 2026-12-10
   statut d | chances ce Gameday 0 | prochain 75 : 1 joueurs
       R.Barrett (TOR) : Hamstring expected back 2026-12-07
   statut s | chances ce Gameday 25 | prochain 25 : 1 joueurs
