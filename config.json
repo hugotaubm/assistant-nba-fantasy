@@ -37,7 +37,10 @@
     "V.Wembanyama"
   ],
   "malus_back_to_back": 0.92,
-  "idees": [],
+  "idees": [
+    "A.Dosunmu>J.Fears@8.1+Q.Jackson>R.Conwell@8.1",
+    "A.Dosunmu>J.Fears@8.1+Q.Jackson>B.Hyland@8.1"
+  ],
   "transferts_payants": false,
   "seuil_joker": 300,
   "seuil_joker_debut": 400,
