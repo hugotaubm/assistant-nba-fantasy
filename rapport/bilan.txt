@@ -790,7 +790,7 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       C.McCollum (ATL) : Calf expected back 2026-12-19
       M.Wagner (BKN) : Knee expected back 2026-12-10
       K.Knueppel (CHA) : Hamstring expected back 2026-12-12
-  statut d | chances ce Gameday 75 | prochain 75 : 16 joueurs
+  statut d | chances ce Gameday 75 | prochain 75 : 14 joueurs
       C.Martin (DAL) : Ankle expected back 2026-12-10
       M.Sasser (DAL) : Leg expected back 2026-12-10
       J.Green (DET) : Groin expected back 2026-12-10
@@ -805,13 +805,14 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Moody (GSW) : Knee expected back 2026-12-30
       Q.Jackson (IND) : Foot expected back 2027-02-26
       B.Sheppard (IND) : Knee expected back 2027-01-02
-  statut i | chances ce Gameday 75 | prochain 25 : 5 joueurs
+  statut i | chances ce Gameday 75 | prochain 25 : 7 joueurs
       L.Dort (ATL) : Shoulder expected back 2026-12-17
       N.Powell (CHI) : Hamstring expected back 2026-12-10
       M.Thomas (CLE) : Illness expected back 2026-12-10
-      J.McDaniels (MIN) : Illness expected back 2026-12-10
-  statut d | chances ce Gameday 100 | prochain 75 : 3 joueurs
+      S.Pippen Jr. (MEM) : Back expected back 2026-12-12
+  statut d | chances ce Gameday 100 | prochain 75 : 4 joueurs
       C.White (CHA) : Back expected back 2026-12-07
+      J.Murray (DEN) : Ankle expected back 2026-12-10
       G.Antetokounmpo (MIA) : Toe expected back 2026-12-07
       D.Knecht (NYK) : Knee expected back 2026-12-08
   statut i | chances ce Gameday 25 | prochain 0 : 3 joueurs
