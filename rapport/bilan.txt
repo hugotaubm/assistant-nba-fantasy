@@ -790,11 +790,11 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       C.McCollum (ATL) : Calf expected back 2026-12-19
       M.Wagner (BKN) : Knee expected back 2026-12-10
       K.Knueppel (CHA) : Hamstring expected back 2026-12-12
-  statut d | chances ce Gameday 75 | prochain 75 : 19 joueurs
-      L.Dort (ATL) : Shoulder expected back 2026-12-08
+  statut d | chances ce Gameday 75 | prochain 75 : 18 joueurs
       N.Powell (CHI) : Hamstring expected back 2026-12-07
       C.Martin (DAL) : Ankle expected back 2026-12-10
       M.Sasser (DAL) : Leg expected back 2026-12-10
+      J.Green (DET) : Groin expected back 2026-12-10
   statut u | chances ce Gameday 100 | prochain 100 : 13 joueurs
       I.McKneely (ATL) : -
       T.Enaruna (CLE) : -
@@ -805,12 +805,13 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Moody (GSW) : Knee expected back 2026-12-30
       Q.Jackson (IND) : Foot expected back 2027-02-26
       B.Sheppard (IND) : Knee expected back 2027-01-02
-  statut d | chances ce Gameday 100 | prochain 75 : 4 joueurs
+  statut d | chances ce Gameday 100 | prochain 75 : 5 joueurs
       E.Dëmin (BKN) : Back expected back 2026-12-07
       C.White (CHA) : Back expected back 2026-12-07
       G.Antetokounmpo (MIA) : Toe expected back 2026-12-07
       K.Matkovic (NOP) : Achilles expected back 2026-12-07
-  statut i | chances ce Gameday 75 | prochain 25 : 3 joueurs
+  statut i | chances ce Gameday 75 | prochain 25 : 4 joueurs
+      L.Dort (ATL) : Shoulder expected back 2026-12-17
       M.Thomas (CLE) : Illness expected back 2026-12-10
       J.McDaniels (MIN) : Illness expected back 2026-12-10
       O.Anunoby (NYK) : Hamstring expected back 2026-12-10

@@ -1,14 +1,14 @@
 {
- "lu": "2026-12-07T15:43:18.948213+00:00",
+ "lu": "2026-12-07T16:49:52.735220+00:00",
  "joueurs": {
   "luguentz dort": {
    "nom": "Luguentz Dort",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Left Arm Shoulder",
-   "retour_espn": "2026-12-08",
-   "retour_commentaire": null,
-   "commentaire": "Dort (shoulder) won't return to Friday's game against the 76ers.",
-   "date": "2026-12-05"
+   "retour_espn": "2026-12-17",
+   "retour_commentaire": "2026-12-17",
+   "commentaire": "Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evaluated in approximately seven to 10 days.",
+   "date": "2026-12-07"
   },
   "asa newell": {
    "nom": "Asa Newell",
@@ -394,8 +394,8 @@
    "blessure": "Right Leg Ankle",
    "retour_espn": "2026-12-07",
    "retour_commentaire": null,
-   "commentaire": "Larsson (ankle) is questionable for Monday's game against the Pacers.",
-   "date": "2026-12-06"
+   "commentaire": "Larsson (ankle) has been upgraded to probable for Monday's game against the Pacers.",
+   "date": "2026-12-07"
   },
   "giannis antetokounmpo": {
    "nom": "Giannis Antetokounmpo",
@@ -486,6 +486,15 @@
    "retour_commentaire": null,
    "commentaire": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
    "date": "2026-11-25"
+  },
+  "dalton knecht": {
+   "nom": "Dalton Knecht",
+   "statut": "Day-To-Day",
+   "blessure": "Left Leg Knee",
+   "retour_espn": "2026-12-08",
+   "retour_commentaire": null,
+   "commentaire": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
+   "date": "2026-12-07"
   },
   "og anunoby": {
    "nom": "OG Anunoby",
@@ -725,10 +734,10 @@
    "nom": "Trayce Jackson-Davis",
    "statut": "Out",
    "blessure": "Left Leg Ankle",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Jackson-Davis (ankle) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
-   "date": "2026-12-06"
+   "retour_espn": "2026-12-22",
+   "retour_commentaire": "2026-12-21",
+   "commentaire": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
+   "date": "2026-12-07"
   },
   "rj barrett": {
    "nom": "RJ Barrett",
