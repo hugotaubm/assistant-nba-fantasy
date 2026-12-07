@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-07T14:25:57.482841+00:00",
+ "lu": "2026-12-07T15:21:52.801686+00:00",
  "joueurs": {
   "luguentz dort": {
    "nom": "Luguentz Dort",
@@ -145,6 +145,15 @@
    "commentaire": "Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.",
    "date": "2026-11-30"
   },
+  "dereck lively": {
+   "nom": "Dereck Lively II",
+   "statut": "Out",
+   "blessure": "Right Leg Foot",
+   "retour_espn": "2026-12-22",
+   "retour_commentaire": "2026-12-21",
+   "commentaire": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.",
+   "date": "2026-12-07"
+  },
   "marcus sasser": {
    "nom": "Marcus Sasser",
    "statut": "Day-To-Day",
@@ -171,15 +180,6 @@
    "retour_commentaire": null,
    "commentaire": "Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.",
    "date": "2026-12-01"
-  },
-  "dereck lively": {
-   "nom": "Dereck Lively II",
-   "statut": "Out",
-   "blessure": "Right Leg Foot",
-   "retour_espn": "2026-12-14",
-   "retour_commentaire": null,
-   "commentaire": "Lively (foot) has been ruled out for Monday's game against Boston.",
-   "date": "2026-11-29"
   },
   "sergio de larrea": {
    "nom": "Sergio de Larrea",
@@ -243,6 +243,15 @@
    "retour_commentaire": "2026-12-22",
    "commentaire": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
    "date": "2026-11-24"
+  },
+  "gary payton": {
+   "nom": "Gary Payton II",
+   "statut": "Out",
+   "blessure": "Left Leg Knee",
+   "retour_espn": "2026-12-10",
+   "retour_commentaire": null,
+   "commentaire": "Payton (knee) has been ruled out for Monday's game against the Pelicans.",
+   "date": "2026-12-07"
   },
   "stephen curry": {
    "nom": "Stephen Curry",
@@ -473,7 +482,7 @@
    "nom": "Julian Reese",
    "statut": "Day-To-Day",
    "blessure": "Right Leg Knee",
-   "retour_espn": "2026-12-06",
+   "retour_espn": "2026-12-11",
    "retour_commentaire": null,
    "commentaire": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
    "date": "2026-11-25"
