@@ -22,7 +22,7 @@ for q, p in joueurs.items():
         continue
     e, s, v = el[q], saison.get(q, {}), priors.get(str(q), {})
     print(f"{p['nom']} ({p['equipe']}, {p['prix'] / 10} M$) : projection {p['proj']:.1f} pts/match | fiabilité {p['fiabilite']:.3f} "
-          f"| dispo {p['dispo']} | calib {p['calib']:.3f} (groupe {p['rang']}, rang ESPN {p['rang_poste']}) | b2b {p['b2b']}")
+          f"| dispo {p['dispo']} | calib {p['calib']:.3f} (groupe {p['rang']}, rang ESPN {p['rang_poste']}) | b2b {p['b2b']} | rôle (minutes récentes) {p.get('role', 1):.2f}")
     print(f"   avant-saison {v.get('fppg')} (minutes prévues {v.get('min_proj')}) | saison : {s.get('joues')} matchs sur {s.get('matchs_equipe')}, "
           f"{(s.get('minutes', 0) / max(s.get('joues', 1), 1)):.1f} min | ppg du jeu {float(e.get('points_per_game') or 0) / 10:.1f} | forme {float(e.get('form') or 0) / 10:.1f}")
     print(f"   derniers matchs : {[m[1] for m in s.get('matchs', [])][-8:]}")

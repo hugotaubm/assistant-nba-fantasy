@@ -63,6 +63,8 @@ def lire_config():
     cfg.setdefault("plafond_minutes", 1.3)             # hausse max de la projection quand un joueur joue plus que prévu
     cfg.setdefault("poids_semaine3", 0.5)              # semaine d'après la suivante : points comptés à 50 % (sans transfert)
     cfg.setdefault("penalite_meme_equipe", 10.0)       # pts retirés par paire de joueurs d'une même équipe (calendriers liés)
+    cfg.setdefault("role_alpha", 0.4)                  # changement de rôle : projection × (minutes récentes / saison) ^ alpha
+    cfg.setdefault("role_seuil", 0.15)                 # … seulement si l'écart de minutes dépasse 15 %
     cfg.setdefault("capitaine_attente", 0.02)          # capitaine : bonus réduit de 2 % par Gameday d'attente (départage)
     cfg.setdefault("poids_forme", 0.25)                # part de la forme récente (à partir de 5 matchs)
     cfg.setdefault("fiabilite_rang", {"3": 0.9, "4+": 0.75})   # 3e ou au-delà dans la hiérarchie de son poste
@@ -413,9 +415,18 @@ def projeter(boot, cfg, saison_commencee, saison=None):
                         res = (1 - cfg["poids_forme"]) * res + cfg["poids_forme"] * forme
             return res * cfg["ajustements"].get(e["web_name"], 1.0)
         proj_brut = melange(prior)
+        # changement de rôle : minutes des 2 derniers matchs nettement différentes (±15 %) de celles de la saison
+        # (testé sur ~3 500 matchs, analyse_role.py : seule cette version améliore les projections)
+        joues_m = [mi for _, _, mi in (s or {}).get("matchs", []) if mi > 0]
+        role = 1.0
+        if len(joues_m) >= 6:
+            r_ = (sum(joues_m[-2:]) / 2) / (sum(joues_m) / len(joues_m))
+            if abs(r_ - 1) >= cfg["role_seuil"]:
+                role = max(0.6, min(1.4, r_ ** cfg["role_alpha"]))
+        proj_brut *= role
         # erreur restante du modèle par tranche de prix (bilan.py), sur la projection entière
         fprix = calib_prix.get(tranche_prix(e["now_cost"]), 1.0)
-        proj = melange(prior * facteur) * fprix
+        proj = melange(prior * facteur) * fprix * role
         calib = proj / proj_brut if proj_brut else 1.0   # effet réel de la calibration sur la projection
         # Hiérarchie de l'équipe (ESPN) : en fin de rotation, risque de ne pas entrer en jeu
         if rang and rang >= 4:
@@ -477,7 +488,7 @@ def projeter(boot, cfg, saison_commencee, saison=None):
                             equipe_id=e["team"], equipe=equipes[e["team"]], poste=e["element_type"],
                             prix=e["now_cost"], proj=proj, dispo=dispo, dispo_prochain=dispo_prochain, fiabilite=fiab, b2b=b2b, retour=retour, statut=statut,
                             news=news, g=g_cur, possede=float(e.get("selected_by_percent") or 0),
-                            rang=grp, calib=calib, fprix=fprix, rang_poste=v.get("rang_poste"), min_proj=v.get("min_proj"))
+                            rang=grp, calib=calib, fprix=fprix, role=role, rang_poste=v.get("rang_poste"), min_proj=v.get("min_proj"))
     return joueurs
 
 
