@@ -780,16 +780,16 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
-  statut i | chances ce Gameday 25 | prochain 25 : 31 joueurs
-      M.Gueye (ATL) : Foot expected back 2026-12-19
-      C.McCollum (ATL) : Calf expected back 2026-12-19
-      M.Wagner (BKN) : Knee expected back 2026-12-10
-      K.Knueppel (CHA) : Hamstring expected back 2026-12-12
   statut u | chances ce Gameday 0 | prochain 0 : 30 joueurs
       A.Newell (ATL) : Toe expected back 2027-03-17
       K.Gilbert (ATL) : Knee expected back 2027-01-01
       H.Veesaar (ATL) : Knee expected back 2027-07-01
       N.Traore (BKN) : Hamstring expected back 2027-01-27
+  statut i | chances ce Gameday 25 | prochain 25 : 29 joueurs
+      M.Gueye (ATL) : Foot expected back 2026-12-19
+      C.McCollum (ATL) : Calf expected back 2026-12-19
+      M.Wagner (BKN) : Knee expected back 2026-12-10
+      K.Knueppel (CHA) : Hamstring expected back 2026-12-12
   statut d | chances ce Gameday 75 | prochain 75 : 19 joueurs
       L.Dort (ATL) : Shoulder expected back 2026-12-08
       N.Powell (CHI) : Hamstring expected back 2026-12-07
@@ -814,11 +814,13 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Thomas (CLE) : Illness expected back 2026-12-10
       J.McDaniels (MIN) : Illness expected back 2026-12-10
       O.Anunoby (NYK) : Hamstring expected back 2026-12-10
+  statut i | chances ce Gameday 25 | prochain 0 : 3 joueurs
+      D.Lively II (DAL) : Foot expected back 2026-12-22
+      B.Beal (LAC) : Knee expected back 2026-12-31
+      T.Jackson-Davis (TOR) : Ankle expected back 2026-12-22
   statut i | chances ce Gameday 100 | prochain 25 : 2 joueurs
       G.Payton II (GSW) : Knee expected back 2026-12-10
       J.Furphy (IND) : Knee expected back 2026-12-10
-  statut i | chances ce Gameday 25 | prochain 0 : 1 joueurs
-      D.Lively II (DAL) : Foot expected back 2026-12-22
   statut d | chances ce Gameday 0 | prochain 75 : 1 joueurs
       R.Barrett (TOR) : Hamstring expected back 2026-12-07
   statut s | chances ce Gameday 25 | prochain 25 : 1 joueurs
