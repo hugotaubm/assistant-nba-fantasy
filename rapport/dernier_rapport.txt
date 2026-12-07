@@ -1,10 +1,10 @@
-Calcul lancé le 07/12/2026 à 22:00:54
+Calcul lancé le 07/12/2026 à 22:53:21
 ----------------------------------------
 Récupération des données…
   ! my-team refusé (code 403, réponse de l'API : detail:authentication credentials were not provided.). Autre source utilisée.
     Cookie expiré ou insuffisant : refais l'étape « cookie » du LISEZMOI_launchd.md.
 Optimisation (jusqu'à deux minutes)…
-  (force des conseils : 174 s)
+  (force des conseils : 153 s)
 
 === Gameweek 8 — prochaine deadline : Gameweek 8 - Day 1 le mar. 08/12 00h30 (heure de Paris) ===
 Équipe lue depuis : API publique (picks du Gameweek 7 - Day 7 + 0 transfert(s) cette semaine) | Banque : 0.0 M$ | Transferts gratuits restants : 2 | Capitaine dispo : oui
@@ -21,6 +21,8 @@ Wildcard (indicatif) : une équipe refaite avant la prochaine deadline rapporter
 🛡️ Effet adversaire (points fantasy concédés par poste, déjà dans les prévisions) — face aux arrières, les plus perméables : MIA +10 %, LAL +8 %, NOP +7 % ; les plus dures : DET -11 %, BOS -8 %, ATL -7 % | face aux intérieurs, les plus perméables : ATL +10 %, CHI +6 %, DET +5 % ; les plus dures : SAS -7 %, LAL -6 %, POR -6 %
 📉 Vont perdre des minutes (retour d'un coéquipier blessé) : P.Dadiet (NYK) -30 % dès le 10/12 (retour : D.Knecht, O.Anunoby) ; I.Joe (DET) -24 % dès le 10/12 (retour : C.Cunningham) ; G.Bitadze (ORL) -23 % dès le 14/12 (retour : J.Isaac, P.Banchero) ; J.Fears (NOP) -23 % dès le 10/12 (retour : B.Mathurin) ; W.Carter Jr. (ORL) -20 % dès le 14/12 (retour : J.Isaac, P.Banchero) ; T.da Silva (ORL) -19 % dès le 14/12 (retour : J.Isaac, P.Banchero) ; J.Kuminga (MIN) -18 % dès le 10/12 (retour : J.McDaniels) ; A.Wiggins (ATL) -18 % dès le 19/12 (retour : C.McCollum, L.Dort)
 📈 Profitent d'une blessure (minutes libérées) : O.Prosper (MEM) +52 % sur 6 j. (absent : C.Boozer, G.Jackson, J.Grant) ; I.Okoro (CHI) +50 % sur 7 j. (absent : N.Powell, R.Dillingham) ; J.Nurkic (UTA) +47 % sur 6 j. (absent : J.Jackson Jr., L.Markkanen) ; D.Schröder (CHA) +37 % sur 7 j. (absent : C.White, K.Knueppel, P.Connaughton) ; J.Wells (MEM) +37 % sur 6 j. (absent : C.Boozer, G.Jackson, J.Grant) ; I.Stewart (MEM) +36 % sur 6 j. (absent : C.Boozer, G.Jackson, J.Grant) ; K.Flemings (ATL) +36 % sur 4 j. (absent : C.McCollum, L.Dort) ; M.Monk (SAC) +32 % sur 2 j. (absent : B.Simmons, Z.LaVine)
+💭 Ton idée A.Dosunmu (MIN) → J.Fears (NOP) (GW8 Day 1) + Q.Jackson (IND) → R.Conwell (MIA) (GW8 Day 1) : -44 pts projetés par rapport au plan conseillé (bilan -58). R.Conwell : 18.6 pts/match projetés, fiabilité 0.91 ; cette saison 19 match(s) joué(s), 15.5 pts/match en 19 min. Banque en fin de semaine : 1.8 M$. Avec, en plus : Day 1 : A.Dosunmu → R.Conwell, Day 1 : Q.Jackson → J.Fears. Semaine suivante : Day 1 : A.Mitchell → D.Mitchell, Day 3 : D.Avdija → C.Flagg. Jours creux — semaine suivante : Day 2 2 vide(s), Day 4 3 vide(s), Day 6 1 vide(s) | semaine d'après (Gameweek 10, sans transfert) : 36 matchs pour ton effectif, 4 place(s) vide(s) ; joueurs dispo par jour : 8-2-10-4-5-7. Joueurs alignés par soir — avec ton idée : cette semaine 4-1-5-5-5, suivante 5-3-5-2-5-4-5 | plan conseillé : 3-2-5-5-3, suivante 5-3-5-3-5-4-5.
+💭 Ton idée A.Dosunmu (MIN) → J.Fears (NOP) (GW8 Day 1) + Q.Jackson (IND) → B.Hyland (MIN) (GW8 Day 1) : -14 pts projetés par rapport au plan conseillé (bilan -28). B.Hyland : 34.8 pts/match projetés, fiabilité 0.98 ; cette saison 24 match(s) joué(s), 23.6 pts/match en 16 min. Banque en fin de semaine : 0.9 M$. Avec, en plus : Day 1 : A.Dosunmu → B.Hyland, Day 1 : Q.Jackson → J.Fears. Semaine suivante : Day 1 : J.Smith → D.Gafford, Day 3 : D.Avdija → C.Flagg. Jours creux — semaine suivante : Day 2 2 vide(s), Day 4 2 vide(s), Day 6 1 vide(s) | semaine d'après (Gameweek 10, sans transfert) : 36 matchs pour ton effectif, 2 place(s) vide(s) ; joueurs dispo par jour : 6-4-10-4-5-7. Joueurs alignés par soir — avec ton idée : cette semaine 3-1-5-5-5, suivante 5-3-5-3-5-4-5 | plan conseillé : 3-2-5-5-3, suivante 5-3-5-3-5-4-5.
 ⚠ ALERTES
   - Q.Jackson (IND) : Foot expected back 2027-02-26 | ESPN (Out) : Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star. (chance de jouer 85 %)
 
@@ -73,4 +75,4 @@ Sources : joueurs = en ligne, calendrier (fantasy) = en ligne, calendrier (NBA) 
 
 Rapport enregistré : /home/runner/work/assistant-nba-fantasy/assistant-nba-fantasy/rapport.html
 ----------------------------------------
-Terminé le 07/12/2026 à 22:04:16 (code de sortie : 0)
+Terminé le 07/12/2026 à 22:56:12 (code de sortie : 0)
