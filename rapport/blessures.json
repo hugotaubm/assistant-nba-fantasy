@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-07T21:53:24.484329+00:00",
+ "lu": "2026-12-07T22:46:40.269914+00:00",
  "joueurs": {
   "luguentz dort": {
    "nom": "Luguentz Dort",
@@ -391,8 +391,8 @@
   "pelle larsson": {
    "nom": "Pelle Larsson",
    "statut": "Day-To-Day",
-   "blessure": "Right Leg Ankle",
-   "retour_espn": "2026-12-07",
+   "blessure": "",
+   "retour_espn": null,
    "retour_commentaire": null,
    "commentaire": "Larsson (ankle) has been upgraded to probable for Monday's game against the Pacers.",
    "date": "2026-12-07"
@@ -721,6 +721,15 @@
    "commentaire": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
    "date": "2026-12-03"
   },
+  "rj barrett": {
+   "nom": "RJ Barrett",
+   "statut": "Out",
+   "blessure": "Not Injury Related",
+   "retour_espn": "2026-12-07",
+   "retour_commentaire": null,
+   "commentaire": "Barrett is listed as doubtful for Monday's game against the Hornets.",
+   "date": "2026-12-07"
+  },
   "trayce jackson davis": {
    "nom": "Trayce Jackson-Davis",
    "statut": "Out",
@@ -729,15 +738,6 @@
    "retour_commentaire": "2026-12-21",
    "commentaire": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
    "date": "2026-12-07"
-  },
-  "rj barrett": {
-   "nom": "RJ Barrett",
-   "statut": "Out",
-   "blessure": "Right Leg Hamstring",
-   "retour_espn": "2026-12-07",
-   "retour_commentaire": null,
-   "commentaire": "Barrett (hamstring) is listed as questionable for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
-   "date": "2026-12-06"
   },
   "kawhi leonard": {
    "nom": "Kawhi Leonard",

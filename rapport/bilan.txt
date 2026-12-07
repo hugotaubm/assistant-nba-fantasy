@@ -790,16 +790,16 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       C.McCollum (ATL) : Calf expected back 2026-12-19
       M.Wagner (BKN) : Knee expected back 2026-12-10
       K.Knueppel (CHA) : Hamstring expected back 2026-12-12
-  statut d | chances ce Gameday 75 | prochain 75 : 14 joueurs
-      C.Martin (DAL) : Ankle expected back 2026-12-10
-      M.Sasser (DAL) : Leg expected back 2026-12-10
-      J.Green (DET) : Groin expected back 2026-12-10
-      P.Reed (DET) : Ankle expected back 2026-12-10
   statut u | chances ce Gameday 100 | prochain 100 : 13 joueurs
       I.McKneely (ATL) : -
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
+  statut d | chances ce Gameday 75 | prochain 75 : 13 joueurs
+      C.Martin (DAL) : Ankle expected back 2026-12-10
+      M.Sasser (DAL) : Leg expected back 2026-12-10
+      J.Green (DET) : Groin expected back 2026-12-10
+      P.Reed (DET) : Ankle expected back 2026-12-10
   statut i | chances ce Gameday 0 | prochain 0 : 12 joueurs
       T.Prince (DET) : Knee expected back 2026-12-26
       M.Moody (GSW) : Knee expected back 2026-12-30
@@ -824,7 +824,7 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       J.Furphy (IND) : Knee expected back 2026-12-10
       K.Matkovic (NOP) : Achilles expected back 2026-12-10
   statut d | chances ce Gameday 0 | prochain 75 : 1 joueurs
-      R.Barrett (TOR) : Hamstring expected back 2026-12-07
+      R.Barrett (TOR) : Not Injury Related expected back 2026-12-07
   statut s | chances ce Gameday 25 | prochain 25 : 1 joueurs
       F.Okpara (WAS) : Suspension expected back 2026-12-12
 
