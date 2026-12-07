@@ -39,11 +39,7 @@
     "V.Wembanyama"
   ],
   "malus_back_to_back": 0.92,
-  "idees": [
-    "A.Dosunmu>J.Fears@8.1+S.Cissoko>?@8.2",
-    "S.Cissoko>?@8.1+A.Mitchell>?@8.2",
-    "A.Dosunmu>?@8.1+S.Cissoko>?@8.1"
-  ],
+  "idees": [],
   "transferts_payants": false,
   "seuil_joker": 300,
   "seuil_joker_debut": 400,
