@@ -47,7 +47,9 @@
   "force_leger": 8,
   "ntfy_recalcul": "nba-recalcul-da74154d082f",
   "absents_prochain": [],
-  "presents_prochain": [],
+  "presents_prochain": [
+    "Q.Jackson"
+  ],
   "matchs_ajoutes": [
     [
       "Gameweek 8 - Day 2",
@@ -59,5 +61,6 @@
       "BOS",
       "ATL"
     ]
-  ]
+  ],
+  "absents_prochain_event": 47
 }
