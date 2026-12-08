@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-08T11:06:38.225860+00:00",
+ "lu": "2026-12-08T21:01:09.190423+00:00",
  "joueurs": {
   "luguentz dort": {
    "nom": "Luguentz Dort",
@@ -68,10 +68,10 @@
    "nom": "Kon Knueppel",
    "statut": "Out",
    "blessure": "Left Leg Hamstring",
-   "retour_espn": "2026-12-12",
-   "retour_commentaire": "2026-12-06",
-   "commentaire": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.",
-   "date": "2026-11-08"
+   "retour_espn": "2026-12-16",
+   "retour_commentaire": null,
+   "commentaire": "Knueppel hamstring) has progressed to individual basketball activity, Brett Siegel of ClutchPoints.com reports.",
+   "date": "2026-12-08"
   },
   "josh giddey": {
    "nom": "Josh Giddey",
@@ -187,8 +187,8 @@
    "blessure": "Left Leg Ankle",
    "retour_espn": "2026-12-10",
    "retour_commentaire": null,
-   "commentaire": "Murray recorded 15 points (7-14 FG, 1-7 3Pt), three rebounds, six assists, one block and one steal across 31 minutes during Sunday's 115-102 victory over the Kings.",
-   "date": "2026-12-07"
+   "commentaire": "Murray (ankle) did not participate in Tuesday's practice, per Bennett Durando of The Denver Post",
+   "date": "2026-12-08"
   },
   "spencer jones": {
    "nom": "Spencer Jones",
@@ -246,12 +246,12 @@
   },
   "gary payton": {
    "nom": "Gary Payton II",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Left Leg Knee",
    "retour_espn": "2026-12-10",
    "retour_commentaire": null,
    "commentaire": "Payton (knee) has been ruled out for Monday's game against the Pelicans.",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   "kristaps porzingis": {
    "nom": "Kristaps Porzingis",
@@ -334,6 +334,33 @@
    "commentaire": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
    "date": "2026-08-26"
   },
+  "luka doncic": {
+   "nom": "Luka Doncic",
+   "statut": "Day-To-Day",
+   "blessure": "Leg Calf",
+   "retour_espn": "2026-12-10",
+   "retour_commentaire": null,
+   "commentaire": "Doncic (calf) did not practice Tuesday, Dan Woike of The Athletic reports.",
+   "date": "2026-12-08"
+  },
+  "austin reaves": {
+   "nom": "Austin Reaves",
+   "statut": "Day-To-Day",
+   "blessure": "Leg Heel",
+   "retour_espn": "2026-12-10",
+   "retour_commentaire": null,
+   "commentaire": "Reaves (heel) did not practice Tuesday, according to Benjamin Royer of The Orange County Register.",
+   "date": "2026-12-08"
+  },
+  "ty jerome": {
+   "nom": "Ty Jerome",
+   "statut": "Out",
+   "blessure": "Right Leg Hamstring",
+   "retour_espn": "2026-12-11",
+   "retour_commentaire": null,
+   "commentaire": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
+   "date": "2026-12-08"
+  },
   "cedric coward": {
    "nom": "Cedric Coward",
    "statut": "Day-To-Day",
@@ -359,15 +386,6 @@
    "retour_espn": "2026-12-08",
    "retour_commentaire": null,
    "commentaire": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
-   "date": "2026-12-07"
-  },
-  "ty jerome": {
-   "nom": "Ty Jerome",
-   "statut": "Day-To-Day",
-   "blessure": "Leg Hamstring",
-   "retour_espn": "2026-12-08",
-   "retour_commentaire": null,
-   "commentaire": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs.",
    "date": "2026-12-07"
   },
   "cameron boozer": {
@@ -471,21 +489,21 @@
   },
   "karlo matkovic": {
    "nom": "Karlo Matkovic",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Left Leg Achilles",
    "retour_espn": "2026-12-10",
    "retour_commentaire": null,
    "commentaire": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State.",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   "bennedict mathurin": {
    "nom": "Bennedict Mathurin",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Left Leg Foot",
    "retour_espn": "2026-12-10",
    "retour_commentaire": null,
    "commentaire": "Mathurin (foot) has been ruled out for Monday's game against the Warriors.",
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   "julian reese": {
    "nom": "Julian Reese",
@@ -496,6 +514,15 @@
    "commentaire": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
    "date": "2026-11-25"
   },
+  "og anunoby": {
+   "nom": "OG Anunoby",
+   "statut": "Day-To-Day",
+   "blessure": "Right Leg Hamstring",
+   "retour_espn": "2026-12-10",
+   "retour_commentaire": null,
+   "commentaire": "Anunoby practiced Tuesday and is also expected to practice Wednesday, per Ian Begley of SportsNet New York.",
+   "date": "2026-12-08"
+  },
   "dalton knecht": {
    "nom": "Dalton Knecht",
    "statut": "Day-To-Day",
@@ -503,15 +530,6 @@
    "retour_espn": "2026-12-08",
    "retour_commentaire": null,
    "commentaire": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
-   "date": "2026-12-07"
-  },
-  "og anunoby": {
-   "nom": "OG Anunoby",
-   "statut": "Day-To-Day",
-   "blessure": "Right Leg Hamstring",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
    "date": "2026-12-07"
   },
   "jordan clarkson": {
@@ -607,11 +625,11 @@
   "dean wade": {
    "nom": "Dean Wade",
    "statut": "Out",
-   "blessure": "Other Illness",
+   "blessure": "Leg Hamstring",
    "retour_espn": "2026-12-10",
    "retour_commentaire": null,
-   "commentaire": "Wade (illness) did not participate in Monday's practice, per Kyle Neubeck of AllPHLY.com",
-   "date": "2026-12-07"
+   "commentaire": "Wade (hamstring/illness) didn't practice Tuesday, Ky Carlin of USA Today reports.",
+   "date": "2026-12-08"
   },
   "jaylen brown": {
    "nom": "Jaylen Brown",
@@ -619,8 +637,8 @@
    "blessure": "Left Leg Hamstring",
    "retour_espn": "2026-12-10",
    "retour_commentaire": null,
-   "commentaire": "Brown (hamstring) didn't participate in Monday's practice, Kyle Neubeck of AllPHLY.com reports.",
-   "date": "2026-12-07"
+   "commentaire": "Brown (hamstring) was a partial participant in Tuesday's practice, Ky Carlin of USA Today reports.",
+   "date": "2026-12-08"
   },
   "ariel hukporti": {
    "nom": "Ariel Hukporti",
@@ -712,6 +730,15 @@
    "commentaire": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
    "date": "2026-10-21"
   },
+  "luke kornet": {
+   "nom": "Luke Kornet",
+   "statut": "Out",
+   "blessure": "Other Personal",
+   "retour_espn": "2026-12-13",
+   "retour_commentaire": null,
+   "commentaire": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
+   "date": "2026-12-08"
+  },
   "tobias harris": {
    "nom": "Tobias Harris",
    "statut": "Out",
@@ -757,6 +784,24 @@
    "commentaire": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
    "date": "2026-12-04"
   },
+  "lauri markkanen": {
+   "nom": "Lauri Markkanen",
+   "statut": "Out",
+   "blessure": "Right Arm Hand",
+   "retour_espn": "2027-01-04",
+   "retour_commentaire": "2027-01-07",
+   "commentaire": "Markkanen (hand) is participating in portions of practice as he continues to progress in his recovery, Ben Anderson of KSL News Salt Lake City reports.",
+   "date": "2026-12-08"
+  },
+  "jaren jackson": {
+   "nom": "Jaren Jackson Jr.",
+   "statut": "Out",
+   "blessure": "Right Leg Knee",
+   "retour_espn": "2026-12-23",
+   "retour_commentaire": null,
+   "commentaire": "Jackson (knee) is now participating in portions of practice, according to Ben Anderson of KSL News Salt Lake City.",
+   "date": "2026-12-08"
+  },
   "svi mykhailiuk": {
    "nom": "Svi Mykhailiuk",
    "statut": "Out",
@@ -774,24 +819,6 @@
    "retour_commentaire": null,
    "commentaire": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
    "date": "2026-12-05"
-  },
-  "lauri markkanen": {
-   "nom": "Lauri Markkanen",
-   "statut": "Out",
-   "blessure": "Right Arm Hand",
-   "retour_espn": "2027-01-04",
-   "retour_commentaire": "2026-12-11",
-   "commentaire": "Markkanen has been diagnosed with a non-displaced fracture in his right hand and will be sidelined for at least one month, Shams Charania of ESPN reports.",
-   "date": "2026-11-11"
-  },
-  "jaren jackson": {
-   "nom": "Jaren Jackson Jr.",
-   "statut": "Out",
-   "blessure": "Right Leg Knee",
-   "retour_espn": "2026-12-14",
-   "retour_commentaire": "2026-12-22",
-   "commentaire": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",
-   "date": "2026-10-27"
   },
   "deandre ayton": {
    "nom": "Deandre Ayton",

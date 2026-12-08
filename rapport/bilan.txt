@@ -779,9 +779,9 @@ CALIBRATION DU MODÈLE (points réels / points attendus, par rang)
   rang 3+  : 3329 joueurs-matchs | réel   17212 / attendu   14514 = 1.19 → facteur appliqué 1.150
   rang ?   :  733 joueurs-matchs | réel    2138 / attendu    3066 = 0.70 → facteur appliqué 0.750
 Erreur restante du modèle par tranche de prix (après la calibration par rang) :
-  10-15 M$  : 1702 joueurs-matchs | réel   53347 / attendu   51397 = 1.04 → facteur appliqué 1.038
-  7-10 M$   : 2329 joueurs-matchs | réel   48145 / attendu   46502 = 1.04 → facteur appliqué 1.035
-  < 7 M$    : 5074 joueurs-matchs | réel   35669 / attendu   34179 = 1.04 → facteur appliqué 1.043
+  10-15 M$  : 1702 joueurs-matchs | réel   53347 / attendu   51396 = 1.04 → facteur appliqué 1.038
+  7-10 M$   : 2329 joueurs-matchs | réel   48145 / attendu   46497 = 1.04 → facteur appliqué 1.035
+  < 7 M$    : 5074 joueurs-matchs | réel   35669 / attendu   34176 = 1.04 → facteur appliqué 1.043
   ≥ 15 M$   :  533 joueurs-matchs | réel   24201 / attendu   23033 = 1.05 → facteur appliqué 1.050
 
 Vérification du barème (points du jeu vs formule des projections) :
@@ -792,7 +792,7 @@ Vérification du barème (points du jeu vs formule des projections) :
 ======================================================================
 STATUTS DU JEU (joueurs non disponibles à 100 %)
 ======================================================================
-  statut u | chances ce Gameday None | prochain None : 48 joueurs
+  statut u | chances ce Gameday None | prochain None : 47 joueurs
       T.DeVries (BOS) : -
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
@@ -807,7 +807,7 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       K.Gilbert (ATL) : Knee expected back 2027-01-01
       H.Veesaar (ATL) : Knee expected back 2027-07-01
       N.Traore (BKN) : Hamstring expected back 2027-01-27
-  statut d | chances ce Gameday 75 | prochain 75 : 18 joueurs
+  statut d | chances ce Gameday 75 | prochain 75 : 17 joueurs
       C.Martin (DAL) : Ankle expected back 2026-12-10
       M.Sasser (DAL) : Leg expected back 2026-12-10
       J.Murray (DEN) : Ankle expected back 2026-12-10
@@ -822,8 +822,16 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut i | chances ce Gameday 100 | prochain 25 : 1 joueurs
+  statut d | chances ce Gameday 100 | prochain 75 : 2 joueurs
+      L.Doncic (LAL) : Calf expected back 2026-12-10
+      A.Reaves (LAL) : Heel expected back 2026-12-10
+  statut i | chances ce Gameday 100 | prochain 25 : 2 joueurs
       K.Thompson (MIA) : Ankle expected back 2026-12-10
+      L.Kornet (SAS) : Personal expected back 2026-12-13
+  statut i | chances ce Gameday 75 | prochain 25 : 1 joueurs
+      T.Jerome (MEM) : Hamstring expected back 2026-12-11
+  statut u | chances ce Gameday None | prochain 0 : 1 joueurs
+      A.Flagler (SAC) : Illness expected back 2026-12-11
   statut s | chances ce Gameday 25 | prochain 25 : 1 joueurs
       F.Okpara (WAS) : Suspension expected back 2026-12-12
 
