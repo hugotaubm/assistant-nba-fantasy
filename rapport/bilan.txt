@@ -736,8 +736,8 @@ Par rang dans la hiérarchie ESPN (1 = titulaire) :
   rang 9                  47 matchs | 0 min : 32 | biais -10.8 | réel/projeté 0.61 | minutes 17.8
   rang inconnu            93 matchs | 0 min : 52 | biais -11.8 | réel/projeté 0.61 | minutes 20.7
 Projetés ≥ 20 pts mais 0 minute (absents / pas utilisés) : 1316 sur 5625
-  - L.Doncic (LAL) (event 9) : projeté 65.5, statut actuel a, news : -
-  - L.Doncic (LAL) (event 19) : projeté 65.5, statut actuel a, news : -
+  - L.Doncic (LAL) (event 9) : projeté 65.5, statut actuel d, news : Calf expected back 2026-12-10
+  - L.Doncic (LAL) (event 19) : projeté 65.5, statut actuel d, news : Calf expected back 2026-12-10
   - G.Antetokounmpo (MIA) (event 33) : projeté 60.2, statut actuel i, news : Toe expected back 2026-12-10
   - G.Antetokounmpo (MIA) (event 47) : projeté 60.2, statut actuel i, news : Toe expected back 2026-12-10
   - V.Wembanyama (SAS) (event 34) : projeté 58.9, statut actuel a, news : -

@@ -1,10 +1,10 @@
-Calcul lancé le 08/12/2026 à 22:01:04
+Calcul lancé le 08/12/2026 à 23:43:07
 ----------------------------------------
 Récupération des données…
   ! my-team refusé (code 403, réponse de l'API : detail:authentication credentials were not provided.). Autre source utilisée.
     Cookie expiré ou insuffisant : refais l'étape « cookie » du LISEZMOI_launchd.md.
 Optimisation (jusqu'à deux minutes)…
-  (force des conseils : 54 s)
+  (force des conseils : 37 s)
 
 === Gameweek 8 — prochaine deadline : Gameweek 8 - Day 2 le mer. 09/12 00h30 (heure de Paris) ===
 Équipe lue depuis : API publique (picks du Gameweek 8 - Day 1 + 1 transfert(s) cette semaine) | Banque : 0.9 M$ | Transferts gratuits restants : 1 | Capitaine dispo : oui
@@ -14,7 +14,7 @@ Optimisation (jusqu'à deux minutes)…
 
   (titulaires et capitaine non vérifiables avant la deadline sans cookie (équipe lue : Gameweek 8 - Day 1))
 Wildcard (indicatif) : une équipe refaite avant la prochaine deadline rapporterait +190 pts sur cette semaine et la suivante, avec 5 joueur(s) changé(s) (J.Tatum (BOS), C.Spencer (MEM), B.Hyland (MIN), A.Wiggins (ATL), J.Champagnie (SAS)) → garde-la (seuil conseillé : +370 pts). Seuil du moment : +370 pts (il baisse jusqu'à +150 à la fin de la fenêtre, le dim. 07/02 20h30, car la wildcard est perdue si elle n'est pas jouée ; au début, le garder vaut cher en cas de série de blessures).
-⭐ All-Star (si c'est bien « budget illimité pour un Gameday, puis retour à ton équipe ») : gain par soir GW8 Day 2 (4 équipes) +72 | GW8 Day 3 (26 équipes) +75 | GW8 Day 4 (16 équipes) +60 | GW8 Day 5 (12 équipes) +90. Meilleur soir : GW8 Day 5, 260 pts attendus au lieu de 170, avec V.Wembanyama, A.Sengun, D.Acuff Jr., J.Tatum, S.Gilgeous-Alexander.
+⭐ All-Star (si c'est bien « budget illimité pour un Gameday, puis retour à ton équipe ») : gain par soir GW8 Day 2 (4 équipes) +72 | GW8 Day 3 (26 équipes) +66 | GW8 Day 4 (16 équipes) +60 | GW8 Day 5 (12 équipes) +90. Meilleur soir : GW8 Day 5, 260 pts attendus au lieu de 170, avec V.Wembanyama, A.Sengun, D.Acuff Jr., J.Tatum, S.Gilgeous-Alexander.
 🏆 Ligue First Team : 81e sur 649 (-3 depuis le 07/12), 3 pts du rang juste devant, 980 pts du 1er · devant toi, 76 sur 80 ont déjà joué leur wildcard et 47 leur All-Star · tes joueurs chez les 80 équipes devant toi : Y.Lendeborg 71, D.Acuff Jr. 71, V.Wembanyama 61, J.Fears 50, F.Wagner 37, S.Cissoko 18, D.Avdija 14, J.Smith 6, Q.Jackson 2, A.Mitchell 2
 📅 Jours creux du plan conseillé — semaine suivante : Day 2 2 vide(s), Day 4 2 vide(s), Day 6 1 vide(s) | semaine d'après (Gameweek 10, sans transfert) : 38 matchs pour ton effectif, 5 place(s) vide(s) ; joueurs dispo par jour : 8-2-10-3-6-9
 🧩 Combler les 5 place(s) vide(s) de la semaine suivante est possible : Day 2 : A.Mitchell → A.Wiggins ; Day 2 : Q.Jackson → C.Braun, F.Wagner → A.Gordon. Semaine suivante -108 pts, au total -178 pts par rapport au plan conseillé (cette semaine + suivante pondérée).
@@ -68,4 +68,4 @@ Sources : joueurs = en ligne, calendrier (fantasy) = en ligne, calendrier (NBA) 
 
 Rapport enregistré : /home/runner/work/assistant-nba-fantasy/assistant-nba-fantasy/rapport.html
 ----------------------------------------
-Terminé le 08/12/2026 à 22:02:13 (code de sortie : 0)
+Terminé le 08/12/2026 à 23:43:56 (code de sortie : 0)
