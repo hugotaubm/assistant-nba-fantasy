@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-07T22:46:40.269914+00:00",
+ "lu": "2026-12-08T11:06:38.225860+00:00",
  "joueurs": {
   "luguentz dort": {
    "nom": "Luguentz Dort",
@@ -64,15 +64,6 @@
    "commentaire": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
    "date": "2026-11-23"
   },
-  "coby white": {
-   "nom": "Coby White",
-   "statut": "Day-To-Day",
-   "blessure": "Torso Back",
-   "retour_espn": "2026-12-07",
-   "retour_commentaire": "2027-01-05",
-   "commentaire": "White (back) is listed as questionable for Monday's game in Toronto.",
-   "date": "2026-12-06"
-  },
   "kon knueppel": {
    "nom": "Kon Knueppel",
    "statut": "Out",
@@ -81,6 +72,15 @@
    "retour_commentaire": "2026-12-06",
    "commentaire": "Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.",
    "date": "2026-11-08"
+  },
+  "josh giddey": {
+   "nom": "Josh Giddey",
+   "statut": "Day-To-Day",
+   "blessure": "Leg Hamstring",
+   "retour_espn": "2026-12-10",
+   "retour_commentaire": null,
+   "commentaire": "Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",
+   "date": "2026-12-08"
   },
   "norman powell": {
    "nom": "Norman Powell",
@@ -253,15 +253,6 @@
    "commentaire": "Payton (knee) has been ruled out for Monday's game against the Pelicans.",
    "date": "2026-12-07"
   },
-  "stephen curry": {
-   "nom": "Stephen Curry",
-   "statut": "Out",
-   "blessure": "Right Torso Abdomen",
-   "retour_espn": "2026-12-07",
-   "retour_commentaire": null,
-   "commentaire": "Head coach Steve Kerr said Saturday that Curry (abdomen) will be listed as questionable for Monday's game against the Pelicans, Luca Evans of the San Francisco Chronicle reports.",
-   "date": "2026-12-05"
-  },
   "kristaps porzingis": {
    "nom": "Kristaps Porzingis",
    "statut": "Out",
@@ -343,14 +334,41 @@
    "commentaire": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
    "date": "2026-08-26"
   },
+  "cedric coward": {
+   "nom": "Cedric Coward",
+   "statut": "Day-To-Day",
+   "blessure": "Right Leg Calf",
+   "retour_espn": "2026-12-08",
+   "retour_commentaire": null,
+   "commentaire": "Coward (calf) is listed as questionable for Tuesday's game against the Spurs.",
+   "date": "2026-12-07"
+  },
+  "jerami grant": {
+   "nom": "Jerami Grant",
+   "statut": "Out",
+   "blessure": "Left Leg Calf",
+   "retour_espn": "2026-12-08",
+   "retour_commentaire": null,
+   "commentaire": "Grant (calf) is listed as questionable for Tuesday's game against the Spurs.",
+   "date": "2026-12-07"
+  },
   "scotty pippen": {
    "nom": "Scotty Pippen Jr.",
    "statut": "Out",
    "blessure": "Torso Back",
-   "retour_espn": "2026-12-12",
+   "retour_espn": "2026-12-08",
    "retour_commentaire": null,
-   "commentaire": "Pippen (back) is out for Wednesday's game against the Clippers.",
-   "date": "2026-11-24"
+   "commentaire": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
+   "date": "2026-12-07"
+  },
+  "ty jerome": {
+   "nom": "Ty Jerome",
+   "statut": "Day-To-Day",
+   "blessure": "Leg Hamstring",
+   "retour_espn": "2026-12-08",
+   "retour_commentaire": null,
+   "commentaire": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs.",
+   "date": "2026-12-07"
   },
   "cameron boozer": {
    "nom": "Cameron Boozer",
@@ -359,15 +377,6 @@
    "retour_espn": "2026-12-21",
    "retour_commentaire": "2026-12-21",
    "commentaire": "Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",
-   "date": "2026-11-23"
-  },
-  "jerami grant": {
-   "nom": "Jerami Grant",
-   "statut": "Out",
-   "blessure": "Left Leg Calf",
-   "retour_espn": "2026-12-12",
-   "retour_commentaire": "2026-12-07",
-   "commentaire": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.",
    "date": "2026-11-23"
   },
   "gg jackson": {
@@ -388,23 +397,23 @@
    "commentaire": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
    "date": "2026-11-07"
   },
-  "pelle larsson": {
-   "nom": "Pelle Larsson",
-   "statut": "Day-To-Day",
-   "blessure": "",
-   "retour_espn": null,
-   "retour_commentaire": null,
-   "commentaire": "Larsson (ankle) has been upgraded to probable for Monday's game against the Pacers.",
-   "date": "2026-12-07"
-  },
   "giannis antetokounmpo": {
    "nom": "Giannis Antetokounmpo",
    "statut": "Day-To-Day",
    "blessure": "Left Leg Toe",
-   "retour_espn": "2026-12-07",
+   "retour_espn": "2026-12-10",
    "retour_commentaire": null,
-   "commentaire": "Antetokounmpo (toe) is listed as questionable for Monday's game against the Pacers.",
-   "date": "2026-12-06"
+   "commentaire": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
+   "date": "2026-12-08"
+  },
+  "klay thompson": {
+   "nom": "Klay Thompson",
+   "statut": "Day-To-Day",
+   "blessure": "Left Leg Ankle",
+   "retour_espn": "2026-12-10",
+   "retour_commentaire": null,
+   "commentaire": "Thompson will not return to Monday's game against the Pacers after rolling his left ankle.",
+   "date": "2026-12-08"
   },
   "myles turner": {
    "nom": "Myles Turner",
@@ -707,10 +716,10 @@
    "nom": "Tobias Harris",
    "statut": "Out",
    "blessure": "Left Leg Calf",
-   "retour_espn": "2026-12-08",
+   "retour_espn": "2026-12-13",
    "retour_commentaire": null,
-   "commentaire": "Harris (calf) was a full participant in Sunday's practice, Tom Orsborn of the San Antonio Express-News reports.",
-   "date": "2026-12-06"
+   "commentaire": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
+   "date": "2026-12-07"
   },
   "jayden quaintance": {
    "nom": "Jayden Quaintance",
@@ -724,10 +733,10 @@
   "rj barrett": {
    "nom": "RJ Barrett",
    "statut": "Out",
-   "blessure": "Not Injury Related",
-   "retour_espn": "2026-12-07",
+   "blessure": "Leg Hamstring",
+   "retour_espn": "2026-12-10",
    "retour_commentaire": null,
-   "commentaire": "Barrett is listed as doubtful for Monday's game against the Hornets.",
+   "commentaire": "Barrett (hamstring) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
    "date": "2026-12-07"
   },
   "trayce jackson davis": {

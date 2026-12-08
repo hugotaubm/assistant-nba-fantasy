@@ -1,76 +1,72 @@
-Calcul lancé le 07/12/2026 à 23:46:30
+Calcul lancé le 08/12/2026 à 12:06:31
 ----------------------------------------
 Récupération des données…
   ! my-team refusé (code 403, réponse de l'API : detail:authentication credentials were not provided.). Autre source utilisée.
     Cookie expiré ou insuffisant : refais l'étape « cookie » du LISEZMOI_launchd.md.
 Optimisation (jusqu'à deux minutes)…
-  (force des conseils : 176 s)
+  (force des conseils : 49 s)
 
-=== Gameweek 8 — prochaine deadline : Gameweek 8 - Day 1 le mar. 08/12 00h30 (heure de Paris) ===
-Équipe lue depuis : API publique (picks du Gameweek 7 - Day 7 + 0 transfert(s) cette semaine) | Banque : 0.0 M$ | Transferts gratuits restants : 2 | Capitaine dispo : oui
+=== Gameweek 8 — prochaine deadline : Gameweek 8 - Day 2 le mer. 09/12 00h30 (heure de Paris) ===
+Équipe lue depuis : API publique (picks du Gameweek 8 - Day 1 + 1 transfert(s) cette semaine) | Banque : 0.9 M$ | Transferts gratuits restants : 1 | Capitaine dispo : oui
 
 ⚠ À CORRIGER SUR LE SITE AVANT LA DEADLINE
-  - Transfert à faire avant cette deadline : A.Dosunmu → D.Mitchell
+  - Transfert à faire avant cette deadline : J.Fears → C.Spencer
 
-  (titulaires et capitaine non vérifiables avant la deadline sans cookie (équipe lue : Gameweek 7 - Day 7))
-Wildcard (indicatif) : une équipe refaite avant la prochaine deadline rapporterait +182 pts sur cette semaine et la suivante, avec 7 joueur(s) changé(s) (J.Tatum (BOS), D.Mitchell (MIA), J.Fears (NOP), M.Porter Jr. (BKN), C.Spencer (MEM), A.Wiggins (ATL), J.Battle (TOR)) → garde-la (seuil conseillé : +373 pts). Seuil du moment : +373 pts (il baisse jusqu'à +150 à la fin de la fenêtre, le dim. 07/02 20h30, car la wildcard est perdue si elle n'est pas jouée ; au début, le garder vaut cher en cas de série de blessures).
-⭐ All-Star (si c'est bien « budget illimité pour un Gameday, puis retour à ton équipe ») : gain par soir GW8 Day 1 (8 équipes) +103 | GW8 Day 2 (4 équipes) +79 | GW8 Day 3 (26 équipes) +61 | GW8 Day 4 (16 équipes) +43 | GW8 Day 5 (12 équipes) +119. Meilleur soir : GW8 Day 5, 260 pts attendus au lieu de 141, avec V.Wembanyama, A.Sengun, D.Acuff Jr., J.Tatum, S.Gilgeous-Alexander.
-🏆 Ligue First Team : 78e sur 649 (+1 depuis le 06/12), 8 pts du rang juste devant, 963 pts du 1er · devant toi, 73 sur 77 ont déjà joué leur wildcard et 45 leur All-Star · tes joueurs chez les 77 équipes devant toi : D.Acuff Jr. 70, V.Wembanyama 52, Y.Lendeborg 51, F.Wagner 38, S.Cissoko 29, D.Avdija 18, A.Dosunmu 6, Q.Jackson 4, A.Mitchell 4, J.Smith 2
-📅 Jours creux du plan conseillé — semaine suivante : Day 2 2 vide(s), Day 4 2 vide(s), Day 6 1 vide(s) | semaine d'après (Gameweek 10, sans transfert) : 37 matchs pour ton effectif, 5 place(s) vide(s) ; joueurs dispo par jour : 8-2-10-3-6-8
-🧩 Combler les 5 place(s) vide(s) de la semaine suivante est possible : Day 1 : A.Mitchell → K.Oubre Jr., Q.Jackson → R.Conwell ; Day 2 : A.Dosunmu → C.Braun, J.Smith → A.Gordon. Semaine suivante -70 pts, au total -145 pts par rapport au plan conseillé (cette semaine + suivante pondérée).
-🛡️ Effet adversaire (points fantasy concédés par poste, déjà dans les prévisions) — face aux arrières, les plus perméables : MIA +10 %, LAL +8 %, NOP +7 % ; les plus dures : DET -11 %, BOS -8 %, ATL -7 % | face aux intérieurs, les plus perméables : ATL +10 %, CHI +6 %, DET +5 % ; les plus dures : SAS -7 %, LAL -6 %, POR -6 %
-📉 Vont perdre des minutes (retour d'un coéquipier blessé) : P.Dadiet (NYK) -30 % dès le 10/12 (retour : D.Knecht, O.Anunoby) ; I.Joe (DET) -24 % dès le 10/12 (retour : C.Cunningham) ; G.Bitadze (ORL) -23 % dès le 14/12 (retour : J.Isaac, P.Banchero) ; J.Fears (NOP) -23 % dès le 10/12 (retour : B.Mathurin) ; W.Carter Jr. (ORL) -20 % dès le 14/12 (retour : J.Isaac, P.Banchero) ; T.da Silva (ORL) -19 % dès le 14/12 (retour : J.Isaac, P.Banchero) ; J.Kuminga (MIN) -18 % dès le 10/12 (retour : J.McDaniels) ; A.Wiggins (ATL) -18 % dès le 19/12 (retour : C.McCollum, L.Dort)
-📈 Profitent d'une blessure (minutes libérées) : O.Prosper (MEM) +52 % sur 6 j. (absent : C.Boozer, G.Jackson, J.Grant) ; I.Okoro (CHI) +50 % sur 7 j. (absent : N.Powell, R.Dillingham) ; J.Nurkic (UTA) +47 % sur 6 j. (absent : J.Jackson Jr., L.Markkanen) ; D.Schröder (CHA) +37 % sur 7 j. (absent : C.White, K.Knueppel, P.Connaughton) ; J.Wells (MEM) +37 % sur 6 j. (absent : C.Boozer, G.Jackson, J.Grant) ; I.Stewart (MEM) +36 % sur 6 j. (absent : C.Boozer, G.Jackson, J.Grant) ; K.Flemings (ATL) +36 % sur 4 j. (absent : C.McCollum, L.Dort) ; M.Monk (SAC) +32 % sur 2 j. (absent : B.Simmons, Z.LaVine)
+  (titulaires et capitaine non vérifiables avant la deadline sans cookie (équipe lue : Gameweek 8 - Day 1))
+Changements depuis le calcul de 23h49 : nouveau transfert J.Fears → C.Spencer, plus de transfert A.Dosunmu → D.Mitchell, plus de transfert A.Mitchell → C.Spencer. Raison probable : prix de A.Dosunmu 10.1 → 10.0 M$; prix de D.Mitchell 10.0 → 10.1 M$; prix de C.Spencer 7.2 → 7.3 M$; prix de Y.Lendeborg 7.9 → 8.0 M$.
+Wildcard (indicatif) : une équipe refaite avant la prochaine deadline rapporterait +187 pts sur cette semaine et la suivante, avec 5 joueur(s) changé(s) (J.Tatum (BOS), C.Spencer (MEM), B.Hyland (MIN), A.Wiggins (ATL), J.Champagnie (SAS)) → garde-la (seuil conseillé : +370 pts). Seuil du moment : +370 pts (il baisse jusqu'à +150 à la fin de la fenêtre, le dim. 07/02 20h30, car la wildcard est perdue si elle n'est pas jouée ; au début, le garder vaut cher en cas de série de blessures).
+⭐ All-Star (si c'est bien « budget illimité pour un Gameday, puis retour à ton équipe ») : gain par soir GW8 Day 2 (4 équipes) +71 | GW8 Day 3 (26 équipes) +75 | GW8 Day 4 (16 équipes) +60 | GW8 Day 5 (12 équipes) +90. Meilleur soir : GW8 Day 5, 260 pts attendus au lieu de 170, avec V.Wembanyama, A.Sengun, D.Acuff Jr., J.Tatum, S.Gilgeous-Alexander.
+🏆 Ligue First Team : 78e sur 649 (+1 depuis le 06/12), 8 pts du rang juste devant, 963 pts du 1er · devant toi, 73 sur 77 ont déjà joué leur wildcard et 45 leur All-Star · tes joueurs chez les 77 équipes devant toi : D.Acuff Jr. 70, V.Wembanyama 52, Y.Lendeborg 51, F.Wagner 38, S.Cissoko 29, D.Avdija 18, J.Fears 16, Q.Jackson 4, A.Mitchell 4, J.Smith 2
+📅 Jours creux du plan conseillé — semaine suivante : Day 2 2 vide(s), Day 4 2 vide(s), Day 6 1 vide(s) | semaine d'après (Gameweek 10, sans transfert) : 38 matchs pour ton effectif, 5 place(s) vide(s) ; joueurs dispo par jour : 8-2-10-3-6-9
+🧩 Combler les 5 place(s) vide(s) de la semaine suivante est possible : Day 2 : A.Mitchell → A.Wiggins ; Day 2 : Q.Jackson → C.Braun, F.Wagner → A.Gordon. Semaine suivante -107 pts, au total -177 pts par rapport au plan conseillé (cette semaine + suivante pondérée).
+🛡️ Effet adversaire (points fantasy concédés par poste, déjà dans les prévisions) — face aux arrières, les plus perméables : MIA +10 %, LAL +8 %, NOP +7 % ; les plus dures : DET -9 %, BOS -8 %, ATL -6 % | face aux intérieurs, les plus perméables : ATL +10 %, CHI +8 %, DET +5 % ; les plus dures : SAS -7 %, LAL -6 %, POR -6 %
+📉 Vont perdre des minutes (retour d'un coéquipier blessé) : G.Bitadze (ORL) -37 % dès le 14/12 (retour : J.Isaac, P.Banchero) ; I.Joe (DET) -24 % dès le 10/12 (retour : C.Cunningham) ; P.Dadiet (NYK) -22 % dès le 10/12 (retour : O.Anunoby) ; W.Carter Jr. (ORL) -20 % dès le 14/12 (retour : J.Isaac, P.Banchero) ; D.Mitchell (MIA) -18 % dès le 10/12 (retour : K.Thompson) ; J.Kuminga (MIN) -18 % dès le 10/12 (retour : J.McDaniels) ; A.Wiggins (ATL) -18 % dès le 19/12 (retour : C.McCollum, L.Dort) ; T.Lyles (MIN) -17 % dès le 10/12 (retour : J.McDaniels)
+📈 Profitent d'une blessure (minutes libérées) : J.Nurkic (UTA) +47 % sur 6 j. (absent : J.Jackson Jr., L.Markkanen) ; J.Wells (MEM) +37 % sur 6 j. (absent : C.Boozer, G.Jackson) ; K.Flemings (ATL) +36 % sur 4 j. (absent : C.McCollum, L.Dort) ; O.Prosper (MEM) +33 % sur 6 j. (absent : C.Boozer, G.Jackson) ; M.Monk (SAC) +32 % sur 2 j. (absent : B.Simmons, Z.LaVine) ; Z.Edey (MEM) +31 % sur 6 j. (absent : C.Boozer, G.Jackson) ; K.Maluach (PHX) +31 % sur 6 j. (absent : M.Williams) ; D.Schröder (CHA) +30 % sur 1 j. (absent : K.Knueppel, P.Connaughton)
 ⚠ ALERTES
   - Q.Jackson (IND) : Foot expected back 2027-02-26 | ESPN (Out) : Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star. (chance de jouer 85 %)
 
 ▶ CINQ DE DÉPART POUR LE PROCHAIN GAMEDAY
-  BC  D.Mitchell (MIA)             proj. 43.3
-  FC  J.Smith (CHI)                proj. 33.6
-  FC  Y.Lendeborg (GSW)            proj. 40.1
-  (seulement 3 de tes joueurs jouent ce jour-là)
+  BC  C.Spencer (MEM)              proj. 35.4
+  FC  V.Wembanyama (SAS)           proj. 73.8  ← CAPITAINE
+  (seulement 2 de tes joueurs jouent ce jour-là)
 
 ▶ TRANSFERTS
-  Avant la deadline de Gameweek 8 - Day 1 (mar. 08/12 00h30) ← MAINTENANT :
-  - Vendre A.Dosunmu (MIN)            → Acheter D.Mitchell (MIA) (10.0 M$, proj. 43.3)  [🟢 Fort : +71 pts vs garder A.Dosunmu · plan B à 17 pts]
-  Avant la deadline de Gameweek 8 - Day 2 (mer. 09/12 00h30) :
-  - Vendre A.Mitchell (OKC)           → Acheter C.Spencer (MEM) (7.2 M$, proj. 35.4)  [🟢 Fort : +51 pts vs garder A.Mitchell · plan B à 10 pts]
-  Gain attendu (cette semaine + suivante pondérée) : +257 pts vs ne rien faire
+  Avant la deadline de Gameweek 8 - Day 2 (mer. 09/12 00h30) ← MAINTENANT :
+  - Vendre J.Fears (NOP)              → Acheter C.Spencer (MEM) (7.3 M$, proj. 35.4)  [🟢 Fort : +104 pts vs garder J.Fears · plan B à 7 pts]
+  Gain attendu (cette semaine + suivante pondérée) : +211 pts vs ne rien faire
   Relance l'assistant avant chaque deadline : le conseil est recalculé avec les dernières blessures.
-  Prévu la semaine suivante (indicatif) : Day 1 : F.Wagner→C.Flagg ; Day 5 : D.Avdija→F.Wagner
+  Prévu la semaine suivante (indicatif) : Day 1 : A.Mitchell→R.Conwell, J.Smith→C.Flagg
 
 ▶ TES JOUEURS, DU MOINS UTILE AU PLUS UTILE (points attendus ; semaine suivante pondérée × 0.8)
-  Q.Jackson (IND)               5.4 M$ | 19.6 pts/match, fiabilité 0.85 | cette semaine 3 m.    0 pts | suivante 3 m.    0 pts |  0.0 pts/M$
-  D.Avdija (POR)               14.5 M$ | 48.7 pts/match, fiabilité 0.91 | cette semaine 2 m.   94 pts | suivante 3 m.  136 pts | 13.9 pts/M$
+  Q.Jackson (IND)               5.4 M$ | 19.6 pts/match, fiabilité 0.82 | cette semaine 2 m.    0 pts | suivante 3 m.    0 pts |  0.0 pts/M$
+  D.Avdija (POR)               14.5 M$ | 48.7 pts/match, fiabilité 0.91 | cette semaine 2 m.   93 pts | suivante 3 m.  136 pts | 14.0 pts/M$
   A.Mitchell (OKC)              9.0 M$ | 35.9 pts/match, fiabilité 0.77 | cette semaine 2 m.   58 pts | suivante 3 m.   87 pts | 14.1 pts/M$
-  V.Wembanyama (SAS)           19.7 M$ | 73.8 pts/match, fiabilité 0.91 | cette semaine 2 m.  128 pts | suivante 4 m.  260 pts | 17.1 pts/M$
-  A.Dosunmu (MIN)              10.1 M$ | 35.3 pts/match, fiabilité 0.99 | cette semaine 2 m.   77 pts | suivante 3 m.  121 pts | 17.3 pts/M$
-  S.Cissoko (POR)               5.1 M$ | 18.7 pts/match, fiabilité 0.98 | cette semaine 2 m.   46 pts | suivante 3 m.   69 pts | 19.8 pts/M$
-  F.Wagner (ORL)               12.9 M$ | 53.2 pts/match, fiabilité 0.98 | cette semaine 2 m.  107 pts | suivante 4 m.  200 pts | 20.7 pts/M$
-  J.Smith (CHI)                 8.0 M$ | 33.6 pts/match, fiabilité 0.85 | cette semaine 3 m.   86 pts | suivante 4 m.  107 pts | 21.4 pts/M$
+  J.Fears (NOP)                 9.2 M$ | 39.7 pts/match, fiabilité 0.74 | cette semaine 2 m.   52 pts | suivante 4 m.  102 pts | 14.5 pts/M$
+  V.Wembanyama (SAS)           19.7 M$ | 73.8 pts/match, fiabilité 0.91 | cette semaine 2 m.  134 pts | suivante 4 m.  261 pts | 17.4 pts/M$
+  J.Smith (CHI)                 8.0 M$ | 30.7 pts/match, fiabilité 0.86 | cette semaine 2 m.   58 pts | suivante 4 m.  107 pts | 17.9 pts/M$
+  S.Cissoko (POR)               5.1 M$ | 18.7 pts/match, fiabilité 0.98 | cette semaine 2 m.   46 pts | suivante 3 m.   68 pts | 19.7 pts/M$
+  F.Wagner (ORL)               12.9 M$ | 53.2 pts/match, fiabilité 0.98 | cette semaine 2 m.  108 pts | suivante 4 m.  200 pts | 20.7 pts/M$
   D.Acuff Jr. (SAC)             8.7 M$ | 46.7 pts/match, fiabilité 0.99 | cette semaine 2 m.   94 pts | suivante 3 m.  145 pts | 24.1 pts/M$
-  Y.Lendeborg (GSW)             7.9 M$ | 40.1 pts/match, fiabilité 0.99 | cette semaine 3 m.  129 pts | suivante 4 m.  170 pts | 33.6 pts/M$
+  Y.Lendeborg (GSW)             8.0 M$ | 39.6 pts/match, fiabilité 0.99 | cette semaine 2 m.   89 pts | suivante 4 m.  176 pts | 28.7 pts/M$
 
 ▶ PLAN JOUR PAR JOUR (cette Gameweek)
-  Day 1  deadline mar. 08/12 00h30 : J.Smith, Y.Lendeborg, D.Mitchell  (2 place(s) vide(s))  [~115 pts] ← après A.Dosunmu→D.Mitchell
-  Day 2  deadline mer. 09/12 00h30 : C.Spencer, V.Wembanyama (C)  (3 place(s) vide(s))  [~164 pts] ← après A.Mitchell→C.Spencer
-  Day 3  deadline ven. 11/12 00h30 : Y.Lendeborg, D.Mitchell, F.Wagner, D.Avdija, D.Acuff Jr.  [~232 pts]
-  Day 4  deadline sam. 12/12 22h30 : Y.Lendeborg, C.Spencer, D.Mitchell, F.Wagner, D.Avdija  [~221 pts]
-  Day 5  deadline dim. 13/12 20h30 : J.Smith, D.Acuff Jr., V.Wembanyama  (2 place(s) vide(s))  [~141 pts]
+  Day 2  deadline mer. 09/12 00h30 : C.Spencer, V.Wembanyama (C)  (3 place(s) vide(s))  [~176 pts] ← après J.Fears→C.Spencer
+  Day 3  deadline ven. 11/12 00h30 : Y.Lendeborg, A.Mitchell, F.Wagner, D.Avdija, D.Acuff Jr.  [~219 pts]
+  Day 4  deadline sam. 12/12 22h30 : Y.Lendeborg, C.Spencer, F.Wagner, D.Avdija, S.Cissoko  [~203 pts]
+  Day 5  deadline dim. 13/12 20h30 : J.Smith, A.Mitchell, D.Acuff Jr., V.Wembanyama  (1 place(s) vide(s))  [~170 pts]
 
 ▶ SEMAINE SUIVANTE, JOUR PAR JOUR (indicatif, avec les transferts prévus) : 5 place(s) vide(s) au total
-  Day 1  deadline mar. 15/12 00h30 : J.Smith (B2B), C.Flagg (C), Y.Lendeborg, C.Spencer, D.Mitchell  [~276 pts] ← après F.Wagner→C.Flagg
+  Day 1  deadline mar. 15/12 00h30 : C.Flagg, Y.Lendeborg, C.Spencer, R.Conwell, F.Wagner  [~209 pts] ← après A.Mitchell→R.Conwell, J.Smith→C.Flagg
   Day 2  deadline mer. 16/12 01h30 : D.Avdija, S.Cissoko, V.Wembanyama  (2 place(s) vide(s))  [~134 pts]
-  Day 3  deadline jeu. 17/12 00h30 : C.Flagg, Y.Lendeborg, D.Mitchell, D.Acuff Jr., V.Wembanyama (B2B)  [~250 pts]
+  Day 3  deadline jeu. 17/12 00h30 : C.Flagg, C.Spencer, F.Wagner, D.Acuff Jr., V.Wembanyama (B2B)  [~255 pts]
   Day 4  deadline ven. 18/12 00h30 : C.Flagg (B2B), D.Avdija, S.Cissoko  (2 place(s) vide(s))  [~124 pts]
-  Day 5  deadline sam. 19/12 00h30 : Y.Lendeborg, D.Mitchell, F.Wagner, D.Acuff Jr., V.Wembanyama  [~253 pts] ← après D.Avdija→F.Wagner
-  Day 6  deadline sam. 19/12 23h30 : J.Smith (B2B), C.Flagg, F.Wagner (B2B), S.Cissoko  (1 place(s) vide(s))  [~166 pts]
-  Day 7  deadline dim. 20/12 20h30 : Y.Lendeborg, C.Spencer, D.Mitchell, D.Acuff Jr., V.Wembanyama  [~240 pts]
-  → Garde ton capitaine pour Gameweek 8 - Day 2 (V.Wembanyama (SAS)).  [⚪ Au choix (autre jour ≈ pareil) : +1 pts]
+  Day 5  deadline sam. 19/12 00h30 : Y.Lendeborg, C.Spencer, F.Wagner, D.Acuff Jr., V.Wembanyama (C)  [~314 pts]
+  Day 6  deadline sam. 19/12 23h30 : C.Flagg, F.Wagner (B2B), D.Avdija, S.Cissoko  (1 place(s) vide(s))  [~184 pts]
+  Day 7  deadline dim. 20/12 20h30 : Y.Lendeborg, C.Spencer, R.Conwell, D.Acuff Jr., V.Wembanyama  [~215 pts]
 
-Projection Gameweek (jours restants) : ~872 pts  |  sans transfert : ~801 pts
-Sources : joueurs = en ligne, calendrier (fantasy) = en ligne, calendrier (NBA) = non utilisé, mon équipe = API publique (picks du Gameweek 7 - Day 7 + 0 transfert(s) cette semaine)
+Projection Gameweek (jours restants) : ~768 pts  |  sans transfert : ~722 pts
+Sources : joueurs = en ligne, calendrier (fantasy) = en ligne, calendrier (NBA) = non utilisé, mon équipe = API publique (picks du Gameweek 8 - Day 1 + 1 transfert(s) cette semaine)
 
 Rapport enregistré : /home/runner/work/assistant-nba-fantasy/assistant-nba-fantasy/rapport.html
 ----------------------------------------
-Terminé le 07/12/2026 à 23:49:54 (code de sortie : 0)
+Terminé le 08/12/2026 à 12:07:41 (code de sortie : 0)
