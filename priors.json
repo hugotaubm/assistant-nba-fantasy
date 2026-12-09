@@ -1928,7 +1928,15 @@
 "equipe": "CHI",
 "fppg": 10.44,
 "fiabilite": 0.92,
-"source": "selon le prix"
+"source": "selon le prix",
+"rang_poste": 3,
+"poste_espn": "PG",
+"devant": [
+"Josh Giddey",
+"Tre Jones"
+],
+"presaison_matchs": 2,
+"presaison_min": 13.5
 },
 "95": {
 "nom": "D.Swain",
@@ -6931,7 +6939,16 @@
 "equipe": "MIN",
 "fppg": 10.44,
 "fiabilite": 0.92,
-"source": "selon le prix"
+"source": "selon le prix",
+"rang_poste": 4,
+"poste_espn": "PG",
+"devant": [
+"LaMelo Ball",
+"Terrence Shannon Jr.",
+"Bones Hyland"
+],
+"presaison_matchs": 6,
+"presaison_min": 19.2
 },
 "339": {
 "nom": "E.Freeman",
@@ -11921,6 +11938,6 @@
 "_source": "saison régulière 2025-26 (ESPN), mis à jour le 20/10/2026"
 },
 "roles": {
-"_source": "ESPN (hiérarchie + présaison), mis à jour le 09/12/2026"
+"_source": "ESPN (hiérarchie + présaison), mis à jour le 10/12/2026"
 }
 }
