@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-08T22:43:09.552468+00:00",
+ "lu": "2026-12-09T11:01:08.789630+00:00",
  "joueurs": {
   "luguentz dort": {
    "nom": "Luguentz Dort",
@@ -354,39 +354,21 @@
   },
   "ty jerome": {
    "nom": "Ty Jerome",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Right Leg Hamstring",
-   "retour_espn": "2026-12-11",
+   "retour_espn": "2026-12-12",
    "retour_commentaire": null,
    "commentaire": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
-   "date": "2026-12-08"
-  },
-  "cedric coward": {
-   "nom": "Cedric Coward",
-   "statut": "Day-To-Day",
-   "blessure": "Right Leg Calf",
-   "retour_espn": "2026-12-08",
-   "retour_commentaire": null,
-   "commentaire": "Coward (calf) is listed as questionable for Tuesday's game against the Spurs.",
-   "date": "2026-12-07"
+   "date": "2026-12-09"
   },
   "jerami grant": {
    "nom": "Jerami Grant",
    "statut": "Out",
    "blessure": "Left Leg Calf",
-   "retour_espn": "2026-12-08",
+   "retour_espn": "2026-12-12",
    "retour_commentaire": null,
-   "commentaire": "Grant (calf) is listed as questionable for Tuesday's game against the Spurs.",
-   "date": "2026-12-07"
-  },
-  "scotty pippen": {
-   "nom": "Scotty Pippen Jr.",
-   "statut": "Out",
-   "blessure": "Torso Back",
-   "retour_espn": "2026-12-08",
-   "retour_commentaire": null,
-   "commentaire": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
-   "date": "2026-12-07"
+   "commentaire": "Grant (calf) has been ruled out for Tuesday's game against the Spurs.",
+   "date": "2026-12-09"
   },
   "cameron boozer": {
    "nom": "Cameron Boozer",
@@ -527,7 +509,7 @@
    "nom": "Dalton Knecht",
    "statut": "Day-To-Day",
    "blessure": "Left Leg Knee",
-   "retour_espn": "2026-12-08",
+   "retour_espn": "2026-12-11",
    "retour_commentaire": null,
    "commentaire": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
    "date": "2026-12-07"
@@ -732,18 +714,36 @@
   },
   "luke kornet": {
    "nom": "Luke Kornet",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Other Personal",
-   "retour_espn": "2026-12-13",
+   "retour_espn": "2026-12-11",
    "retour_commentaire": null,
    "commentaire": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
+  },
+  "keldon johnson": {
+   "nom": "Keldon Johnson",
+   "statut": "Day-To-Day",
+   "blessure": "Right Leg Hamstring",
+   "retour_espn": "2026-12-11",
+   "retour_commentaire": null,
+   "commentaire": "Johnson (hamstring) won't return to Tuesday's game against Memphis, Michael C. Wright of ESPN.com reports. He'll finish with six points (2-8 FG, 0-2 3Pt, 2-2 FT), two rebounds, one assist and one steal in 16 minutes.",
+   "date": "2026-12-09"
+  },
+  "dylan harper": {
+   "nom": "Dylan Harper",
+   "statut": "Day-To-Day",
+   "blessure": "Right Leg Ankle",
+   "retour_espn": "2026-12-11",
+   "retour_commentaire": null,
+   "commentaire": "Harper (ankle) will not return to Tuesday's game against the Grizzlies, Vanessa Richardson of ESPN reports. He'll finish with five points (2-3 FG, 0-1 3Pt, 1-1 FT), one rebound and one steal in eight minutes.",
+   "date": "2026-12-09"
   },
   "tobias harris": {
    "nom": "Tobias Harris",
    "statut": "Out",
    "blessure": "Left Leg Calf",
-   "retour_espn": "2026-12-13",
+   "retour_espn": "2026-12-11",
    "retour_commentaire": null,
    "commentaire": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
    "date": "2026-12-07"
