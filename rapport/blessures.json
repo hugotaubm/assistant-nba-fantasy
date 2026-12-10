@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-09T11:01:08.789630+00:00",
+ "lu": "2026-12-10T11:01:27.848277+00:00",
  "joueurs": {
   "luguentz dort": {
    "nom": "Luguentz Dort",
@@ -50,10 +50,10 @@
    "nom": "Moritz Wagner",
    "statut": "Out",
    "blessure": "Left Leg Knee",
-   "retour_espn": "2026-12-10",
+   "retour_espn": "2026-12-18",
    "retour_commentaire": null,
-   "commentaire": "Wagner (knee) has been ruled out for Monday's game against the Bulls.",
-   "date": "2026-12-06"
+   "commentaire": "Wagner (knee) has been ruled out for Thursday's game against the Pelicans.",
+   "date": "2026-12-09"
   },
   "nolan traore": {
    "nom": "Nolan Traore",
@@ -79,17 +79,8 @@
    "blessure": "Leg Hamstring",
    "retour_espn": "2026-12-10",
    "retour_commentaire": null,
-   "commentaire": "Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",
-   "date": "2026-12-08"
-  },
-  "norman powell": {
-   "nom": "Norman Powell",
-   "statut": "Out",
-   "blessure": "Right Leg Hamstring",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Powell (hamstring) has been ruled out for Monday's game against Brooklyn.",
-   "date": "2026-12-07"
+   "commentaire": "Giddey (hamstring) is probable for Thursday's game against Orlando.",
+   "date": "2026-12-09"
   },
   "caleb wilson": {
    "nom": "Caleb Wilson",
@@ -100,14 +91,32 @@
    "commentaire": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
    "date": "2026-11-12"
   },
+  "craig porter": {
+   "nom": "Craig Porter Jr.",
+   "statut": "Out",
+   "blessure": "Other Illness",
+   "retour_espn": "2026-12-12",
+   "retour_commentaire": null,
+   "commentaire": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
+   "date": "2026-12-09"
+  },
   "meleek thomas": {
    "nom": "Meleek Thomas",
    "statut": "Day-To-Day",
    "blessure": "Other Illness",
    "retour_espn": "2026-12-10",
    "retour_commentaire": null,
-   "commentaire": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
-   "date": "2026-12-07"
+   "commentaire": "Thomas (illness) is questionable for Thursday's game in Miami.",
+   "date": "2026-12-09"
+  },
+  "evan mobley": {
+   "nom": "Evan Mobley",
+   "statut": "Out",
+   "blessure": "Left Leg Toe",
+   "retour_espn": "2026-12-10",
+   "retour_commentaire": null,
+   "commentaire": "Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+   "date": "2026-12-09"
   },
   "norchad omier": {
    "nom": "Norchad Omier",
@@ -127,14 +136,23 @@
    "commentaire": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
    "date": "2026-11-30"
   },
-  "evan mobley": {
-   "nom": "Evan Mobley",
-   "statut": "Out",
-   "blessure": "Left Leg Toe",
+  "walter clayton": {
+   "nom": "Walter Clayton Jr.",
+   "statut": "Day-To-Day",
+   "blessure": "Left Leg Knee",
    "retour_espn": "2026-12-10",
    "retour_commentaire": null,
-   "commentaire": "Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.",
-   "date": "2026-11-30"
+   "commentaire": "Clayton (knee) is questionable for Thursday's game against the Trail Blazers.",
+   "date": "2026-12-09"
+  },
+  "p j washington": {
+   "nom": "P.J. Washington",
+   "statut": "Day-To-Day",
+   "blessure": "Other Illness",
+   "retour_espn": "2026-12-10",
+   "retour_commentaire": null,
+   "commentaire": "Washington (illness) is questionable for Thursday's game against Portland.",
+   "date": "2026-12-09"
   },
   "dereck lively": {
    "nom": "Dereck Lively II",
@@ -144,24 +162,6 @@
    "retour_commentaire": "2026-12-21",
    "commentaire": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.",
    "date": "2026-12-07"
-  },
-  "marcus sasser": {
-   "nom": "Marcus Sasser",
-   "statut": "Day-To-Day",
-   "blessure": "Left Leg Leg",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Sasser (leg) won't play Friday against the Spurs.",
-   "date": "2026-12-06"
-  },
-  "caleb martin": {
-   "nom": "Caleb Martin",
-   "statut": "Out",
-   "blessure": "Left Leg Ankle",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Martin (ankle) has been ruled out for Friday's game against the Spurs.",
-   "date": "2026-12-05"
   },
   "tarik biberovic": {
    "nom": "Tarik Biberovic",
@@ -181,15 +181,6 @@
    "commentaire": "De Larrea (knee) is out for Friday's game against the Suns.",
    "date": "2026-11-26"
   },
-  "jamal murray": {
-   "nom": "Jamal Murray",
-   "statut": "Day-To-Day",
-   "blessure": "Left Leg Ankle",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Murray (ankle) did not participate in Tuesday's practice, per Bennett Durando of The Denver Post",
-   "date": "2026-12-08"
-  },
   "spencer jones": {
    "nom": "Spencer Jones",
    "statut": "Out",
@@ -199,41 +190,41 @@
    "commentaire": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
    "date": "2026-12-02"
   },
+  "jalen duren": {
+   "nom": "Jalen Duren",
+   "statut": "Out",
+   "blessure": "Left Leg Ankle",
+   "retour_espn": "2026-12-16",
+   "retour_commentaire": "2026-12-16",
+   "commentaire": "Duren (ankle, hamstring) is out for Thursday's matchup against the 76ers, Eric Vincent of ClutchPoints.com reports.",
+   "date": "2026-12-09"
+  },
   "javonte green": {
    "nom": "Javonte Green",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Left Groin Groin",
-   "retour_espn": "2026-12-10",
+   "retour_espn": "2026-12-13",
    "retour_commentaire": null,
-   "commentaire": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
-   "date": "2026-12-06"
+   "commentaire": "Green (groin) has been ruled out for Thursday's game against the 76ers.",
+   "date": "2026-12-09"
   },
   "paul reed": {
    "nom": "Paul Reed",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Right Leg Ankle",
-   "retour_espn": "2026-12-10",
+   "retour_espn": "2026-12-13",
    "retour_commentaire": null,
-   "commentaire": "Reed (ankle) did not return to Saturday's 117-103 loss to Boston. He finished with two points (1-3 FG), one rebound, two assists and one steal across 12 minutes.",
-   "date": "2026-12-06"
+   "commentaire": "Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
+   "date": "2026-12-09"
   },
   "cade cunningham": {
    "nom": "Cade Cunningham",
    "statut": "Out",
    "blessure": "Right Leg Knee",
-   "retour_espn": "2026-12-10",
+   "retour_espn": "2026-12-13",
    "retour_commentaire": null,
-   "commentaire": "Cunningham (knee) won't play Saturday against the Celtics.",
-   "date": "2026-12-04"
-  },
-  "jalen duren": {
-   "nom": "Jalen Duren",
-   "statut": "Out",
-   "blessure": "Left Leg Ankle",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": "2026-12-09",
-   "commentaire": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
-   "date": "2026-12-02"
+   "commentaire": "Cunningham (knee) is out for Thursday's matchup against the 76ers, Hunter Patterson of The Athletic reports.",
+   "date": "2026-12-09"
   },
   "taurean prince": {
    "nom": "Taurean Prince",
@@ -250,8 +241,8 @@
    "blessure": "Left Leg Knee",
    "retour_espn": "2026-12-10",
    "retour_commentaire": null,
-   "commentaire": "Payton (knee) has been ruled out for Monday's game against the Pelicans.",
-   "date": "2026-12-08"
+   "commentaire": "Payton (knee) is questionable for Thursday's game against the Nuggets.",
+   "date": "2026-12-09"
   },
   "kristaps porzingis": {
    "nom": "Kristaps Porzingis",
@@ -284,16 +275,16 @@
    "nom": "Johnny Furphy",
    "statut": "Out",
    "blessure": "Leg Knee",
-   "retour_espn": "2026-12-10",
+   "retour_espn": "2026-12-13",
    "retour_commentaire": null,
-   "commentaire": "Furphy (reconditioning) has been ruled out for Monday's game against the Heat.",
-   "date": "2026-12-06"
+   "commentaire": "Furphy (reconditioning) is out for Thursday's game against the Wizards.",
+   "date": "2026-12-09"
   },
   "quenton jackson": {
    "nom": "Quenton Jackson",
    "statut": "Out",
    "blessure": "Leg Foot",
-   "retour_espn": "2027-02-26",
+   "retour_espn": "2027-03-02",
    "retour_commentaire": "2027-02-26",
    "commentaire": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
    "date": "2026-12-04"
@@ -313,8 +304,8 @@
    "blessure": "Right Leg Toe",
    "retour_espn": "2026-12-10",
    "retour_commentaire": null,
-   "commentaire": "Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",
-   "date": "2026-12-04"
+   "commentaire": "Niederhauser (toe) is questionable for Thursday's game against the Rockets.",
+   "date": "2026-12-10"
   },
   "bradley beal": {
    "nom": "Bradley Beal",
@@ -334,23 +325,23 @@
    "commentaire": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
    "date": "2026-08-26"
   },
+  "adou thiero": {
+   "nom": "Adou Thiero",
+   "statut": "Day-To-Day",
+   "blessure": "Other Illness",
+   "retour_espn": "2026-12-10",
+   "retour_commentaire": null,
+   "commentaire": "Thiero (illness) is listed as questionable for Thursday's game against Utah.",
+   "date": "2026-12-10"
+  },
   "luka doncic": {
    "nom": "Luka Doncic",
-   "statut": "Day-To-Day",
-   "blessure": "Leg Calf",
-   "retour_espn": "2026-12-10",
+   "statut": "Out",
+   "blessure": "Right Leg Calf",
+   "retour_espn": "2026-12-14",
    "retour_commentaire": null,
-   "commentaire": "Doncic (calf) did not practice Tuesday, Dan Woike of The Athletic reports.",
-   "date": "2026-12-08"
-  },
-  "austin reaves": {
-   "nom": "Austin Reaves",
-   "statut": "Day-To-Day",
-   "blessure": "Leg Heel",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Reaves (heel) did not practice Tuesday, according to Benjamin Royer of The Orange County Register.",
-   "date": "2026-12-08"
+   "commentaire": "Doncic (calf) has been ruled out for Thursday's game against the Jazz.",
+   "date": "2026-12-10"
   },
   "ty jerome": {
    "nom": "Ty Jerome",
@@ -397,23 +388,23 @@
    "commentaire": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
    "date": "2026-11-07"
   },
-  "giannis antetokounmpo": {
-   "nom": "Giannis Antetokounmpo",
-   "statut": "Day-To-Day",
-   "blessure": "Left Leg Toe",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
-   "date": "2026-12-08"
-  },
   "klay thompson": {
    "nom": "Klay Thompson",
    "statut": "Day-To-Day",
    "blessure": "Left Leg Ankle",
    "retour_espn": "2026-12-10",
    "retour_commentaire": null,
-   "commentaire": "Thompson will not return to Monday's game against the Pacers after rolling his left ankle.",
-   "date": "2026-12-08"
+   "commentaire": "Thompson (ankle) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
+   "date": "2026-12-09"
+  },
+  "giannis antetokounmpo": {
+   "nom": "Giannis Antetokounmpo",
+   "statut": "Day-To-Day",
+   "blessure": "Left Leg Toe",
+   "retour_espn": "2026-12-10",
+   "retour_commentaire": null,
+   "commentaire": "Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
+   "date": "2026-12-09"
   },
   "myles turner": {
    "nom": "Myles Turner",
@@ -424,6 +415,42 @@
    "commentaire": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
    "date": "2026-11-30"
   },
+  "joan beringer": {
+   "nom": "Joan Beringer",
+   "statut": "Day-To-Day",
+   "blessure": "Left Leg Knee",
+   "retour_espn": "2026-12-10",
+   "retour_commentaire": null,
+   "commentaire": "Beringer (knee) is listed as questionable for Thursday's game against the Kings.",
+   "date": "2026-12-10"
+  },
+  "terrence shannon": {
+   "nom": "Terrence Shannon Jr.",
+   "statut": "Day-To-Day",
+   "blessure": "Left Leg Knee",
+   "retour_espn": "2026-12-10",
+   "retour_commentaire": null,
+   "commentaire": "Shannon (knee) is listed as questionable for Thursday's game against the Kings.",
+   "date": "2026-12-10"
+  },
+  "jaylen clark": {
+   "nom": "Jaylen Clark",
+   "statut": "Out",
+   "blessure": "Right Leg Hamstring",
+   "retour_espn": "2026-12-12",
+   "retour_commentaire": null,
+   "commentaire": "Clark (hamstring) is out for Thursday's game in Sacramento.",
+   "date": "2026-12-10"
+  },
+  "lamelo ball": {
+   "nom": "LaMelo Ball",
+   "statut": "Out",
+   "blessure": "Left Leg Ankle",
+   "retour_espn": "2026-12-12",
+   "retour_commentaire": null,
+   "commentaire": "Ball (ankle) will remain on the inactive list for Thursday's game in Sacramento.",
+   "date": "2026-12-10"
+  },
   "donte divincenzo": {
    "nom": "Donte DiVincenzo",
    "statut": "Out",
@@ -432,33 +459,6 @@
    "retour_commentaire": null,
    "commentaire": "DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
    "date": "2026-12-07"
-  },
-  "jaylen clark": {
-   "nom": "Jaylen Clark",
-   "statut": "Out",
-   "blessure": "Right Leg Hamstring",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Clark (hamstring) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
-   "date": "2026-12-07"
-  },
-  "jaden mcdaniels": {
-   "nom": "Jaden McDaniels",
-   "statut": "Day-To-Day",
-   "blessure": "Other Illness",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
-   "date": "2026-12-07"
-  },
-  "lamelo ball": {
-   "nom": "LaMelo Ball",
-   "statut": "Out",
-   "blessure": "Left Leg Ankle",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Ball (ankle) has been ruled out for Sunday's game against the Clippers.",
-   "date": "2026-12-05"
   },
   "anthony edwards": {
    "nom": "Anthony Edwards",
@@ -469,23 +469,23 @@
    "commentaire": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
    "date": "2026-10-29"
   },
-  "karlo matkovic": {
-   "nom": "Karlo Matkovic",
-   "statut": "Day-To-Day",
-   "blessure": "Left Leg Achilles",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State.",
-   "date": "2026-12-08"
-  },
   "bennedict mathurin": {
    "nom": "Bennedict Mathurin",
    "statut": "Day-To-Day",
    "blessure": "Left Leg Foot",
    "retour_espn": "2026-12-10",
    "retour_commentaire": null,
-   "commentaire": "Mathurin (foot) has been ruled out for Monday's game against the Warriors.",
-   "date": "2026-12-08"
+   "commentaire": "Mathurin (foot) is questionable for Thursday's game against the Nets.",
+   "date": "2026-12-09"
+  },
+  "karlo matkovic": {
+   "nom": "Karlo Matkovic",
+   "statut": "Day-To-Day",
+   "blessure": "Left Leg Achilles",
+   "retour_espn": "2026-12-10",
+   "retour_commentaire": null,
+   "commentaire": "Matkovic (Achilles) is probable for Thursday's game against the Nets.",
+   "date": "2026-12-09"
   },
   "julian reese": {
    "nom": "Julian Reese",
@@ -496,14 +496,23 @@
    "commentaire": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
    "date": "2026-11-25"
   },
+  "jordan clarkson": {
+   "nom": "Jordan Clarkson",
+   "statut": "Out",
+   "blessure": "Right Leg Foot",
+   "retour_espn": "2026-12-12",
+   "retour_commentaire": null,
+   "commentaire": "Clarkson (foot) has been ruled out for Thursday's game against Charlotte.",
+   "date": "2026-12-09"
+  },
   "og anunoby": {
    "nom": "OG Anunoby",
    "statut": "Day-To-Day",
    "blessure": "Right Leg Hamstring",
    "retour_espn": "2026-12-10",
    "retour_commentaire": null,
-   "commentaire": "Anunoby practiced Tuesday and is also expected to practice Wednesday, per Ian Begley of SportsNet New York.",
-   "date": "2026-12-08"
+   "commentaire": "Anunoby (hamstring) is doubtful for Thursday's game against the Hornets.",
+   "date": "2026-12-09"
   },
   "dalton knecht": {
    "nom": "Dalton Knecht",
@@ -514,23 +523,14 @@
    "commentaire": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
    "date": "2026-12-07"
   },
-  "jordan clarkson": {
-   "nom": "Jordan Clarkson",
-   "statut": "Out",
-   "blessure": "Right Leg Foot",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Clarkson (foot) has been ruled out for Sunday's game against Washington.",
-   "date": "2026-12-05"
-  },
   "jaylin williams": {
    "nom": "Jaylin Williams",
    "statut": "Out",
    "blessure": "Torso Back",
-   "retour_espn": "2026-12-10",
+   "retour_espn": "2026-12-13",
    "retour_commentaire": null,
-   "commentaire": "Williams (back) is listed as out for Wednesday's game against Brooklyn.",
-   "date": "2026-12-01"
+   "commentaire": "Williams (back) has been ruled out for Thursday's game against the Suns.",
+   "date": "2026-12-10"
   },
   "jalen williams": {
    "nom": "Jalen Williams",
@@ -608,19 +608,28 @@
    "nom": "Dean Wade",
    "statut": "Out",
    "blessure": "Leg Hamstring",
+   "retour_espn": "2026-12-12",
+   "retour_commentaire": null,
+   "commentaire": "Wade (hamstring/illness) won't play in Thursday's game against the Pistons.",
+   "date": "2026-12-09"
+  },
+  "adem bona": {
+   "nom": "Adem Bona",
+   "statut": "Day-To-Day",
+   "blessure": "Torso Back",
    "retour_espn": "2026-12-10",
    "retour_commentaire": null,
-   "commentaire": "Wade (hamstring/illness) didn't practice Tuesday, Ky Carlin of USA Today reports.",
-   "date": "2026-12-08"
+   "commentaire": "Bona (back) is probable for Thursday's game against the Pistons, Keith Pompey of The Philadelphia Inquirer reports.",
+   "date": "2026-12-09"
   },
   "jaylen brown": {
    "nom": "Jaylen Brown",
    "statut": "Out",
    "blessure": "Left Leg Hamstring",
-   "retour_espn": "2026-12-10",
+   "retour_espn": "2026-12-12",
    "retour_commentaire": null,
-   "commentaire": "Brown (hamstring) was a partial participant in Tuesday's practice, Ky Carlin of USA Today reports.",
-   "date": "2026-12-08"
+   "commentaire": "Brown (hamstring) has been ruled out for Thursday's game against the Pistons, Derek Bodner of AllPHLY.com reports.",
+   "date": "2026-12-09"
   },
   "ariel hukporti": {
    "nom": "Ariel Hukporti",
@@ -630,15 +639,6 @@
    "retour_commentaire": "2027-04-04",
    "commentaire": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
    "date": "2026-10-06"
-  },
-  "dejounte murray": {
-   "nom": "Dejounte Murray",
-   "statut": "Out",
-   "blessure": "Not Injury Related",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Murray (reconditioning) is trending toward making his Suns debut in Thursday's game against Oklahoma City, Duane Rankin of The Arizona Republic reports",
-   "date": "2026-12-08"
   },
   "mark williams": {
    "nom": "Mark Williams",
@@ -651,29 +651,29 @@
   },
   "jrue holiday": {
    "nom": "Jrue Holiday",
-   "statut": "Day-To-Day",
-   "blessure": "Left Arm Shoulder",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies.",
-   "date": "2026-12-06"
-  },
-  "yang hansen": {
-   "nom": "Yang Hansen",
    "statut": "Out",
-   "blessure": "Left Leg Ankle",
-   "retour_espn": "2026-12-10",
+   "blessure": "Left Arm Shoulder",
+   "retour_espn": "2026-12-12",
    "retour_commentaire": null,
-   "commentaire": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
-   "date": "2026-12-05"
+   "commentaire": "Holiday (shoulder) is out for Thursday's game in Dallas.",
+   "date": "2026-12-09"
   },
   "damian lillard": {
    "nom": "Damian Lillard",
    "statut": "Out",
    "blessure": "Right Leg Calf",
-   "retour_espn": "2026-12-10",
+   "retour_espn": "2026-12-12",
    "retour_commentaire": null,
-   "commentaire": "Lillard (calf) has been ruled out for Saturday's game against Memphis.",
+   "commentaire": "Lillard (calf) is out for Thursday's game against Dallas.",
+   "date": "2026-12-09"
+  },
+  "yang hansen": {
+   "nom": "Yang Hansen",
+   "statut": "Out",
+   "blessure": "Left Leg Ankle",
+   "retour_espn": "2026-12-11",
+   "retour_commentaire": null,
+   "commentaire": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
    "date": "2026-12-05"
   },
   "vit krejci": {
@@ -760,11 +760,20 @@
   "rj barrett": {
    "nom": "RJ Barrett",
    "statut": "Out",
-   "blessure": "Leg Hamstring",
+   "blessure": "Right Leg Hamstring",
    "retour_espn": "2026-12-10",
    "retour_commentaire": null,
-   "commentaire": "Barrett (hamstring) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
-   "date": "2026-12-07"
+   "commentaire": "Barrett (hamstring) is questionable for Thursday's game in Milwaukee, Esfandiar Baraheni of The Athletic reports.",
+   "date": "2026-12-09"
+  },
+  "kawhi leonard": {
+   "nom": "Kawhi Leonard",
+   "statut": "Out",
+   "blessure": "Left Leg Knee",
+   "retour_espn": "2026-12-22",
+   "retour_commentaire": null,
+   "commentaire": "Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports.",
+   "date": "2026-12-09"
   },
   "trayce jackson davis": {
    "nom": "Trayce Jackson-Davis",
@@ -775,23 +784,23 @@
    "commentaire": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
    "date": "2026-12-07"
   },
-  "kawhi leonard": {
-   "nom": "Kawhi Leonard",
-   "statut": "Out",
-   "blessure": "Left Leg Knee",
-   "retour_espn": "2026-12-13",
-   "retour_commentaire": null,
-   "commentaire": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
-   "date": "2026-12-04"
-  },
   "lauri markkanen": {
    "nom": "Lauri Markkanen",
    "statut": "Out",
    "blessure": "Right Arm Hand",
-   "retour_espn": "2027-01-04",
-   "retour_commentaire": "2027-01-07",
-   "commentaire": "Markkanen (hand) is participating in portions of practice as he continues to progress in his recovery, Ben Anderson of KSL News Salt Lake City reports.",
-   "date": "2026-12-08"
+   "retour_espn": "2026-12-10",
+   "retour_commentaire": "2027-01-09",
+   "commentaire": "Markkanen (hand) is listed as questionable for Thursday's game against the Lakers.",
+   "date": "2026-12-10"
+  },
+  "svi mykhailiuk": {
+   "nom": "Svi Mykhailiuk",
+   "statut": "Out",
+   "blessure": "Left Leg Calf",
+   "retour_espn": "2026-12-12",
+   "retour_commentaire": null,
+   "commentaire": "Mykhailiuk (calf) has been ruled out for Thursday's game against the Lakers.",
+   "date": "2026-12-10"
   },
   "jaren jackson": {
    "nom": "Jaren Jackson Jr.",
@@ -802,15 +811,6 @@
    "commentaire": "Jackson (knee) is now participating in portions of practice, according to Ben Anderson of KSL News Salt Lake City.",
    "date": "2026-12-08"
   },
-  "svi mykhailiuk": {
-   "nom": "Svi Mykhailiuk",
-   "statut": "Out",
-   "blessure": "Left Leg Calf",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Mykhailiuk (calf) has been ruled out for Sunday's game against the Bucks.",
-   "date": "2026-12-06"
-  },
   "josh green": {
    "nom": "Josh Green",
    "statut": "Out",
@@ -819,15 +819,6 @@
    "retour_commentaire": null,
    "commentaire": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
    "date": "2026-12-05"
-  },
-  "deandre ayton": {
-   "nom": "Deandre Ayton",
-   "statut": "Day-To-Day",
-   "blessure": "Other Illness",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Ayton (illness) has been ruled out for Sunday's game against the Knicks.",
-   "date": "2026-12-07"
   },
   "tristan vukcevic": {
    "nom": "Tristan Vukcevic",
