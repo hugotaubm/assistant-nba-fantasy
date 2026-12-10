@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-10T19:30:08.853127+00:00",
+ "lu": "2026-12-10T21:02:08.270866+00:00",
  "joueurs": {
   "luguentz dort": {
    "nom": "Luguentz Dort",
@@ -181,6 +181,15 @@
    "commentaire": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
    "date": "2026-12-02"
   },
+  "cade cunningham": {
+   "nom": "Cade Cunningham",
+   "statut": "Out",
+   "blessure": "Right Leg Knee",
+   "retour_espn": "2026-12-27",
+   "retour_commentaire": "2026-12-24",
+   "commentaire": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",
+   "date": "2026-12-10"
+  },
   "jalen duren": {
    "nom": "Jalen Duren",
    "statut": "Out",
@@ -208,20 +217,11 @@
    "commentaire": "Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
    "date": "2026-12-09"
   },
-  "cade cunningham": {
-   "nom": "Cade Cunningham",
-   "statut": "Out",
-   "blessure": "Right Leg Knee",
-   "retour_espn": "2026-12-13",
-   "retour_commentaire": null,
-   "commentaire": "Cunningham (knee) is out for Thursday's matchup against the 76ers, Hunter Patterson of The Athletic reports.",
-   "date": "2026-12-09"
-  },
   "taurean prince": {
    "nom": "Taurean Prince",
    "statut": "Out",
    "blessure": "Right Leg Knee",
-   "retour_espn": "2026-12-26",
+   "retour_espn": "2026-12-27",
    "retour_commentaire": "2026-12-22",
    "commentaire": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
    "date": "2026-11-24"
@@ -316,15 +316,6 @@
    "commentaire": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
    "date": "2026-08-26"
   },
-  "adou thiero": {
-   "nom": "Adou Thiero",
-   "statut": "Day-To-Day",
-   "blessure": "Other Illness",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Thiero (illness) is listed as questionable for Thursday's game against Utah.",
-   "date": "2026-12-10"
-  },
   "luka doncic": {
    "nom": "Luka Doncic",
    "statut": "Out",
@@ -336,12 +327,12 @@
   },
   "ty jerome": {
    "nom": "Ty Jerome",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Right Leg Hamstring",
    "retour_espn": "2027-01-03",
-   "retour_commentaire": null,
-   "commentaire": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
-   "date": "2026-12-09"
+   "retour_commentaire": "2026-12-31",
+   "commentaire": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",
+   "date": "2026-12-10"
   },
   "jerami grant": {
    "nom": "Jerami Grant",
@@ -388,6 +379,15 @@
    "commentaire": "Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
    "date": "2026-12-09"
   },
+  "gary trent": {
+   "nom": "Gary Trent Jr.",
+   "statut": "Out",
+   "blessure": "Groin Groin",
+   "retour_espn": "2026-12-12",
+   "retour_commentaire": null,
+   "commentaire": "Trent (adductor) is out for Thursday's game against Toronto.",
+   "date": "2026-12-10"
+  },
   "myles turner": {
    "nom": "Myles Turner",
    "statut": "Out",
@@ -399,20 +399,11 @@
   },
   "joan beringer": {
    "nom": "Joan Beringer",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Left Leg Knee",
-   "retour_espn": "2026-12-10",
+   "retour_espn": "2026-12-12",
    "retour_commentaire": null,
-   "commentaire": "Beringer (knee) is listed as questionable for Thursday's game against the Kings.",
-   "date": "2026-12-10"
-  },
-  "terrence shannon": {
-   "nom": "Terrence Shannon Jr.",
-   "statut": "Day-To-Day",
-   "blessure": "Left Leg Knee",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Shannon (knee) is listed as questionable for Thursday's game against the Kings.",
+   "commentaire": "Beringer (knee) is listed as out for Thursday's game against the Kings.",
    "date": "2026-12-10"
   },
   "jaylen clark": {
@@ -630,6 +621,15 @@
    "retour_commentaire": "2027-04-04",
    "commentaire": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
    "date": "2026-10-06"
+  },
+  "luke kennard": {
+   "nom": "Luke Kennard",
+   "statut": "Day-To-Day",
+   "blessure": "Torso Back",
+   "retour_espn": "2026-12-10",
+   "retour_commentaire": null,
+   "commentaire": "Kennard (back) is questionable for Thursday's game against the Thunder, according to Hayden Cilley of ClutchPoints.com.",
+   "date": "2026-12-10"
   },
   "mark williams": {
    "nom": "Mark Williams",
