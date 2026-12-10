@@ -1,10 +1,10 @@
-Calcul lancé le 10/12/2026 à 22:02:06
+Calcul lancé le 10/12/2026 à 23:46:06
 ----------------------------------------
 Récupération des données…
   ! my-team refusé (code 403, réponse de l'API : detail:authentication credentials were not provided.). Autre source utilisée.
     Cookie expiré ou insuffisant : refais l'étape « cookie » du LISEZMOI_launchd.md.
 Optimisation (jusqu'à deux minutes)…
-  (force des conseils : 114 s)
+  (force des conseils : 106 s)
 
 === Gameweek 8 — prochaine deadline : Gameweek 8 - Day 3 le ven. 11/12 00h30 (heure de Paris) ===
 Équipe lue depuis : API publique (picks du Gameweek 8 - Day 2 + 1 transfert(s) cette semaine) | Banque : 0.9 M$ | Transferts gratuits restants : 1 | Capitaine dispo : non
@@ -20,7 +20,7 @@ Wildcard (indicatif) : une équipe refaite avant la prochaine deadline rapporter
 📅 Jours creux du plan conseillé — semaine suivante : Day 2 1 vide(s), Day 4 2 vide(s), Day 7 1 vide(s) | semaine d'après (Gameweek 10, sans transfert) : 37 matchs pour ton effectif, 3 place(s) vide(s) ; joueurs dispo par jour : 7-3-10-5-4-8
 🧩 Combler les 4 place(s) vide(s) de la semaine suivante est possible : Day 4 : A.Mitchell → A.Wiggins ; Day 2 : Q.Jackson → C.Braun, F.Wagner → A.Gordon. Semaine suivante -65 pts, au total -186 pts par rapport au plan conseillé (cette semaine + suivante pondérée).
 🛡️ Effet adversaire (points fantasy concédés par poste, déjà dans les prévisions) — face aux arrières, les plus perméables : MIA +10 %, LAL +8 %, NOP +7 % ; les plus dures : DET -9 %, BOS -8 %, ATL -7 % | face aux intérieurs, les plus perméables : ATL +10 %, CHI +8 %, DET +5 % ; les plus dures : SAS -7 %, LAL -6 %, POR -6 %
-📉 Vont perdre des minutes (retour d'un coéquipier blessé) : G.Bitadze (ORL) -37 % dès le 14/12 (retour : J.Isaac, P.Banchero) ; A.Wiggins (ATL) -24 % dès le 17/12 (retour : C.McCollum, L.Dort) ; W.Carter Jr. (ORL) -20 % dès le 14/12 (retour : J.Isaac, P.Banchero) ; T.da Silva (ORL) -16 % dès le 14/12 (retour : J.Isaac, P.Banchero) ; D.Peterson (UTA) -13 % dès le 16/12 (retour : J.Green) ; D.Vassell (SAS) -12 % dès le 13/12 (retour : D.Harper)
+📉 Vont perdre des minutes (retour d'un coéquipier blessé) : G.Bitadze (ORL) -37 % dès le 14/12 (retour : J.Isaac, P.Banchero) ; M.Diawara (NYK) -33 % dès le 12/12 (retour : D.Knecht, O.Anunoby) ; A.Wiggins (ATL) -24 % dès le 17/12 (retour : C.McCollum, L.Dort) ; P.Dadiet (NYK) -21 % dès le 12/12 (retour : D.Knecht, O.Anunoby) ; W.Carter Jr. (ORL) -20 % dès le 14/12 (retour : J.Isaac, P.Banchero) ; T.da Silva (ORL) -16 % dès le 14/12 (retour : J.Isaac, P.Banchero) ; D.Peterson (UTA) -13 % dès le 16/12 (retour : J.Green) ; D.Vassell (SAS) -12 % dès le 13/12 (retour : D.Harper)
 📈 Profitent d'une blessure (minutes libérées) : M.Thybulle (LAL) +60 % sur 5 j. (absent : L.Doncic, M.Johnson) ; R.Holland II (DET) +56 % sur 6 j. (absent : J.Duren, P.Reed, T.Prince) ; J.Nurkic (UTA) +47 % sur 6 j. (absent : J.Jackson Jr., L.Markkanen) ; S.Cissoko (POR) +44 % sur 5 j. (absent : D.Lillard, J.Holiday, S.Sharpe, V.Krejci) ; G.Santos (GSW) +43 % sur 6 j. (absent : J.Butler, K.Porzingis) ; B.Hyland (MIN) +39 % sur 1 j. (absent : A.Edwards, D.DiVincenzo, J.Clark, L.Ball) ; J.Wells (MEM) +37 % sur 5 j. (absent : C.Boozer, G.Jackson) ; S.Pippen Jr. (MEM) +37 % sur 5 j. (absent : D.Russell, T.Jerome)
 ⚠ ALERTES
   - V.Wembanyama (SAS) : Knee expected back 2026-12-11 | ESPN (Day-To-Day) : Wembanyama is questionable for Friday's NBA Cup championship game against Boston due to a left knee contusion. (chance de jouer 85 %)
@@ -71,4 +71,4 @@ Sources : joueurs = en ligne, calendrier (fantasy) = en ligne, calendrier (NBA) 
 
 Rapport enregistré : /home/runner/work/assistant-nba-fantasy/assistant-nba-fantasy/rapport.html
 ----------------------------------------
-Terminé le 10/12/2026 à 22:04:13 (code de sortie : 0)
+Terminé le 10/12/2026 à 23:48:03 (code de sortie : 0)

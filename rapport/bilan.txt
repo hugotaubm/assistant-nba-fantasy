@@ -831,27 +831,28 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Prince (DET) : Knee expected back 2026-12-27
       M.Moody (GSW) : Knee expected back 2026-12-30
       Q.Jackson (IND) : Foot expected back 2027-03-02
-  statut d | chances ce Gameday 100 | prochain 75 : 8 joueurs
-      P.Washington (DAL) : Illness expected back 2026-12-10
-      W.Clayton Jr. (DAL) : Knee expected back 2026-12-10
-      D.Jordan (NOP) : Illness expected back 2026-12-10
-      A.Bona (PHI) : Back expected back 2026-12-10
   statut i | chances ce Gameday 75 | prochain 25 : 8 joueurs
       J.Green (DET) : Groin expected back 2026-12-13
       P.Reed (DET) : Ankle expected back 2026-12-13
       J.Duren (DET) : Ankle expected back 2026-12-16
       L.Doncic (LAL) : Calf expected back 2026-12-14
+  statut d | chances ce Gameday 100 | prochain 75 : 7 joueurs
+      P.Washington (DAL) : Illness expected back 2026-12-10
+      W.Clayton Jr. (DAL) : Knee expected back 2026-12-10
+      D.Jordan (NOP) : Illness expected back 2026-12-10
+      L.Kennard (PHX) : Back expected back 2026-12-10
   statut i | chances ce Gameday 25 | prochain 0 : 3 joueurs
       C.Wilson (CHI) : Hand expected back 2026-12-21
       T.Jerome (MEM) : Hamstring expected back 2027-01-03
       K.Leonard (TOR) : Knee expected back 2026-12-22
+  statut i | chances ce Gameday 100 | prochain 25 : 3 joueurs
+      C.Porter (CLE) : Illness expected back 2026-12-12
+      G.Trent Jr. (MIL) : Groin expected back 2026-12-12
+      J.Beringer (MIN) : Knee expected back 2026-12-12
   statut d | chances ce Gameday 75 | prochain 75 : 3 joueurs
       J.Grant (MEM) : Calf expected back 2026-12-12
       J.Reese (NOP) : Knee expected back 2026-12-11
       D.Knecht (NYK) : Knee expected back 2026-12-11
-  statut i | chances ce Gameday 100 | prochain 25 : 2 joueurs
-      C.Porter (CLE) : Illness expected back 2026-12-12
-      J.Beringer (MIN) : Knee expected back 2026-12-12
   statut i | chances ce Gameday 75 | prochain 0 : 1 joueurs
       C.Cunningham (DET) : Knee expected back 2026-12-27
   statut i | chances ce Gameday 100 | prochain 0 : 1 joueurs

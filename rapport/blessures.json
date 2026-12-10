@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-10T21:02:08.270866+00:00",
+ "lu": "2026-12-10T22:46:08.317968+00:00",
  "joueurs": {
   "luguentz dort": {
    "nom": "Luguentz Dort",
@@ -478,6 +478,15 @@
    "commentaire": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
    "date": "2026-11-25"
   },
+  "og anunoby": {
+   "nom": "OG Anunoby",
+   "statut": "Out",
+   "blessure": "Leg Hamstring",
+   "retour_espn": "2026-12-12",
+   "retour_commentaire": null,
+   "commentaire": "Anunoby (hamstring) is out for Thursday's game against Charlotte.",
+   "date": "2026-12-10"
+  },
   "jordan clarkson": {
    "nom": "Jordan Clarkson",
    "statut": "Out",
@@ -485,15 +494,6 @@
    "retour_espn": "2026-12-12",
    "retour_commentaire": null,
    "commentaire": "Clarkson (foot) has been ruled out for Thursday's game against Charlotte.",
-   "date": "2026-12-09"
-  },
-  "og anunoby": {
-   "nom": "OG Anunoby",
-   "statut": "Day-To-Day",
-   "blessure": "Right Leg Hamstring",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Anunoby (hamstring) is doubtful for Thursday's game against the Hornets.",
    "date": "2026-12-09"
   },
   "dalton knecht": {
@@ -592,17 +592,8 @@
    "blessure": "Leg Hamstring",
    "retour_espn": "2026-12-12",
    "retour_commentaire": null,
-   "commentaire": "Wade (hamstring/illness) won't play in Thursday's game against the Pistons.",
-   "date": "2026-12-09"
-  },
-  "adem bona": {
-   "nom": "Adem Bona",
-   "statut": "Day-To-Day",
-   "blessure": "Torso Back",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Bona (back) is probable for Thursday's game against the Pistons, Keith Pompey of The Philadelphia Inquirer reports.",
-   "date": "2026-12-09"
+   "commentaire": "Wade (hamstring/illness) completed an on-court workout Thursday, Noah Levick of NBC Sports Philadelphia reports.",
+   "date": "2026-12-10"
   },
   "jaylen brown": {
    "nom": "Jaylen Brown",
