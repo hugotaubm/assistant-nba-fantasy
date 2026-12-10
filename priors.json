@@ -11179,9 +11179,11 @@
 "presence": 1.0,
 "age": 25,
 "min_proj": 18.3,
-"rang_poste": 1,
+"rang_poste": 2,
 "poste_espn": "SF",
-"devant": [],
+"devant": [
+"Ace Bailey"
+],
 "presaison_matchs": 3,
 "presaison_min": 10.0
 },
@@ -11210,10 +11212,11 @@
 "b2b_presence": 1.0,
 "presence": 0.96,
 "age": 28,
-"rang_poste": 2,
+"rang_poste": 3,
 "poste_espn": "PF",
 "devant": [
-"Ace Bailey"
+"Lauri Markkanen",
+"Kyle Filipowski"
 ],
 "presaison_matchs": 4,
 "presaison_min": 16.8
@@ -11267,12 +11270,12 @@
 "malus_b2b": 1.022,
 "age": 23,
 "b2b_n": 0,
-"rang_poste": 5,
+"rang_poste": 6,
 "poste_espn": "PF",
 "devant": [
-"Ace Bailey",
-"Josh Okogie",
-"Brice Sensabaugh"
+"Lauri Markkanen",
+"Kyle Filipowski",
+"Josh Okogie"
 ],
 "presaison_matchs": 4,
 "presaison_min": 7.5
@@ -11294,11 +11297,11 @@
 "age": 27,
 "min_proj": 31.4,
 "rang_poste": 6,
-"poste_espn": "PF",
+"poste_espn": "C",
 "devant": [
-"Ace Bailey",
-"Josh Okogie",
-"Brice Sensabaugh"
+"Jusuf Nurkic",
+"Jaxson Hayes",
+"Kyle Filipowski"
 ],
 "presaison_matchs": 4,
 "presaison_min": 18.2
@@ -11384,13 +11387,9 @@
 "presence": 0.8,
 "age": 29,
 "min_proj": 34.0,
-"rang_poste": 6,
-"poste_espn": "SF",
-"devant": [
-"Josh Green",
-"Brice Sensabaugh",
-"Svi Mykhailiuk"
-],
+"rang_poste": 1,
+"poste_espn": "PF",
+"devant": [],
 "presaison_matchs": 3,
 "presaison_min": 20.0
 },
@@ -11432,10 +11431,11 @@
 "presence": 0.93,
 "age": 22,
 "min_proj": 21.6,
-"rang_poste": 2,
-"poste_espn": "SF",
+"rang_poste": 3,
+"poste_espn": "SG",
 "devant": [
-"Josh Green"
+"Darryn Peterson",
+"Svi Mykhailiuk"
 ],
 "presaison_matchs": 2,
 "presaison_min": 16.0
@@ -11481,11 +11481,10 @@
 "presence": 0.96,
 "age": 22,
 "min_proj": 22.0,
-"rang_poste": 3,
-"poste_espn": "C",
+"rang_poste": 2,
+"poste_espn": "PF",
 "devant": [
-"Jusuf Nurkic",
-"Jaxson Hayes"
+"Lauri Markkanen"
 ],
 "presaison_matchs": 1,
 "presaison_min": 8.0
@@ -11507,7 +11506,7 @@
 "age": 20,
 "min_proj": 28.2,
 "rang_poste": 1,
-"poste_espn": "PF",
+"poste_espn": "SF",
 "devant": [],
 "presaison_matchs": 4,
 "presaison_min": 23.0
@@ -11938,6 +11937,6 @@
 "_source": "saison régulière 2025-26 (ESPN), mis à jour le 20/10/2026"
 },
 "roles": {
-"_source": "ESPN (hiérarchie + présaison), mis à jour le 10/12/2026"
+"_source": "ESPN (hiérarchie + présaison), mis à jour le 11/12/2026"
 }
 }
