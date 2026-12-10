@@ -754,8 +754,8 @@ Projetés ≥ 20 pts mais 0 minute (absents / pas utilisés) : 1324 sur 5657
   - L.Doncic (LAL) (event 19) : projeté 65.5, statut actuel i, news : Calf expected back 2026-12-14
   - G.Antetokounmpo (MIA) (event 33) : projeté 60.2, statut actuel i, news : Toe expected back 2026-12-10
   - G.Antetokounmpo (MIA) (event 47) : projeté 60.2, statut actuel i, news : Toe expected back 2026-12-10
-  - V.Wembanyama (SAS) (event 34) : projeté 58.9, statut actuel a, news : -
-  - V.Wembanyama (SAS) (event 40) : projeté 58.9, statut actuel a, news : -
+  - V.Wembanyama (SAS) (event 34) : projeté 58.9, statut actuel d, news : Knee expected back 2026-12-11
+  - V.Wembanyama (SAS) (event 40) : projeté 58.9, statut actuel d, news : Knee expected back 2026-12-11
   - C.Cunningham (DET) (event 29) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-13
   - C.Cunningham (DET) (event 35) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-13
   - C.Cunningham (DET) (event 37) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-13
@@ -811,7 +811,7 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
-  statut i | chances ce Gameday 25 | prochain 25 : 37 joueurs
+  statut i | chances ce Gameday 25 | prochain 25 : 34 joueurs
       M.Gueye (ATL) : Foot expected back 2026-12-19
       L.Dort (ATL) : Shoulder expected back 2026-12-17
       C.McCollum (ATL) : Calf expected back 2026-12-19
@@ -831,27 +831,28 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Prince (DET) : Knee expected back 2026-12-26
       M.Moody (GSW) : Knee expected back 2026-12-30
       Q.Jackson (IND) : Foot expected back 2027-03-02
+  statut d | chances ce Gameday 100 | prochain 75 : 10 joueurs
+      P.Washington (DAL) : Illness expected back 2026-12-10
+      W.Clayton Jr. (DAL) : Knee expected back 2026-12-10
+      A.Thiero (LAL) : Illness expected back 2026-12-10
+      T.Shannon Jr. (MIN) : Knee expected back 2026-12-10
   statut i | chances ce Gameday 75 | prochain 25 : 9 joueurs
       J.Green (DET) : Groin expected back 2026-12-13
       P.Reed (DET) : Ankle expected back 2026-12-13
       C.Cunningham (DET) : Knee expected back 2026-12-13
       J.Duren (DET) : Ankle expected back 2026-12-16
-  statut d | chances ce Gameday 100 | prochain 75 : 8 joueurs
-      P.Washington (DAL) : Illness expected back 2026-12-10
-      W.Clayton Jr. (DAL) : Knee expected back 2026-12-10
-      A.Thiero (LAL) : Illness expected back 2026-12-10
-      T.Shannon Jr. (MIN) : Knee expected back 2026-12-10
-  statut d | chances ce Gameday 75 | prochain 75 : 4 joueurs
+  statut i | chances ce Gameday 25 | prochain 0 : 3 joueurs
+      C.Wilson (CHI) : Hand expected back 2026-12-21
+      T.Jerome (MEM) : Hamstring expected back 2027-01-03
+      K.Leonard (TOR) : Knee expected back 2026-12-22
+  statut d | chances ce Gameday 75 | prochain 75 : 3 joueurs
       J.Grant (MEM) : Calf expected back 2026-12-12
       J.Reese (NOP) : Knee expected back 2026-12-11
       D.Knecht (NYK) : Knee expected back 2026-12-11
-      Y.Hansen (POR) : Ankle expected back 2026-12-11
   statut i | chances ce Gameday 100 | prochain 25 : 1 joueurs
       C.Porter (CLE) : Illness expected back 2026-12-12
-  statut d | chances ce Gameday 25 | prochain 75 : 1 joueurs
-      T.Jerome (MEM) : Hamstring expected back 2026-12-12
-  statut i | chances ce Gameday 25 | prochain 0 : 1 joueurs
-      K.Leonard (TOR) : Knee expected back 2026-12-22
+  statut i | chances ce Gameday 100 | prochain 0 : 1 joueurs
+      K.Johnson (SAS) : Hamstring expected back 2027-01-01
   statut d | chances ce Gameday 0 | prochain 75 : 1 joueurs
       L.Markkanen (UTA) : Hand expected back 2026-12-10
   statut s | chances ce Gameday 25 | prochain 25 : 1 joueurs
