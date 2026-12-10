@@ -1,10 +1,10 @@
-Calcul lancé le 10/12/2026 à 20:27:53
+Calcul lancé le 10/12/2026 à 20:30:04
 ----------------------------------------
 Récupération des données…
   ! my-team refusé (code 403, réponse de l'API : detail:authentication credentials were not provided.). Autre source utilisée.
     Cookie expiré ou insuffisant : refais l'étape « cookie » du LISEZMOI_launchd.md.
 Optimisation (jusqu'à deux minutes)…
-  (force des conseils : 136 s)
+  (force des conseils : 102 s)
 
 === Gameweek 8 — prochaine deadline : Gameweek 8 - Day 3 le ven. 11/12 00h30 (heure de Paris) ===
 Équipe lue depuis : API publique (picks du Gameweek 8 - Day 2 + 1 transfert(s) cette semaine) | Banque : 0.9 M$ | Transferts gratuits restants : 1 | Capitaine dispo : non
@@ -71,4 +71,4 @@ Sources : joueurs = en ligne, calendrier (fantasy) = en ligne, calendrier (NBA) 
 
 Rapport enregistré : /home/runner/work/assistant-nba-fantasy/assistant-nba-fantasy/rapport.html
 ----------------------------------------
-Terminé le 10/12/2026 à 20:30:29 (code de sortie : 0)
+Terminé le 10/12/2026 à 20:31:58 (code de sortie : 0)
