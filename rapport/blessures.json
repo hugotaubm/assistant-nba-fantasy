@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-10T22:46:08.317968+00:00",
+ "lu": "2026-12-11T11:04:57.397946+00:00",
  "joueurs": {
   "luguentz dort": {
    "nom": "Luguentz Dort",
@@ -46,6 +46,15 @@
    "commentaire": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
    "date": "2026-09-21"
   },
+  "grant nelson": {
+   "nom": "Grant Nelson",
+   "statut": "Day-To-Day",
+   "blessure": "Right Leg Ankle",
+   "retour_espn": "2026-12-13",
+   "retour_commentaire": null,
+   "commentaire": "Nelson won't return to Thursday's game against New Orleans due to a right ankle sprain. He'll finish with two points (1-2 FG, three rebounds, five assists and one block in 16 minutes.",
+   "date": "2026-12-11"
+  },
   "moritz wagner": {
    "nom": "Moritz Wagner",
    "statut": "Out",
@@ -68,10 +77,10 @@
    "nom": "Kon Knueppel",
    "statut": "Out",
    "blessure": "Left Leg Hamstring",
-   "retour_espn": "2026-12-16",
+   "retour_espn": "2026-12-18",
    "retour_commentaire": null,
-   "commentaire": "Knueppel hamstring) has progressed to individual basketball activity, Brett Siegel of ClutchPoints.com reports.",
-   "date": "2026-12-08"
+   "commentaire": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",
+   "date": "2026-12-10"
   },
   "caleb wilson": {
    "nom": "Caleb Wilson",
@@ -86,28 +95,19 @@
    "nom": "Meleek Thomas",
    "statut": "Day-To-Day",
    "blessure": "Other Illness",
-   "retour_espn": "2026-12-10",
+   "retour_espn": "2026-12-12",
    "retour_commentaire": null,
-   "commentaire": "Thomas (illness) is doubtful for Thursday's game in Miami.",
-   "date": "2026-12-10"
+   "commentaire": "Thomas (illness) has been ruled out for Thursday's game against the Heat, Chris Fedor of The Cleveland Plain Dealer reports.",
+   "date": "2026-12-11"
   },
   "craig porter": {
    "nom": "Craig Porter Jr.",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Other Illness",
    "retour_espn": "2026-12-12",
    "retour_commentaire": null,
    "commentaire": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
-   "date": "2026-12-09"
-  },
-  "evan mobley": {
-   "nom": "Evan Mobley",
-   "statut": "Out",
-   "blessure": "Left Leg Toe",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
-   "date": "2026-12-09"
+   "date": "2026-12-11"
   },
   "norchad omier": {
    "nom": "Norchad Omier",
@@ -126,24 +126,6 @@
    "retour_commentaire": null,
    "commentaire": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
    "date": "2026-11-30"
-  },
-  "walter clayton": {
-   "nom": "Walter Clayton Jr.",
-   "statut": "Day-To-Day",
-   "blessure": "Left Leg Knee",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Clayton (knee) is questionable for Thursday's game against the Trail Blazers.",
-   "date": "2026-12-09"
-  },
-  "p j washington": {
-   "nom": "P.J. Washington",
-   "statut": "Day-To-Day",
-   "blessure": "Other Illness",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Washington (illness) is questionable for Thursday's game against Portland.",
-   "date": "2026-12-09"
   },
   "dereck lively": {
    "nom": "Dereck Lively II",
@@ -181,6 +163,24 @@
    "commentaire": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
    "date": "2026-12-02"
   },
+  "paul reed": {
+   "nom": "Paul Reed",
+   "statut": "Day-To-Day",
+   "blessure": "Right Leg Ankle",
+   "retour_espn": "2026-12-13",
+   "retour_commentaire": null,
+   "commentaire": "Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
+   "date": "2026-12-11"
+  },
+  "javonte green": {
+   "nom": "Javonte Green",
+   "statut": "Day-To-Day",
+   "blessure": "Left Groin Groin",
+   "retour_espn": "2026-12-13",
+   "retour_commentaire": null,
+   "commentaire": "Green (groin) has been ruled out for Thursday's game against the 76ers.",
+   "date": "2026-12-11"
+  },
   "cade cunningham": {
    "nom": "Cade Cunningham",
    "statut": "Out",
@@ -199,24 +199,6 @@
    "commentaire": "Duren (ankle, hamstring) is out for Thursday's matchup against the 76ers, Eric Vincent of ClutchPoints.com reports.",
    "date": "2026-12-09"
   },
-  "javonte green": {
-   "nom": "Javonte Green",
-   "statut": "Out",
-   "blessure": "Left Groin Groin",
-   "retour_espn": "2026-12-13",
-   "retour_commentaire": null,
-   "commentaire": "Green (groin) has been ruled out for Thursday's game against the 76ers.",
-   "date": "2026-12-09"
-  },
-  "paul reed": {
-   "nom": "Paul Reed",
-   "statut": "Out",
-   "blessure": "Right Leg Ankle",
-   "retour_espn": "2026-12-13",
-   "retour_commentaire": null,
-   "commentaire": "Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
-   "date": "2026-12-09"
-  },
   "taurean prince": {
    "nom": "Taurean Prince",
    "statut": "Out",
@@ -226,14 +208,41 @@
    "commentaire": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
    "date": "2026-11-24"
   },
-  "gary payton": {
-   "nom": "Gary Payton II",
+  "de anthony melton": {
+   "nom": "De'Anthony Melton",
    "statut": "Day-To-Day",
-   "blessure": "Left Leg Knee",
-   "retour_espn": "2026-12-10",
+   "blessure": "Torso Back",
+   "retour_espn": "2026-12-12",
    "retour_commentaire": null,
-   "commentaire": "Payton (knee) is questionable for Thursday's game against the Nuggets.",
-   "date": "2026-12-09"
+   "commentaire": "Melton isn't available for Thursday's game against Denver due to back spasms, Luca Evans of the San Francisco Chronicle reports.",
+   "date": "2026-12-11"
+  },
+  "draymond green": {
+   "nom": "Draymond Green",
+   "statut": "Day-To-Day",
+   "blessure": "Head Neck",
+   "retour_espn": "2026-12-12",
+   "retour_commentaire": null,
+   "commentaire": "Green has been ruled out for Thursday's game against the Nuggets due to a neck injury.",
+   "date": "2026-12-11"
+  },
+  "moses moody": {
+   "nom": "Moses Moody",
+   "statut": "Out",
+   "blessure": "Left Leg Knee",
+   "retour_espn": "2027-01-15",
+   "retour_commentaire": null,
+   "commentaire": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.",
+   "date": "2026-12-11"
+  },
+  "jimmy butler": {
+   "nom": "Jimmy Butler III",
+   "statut": "Out",
+   "blessure": "Right Leg Knee",
+   "retour_espn": "2027-01-15",
+   "retour_commentaire": null,
+   "commentaire": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.",
+   "date": "2026-12-11"
   },
   "kristaps porzingis": {
    "nom": "Kristaps Porzingis",
@@ -243,33 +252,6 @@
    "retour_commentaire": null,
    "commentaire": "Porzingis announced on his social media that he's stepping away from basketball.",
    "date": "2026-11-06"
-  },
-  "moses moody": {
-   "nom": "Moses Moody",
-   "statut": "Out",
-   "blessure": "Left Leg Knee",
-   "retour_espn": "2026-12-30",
-   "retour_commentaire": null,
-   "commentaire": "Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN reports.",
-   "date": "2026-10-16"
-  },
-  "jimmy butler": {
-   "nom": "Jimmy Butler III",
-   "statut": "Out",
-   "blessure": "Right Leg Knee",
-   "retour_espn": "2027-01-02",
-   "retour_commentaire": null,
-   "commentaire": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",
-   "date": "2026-10-16"
-  },
-  "johnny furphy": {
-   "nom": "Johnny Furphy",
-   "statut": "Out",
-   "blessure": "Leg Knee",
-   "retour_espn": "2026-12-13",
-   "retour_commentaire": null,
-   "commentaire": "Furphy (reconditioning) is out for Thursday's game against the Wizards.",
-   "date": "2026-12-10"
   },
   "quenton jackson": {
    "nom": "Quenton Jackson",
@@ -293,10 +275,10 @@
    "nom": "Yanic Konan Niederhauser",
    "statut": "Out",
    "blessure": "Right Leg Toe",
-   "retour_espn": "2026-12-10",
+   "retour_espn": "2026-12-13",
    "retour_commentaire": null,
-   "commentaire": "Niederhauser (toe) is questionable for Thursday's game against the Rockets.",
-   "date": "2026-12-10"
+   "commentaire": "Niederhauser (toe) has been ruled out for Thursday's game against the Rockets, Tomer Azarly of ClutchPoints.com reports.",
+   "date": "2026-12-11"
   },
   "bradley beal": {
    "nom": "Bradley Beal",
@@ -318,12 +300,12 @@
   },
   "luka doncic": {
    "nom": "Luka Doncic",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Right Leg Calf",
    "retour_espn": "2026-12-14",
    "retour_commentaire": null,
    "commentaire": "Doncic (calf) has been ruled out for Thursday's game against the Jazz.",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "ty jerome": {
    "nom": "Ty Jerome",
@@ -370,23 +352,14 @@
    "commentaire": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
    "date": "2026-11-07"
   },
-  "giannis antetokounmpo": {
-   "nom": "Giannis Antetokounmpo",
-   "statut": "Day-To-Day",
-   "blessure": "Left Leg Toe",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
-   "date": "2026-12-09"
-  },
   "gary trent": {
    "nom": "Gary Trent Jr.",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Groin Groin",
    "retour_espn": "2026-12-12",
    "retour_commentaire": null,
    "commentaire": "Trent (adductor) is out for Thursday's game against Toronto.",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "myles turner": {
    "nom": "Myles Turner",
@@ -399,12 +372,12 @@
   },
   "joan beringer": {
    "nom": "Joan Beringer",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Left Leg Knee",
    "retour_espn": "2026-12-12",
    "retour_commentaire": null,
    "commentaire": "Beringer (knee) is listed as out for Thursday's game against the Kings.",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "jaylen clark": {
    "nom": "Jaylen Clark",
@@ -442,32 +415,23 @@
    "commentaire": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
    "date": "2026-10-29"
   },
-  "deandre jordan": {
-   "nom": "DeAndre Jordan",
-   "statut": "Day-To-Day",
-   "blessure": "Other Illness",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Jordan (illness) has been downgraded to questionable for Thursday's game against the Nets.",
-   "date": "2026-12-10"
-  },
   "karlo matkovic": {
    "nom": "Karlo Matkovic",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Left Leg Achilles",
-   "retour_espn": "2026-12-10",
+   "retour_espn": "2026-12-13",
    "retour_commentaire": null,
-   "commentaire": "Matkovic (Achilles) has been downgraded to questionable for Thursday's game against the Nets.",
+   "commentaire": "Matkovic (Achilles) has been ruled out for Thursday's game against the Nets.",
    "date": "2026-12-10"
   },
   "bennedict mathurin": {
    "nom": "Bennedict Mathurin",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Left Leg Foot",
-   "retour_espn": "2026-12-10",
+   "retour_espn": "2026-12-13",
    "retour_commentaire": null,
-   "commentaire": "Mathurin (foot) is questionable for Thursday's game against the Nets.",
-   "date": "2026-12-09"
+   "commentaire": "Mathurin (foot) is out for Thursday's game against the Nets.",
+   "date": "2026-12-10"
   },
   "julian reese": {
    "nom": "Julian Reese",
@@ -480,12 +444,12 @@
   },
   "og anunoby": {
    "nom": "OG Anunoby",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Leg Hamstring",
    "retour_espn": "2026-12-12",
    "retour_commentaire": null,
    "commentaire": "Anunoby (hamstring) is out for Thursday's game against Charlotte.",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   "jordan clarkson": {
    "nom": "Jordan Clarkson",
@@ -554,10 +518,10 @@
    "nom": "Izaiyah Nelson",
    "statut": "Out",
    "blessure": "Left Leg Ankle",
-   "retour_espn": "2026-12-14",
+   "retour_espn": "2027-01-01",
    "retour_commentaire": null,
-   "commentaire": "Nelson (ankle) has been ruled out for Sunday's game against Cleveland.",
-   "date": "2026-12-05"
+   "commentaire": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",
+   "date": "2026-12-11"
   },
   "noah penda": {
    "nom": "Noah Penda",
@@ -617,10 +581,10 @@
    "nom": "Luke Kennard",
    "statut": "Day-To-Day",
    "blessure": "Torso Back",
-   "retour_espn": "2026-12-10",
+   "retour_espn": "2026-12-12",
    "retour_commentaire": null,
-   "commentaire": "Kennard (back) is questionable for Thursday's game against the Thunder, according to Hayden Cilley of ClutchPoints.com.",
-   "date": "2026-12-10"
+   "commentaire": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports.",
+   "date": "2026-12-11"
   },
   "mark williams": {
    "nom": "Mark Williams",
@@ -633,12 +597,12 @@
   },
   "jrue holiday": {
    "nom": "Jrue Holiday",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Left Arm Shoulder",
    "retour_espn": "2026-12-12",
    "retour_commentaire": null,
    "commentaire": "Holiday (shoulder) is out for Thursday's game in Dallas.",
-   "date": "2026-12-09"
+   "date": "2026-12-11"
   },
   "damian lillard": {
    "nom": "Damian Lillard",
@@ -739,23 +703,14 @@
    "commentaire": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
    "date": "2026-12-03"
   },
-  "rj barrett": {
-   "nom": "RJ Barrett",
-   "statut": "Out",
-   "blessure": "Right Leg Hamstring",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Barrett (hamstring) is questionable for Thursday's game in Milwaukee, Esfandiar Baraheni of The Athletic reports.",
-   "date": "2026-12-09"
-  },
   "kawhi leonard": {
    "nom": "Kawhi Leonard",
    "statut": "Out",
    "blessure": "Left Leg Knee",
    "retour_espn": "2026-12-22",
    "retour_commentaire": null,
-   "commentaire": "Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports.",
-   "date": "2026-12-09"
+   "commentaire": "Leonard (knee) was recalled from the G League's Raptors 905 on Thursday, Vivek Jacob of the Raptors' official site reports.",
+   "date": "2026-12-11"
   },
   "trayce jackson davis": {
    "nom": "Trayce Jackson-Davis",
@@ -765,15 +720,6 @@
    "retour_commentaire": "2026-12-21",
    "commentaire": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
    "date": "2026-12-07"
-  },
-  "lauri markkanen": {
-   "nom": "Lauri Markkanen",
-   "statut": "Out",
-   "blessure": "Right Arm Hand",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": "2027-01-09",
-   "commentaire": "Markkanen (hand) is listed as questionable for Thursday's game against the Lakers.",
-   "date": "2026-12-10"
   },
   "svi mykhailiuk": {
    "nom": "Svi Mykhailiuk",
@@ -801,15 +747,6 @@
    "retour_commentaire": null,
    "commentaire": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
    "date": "2026-12-05"
-  },
-  "aj dybantsa": {
-   "nom": "AJ Dybantsa",
-   "statut": "Day-To-Day",
-   "blessure": "Other Illness",
-   "retour_espn": "2026-12-10",
-   "retour_commentaire": null,
-   "commentaire": "Dybantsa (illness) has been downgraded to questionable for Thursday's game against Indiana.",
-   "date": "2026-12-10"
   },
   "tristan vukcevic": {
    "nom": "Tristan Vukcevic",
