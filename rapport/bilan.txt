@@ -846,29 +846,25 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut d | chances ce Gameday 100 | prochain 75 : 5 joueurs
+  statut d | chances ce Gameday 100 | prochain 75 : 7 joueurs
       G.Nelson (BKN) : Ankle expected back 2026-12-13
+      K.Irving (DAL) : Thumb expected back 2026-12-14
       C.Bassey (GSW) : Quadriceps expected back 2026-12-12
-      P.Larsson (MIA) : Ankle expected back 2026-12-12
-      A.Morales (ORL) : Thumb expected back 2026-12-12
-  statut i | chances ce Gameday 100 | prochain 25 : 3 joueurs
+      T.Shannon Jr. (MIN) : Wrist expected back 2026-12-12
+  statut i | chances ce Gameday 100 | prochain 25 : 5 joueurs
+      D.Green (GSW) : Shoulder expected back 2026-12-14
+      P.Larsson (MIA) : Ankle expected back 2026-12-14
       K.Kuzma (MIL) : Groin expected back 2026-12-14
       M.McBride (NYK) : Groin expected back 2026-12-14
-      D.Fox (SAS) : Hamstring expected back 2026-12-13
   statut i | chances ce Gameday 25 | prochain 0 : 2 joueurs
       M.Gueye (ATL) : Foot expected back 2027-01-07
       I.Nelson (ORL) : Ankle expected back 2027-01-01
-  statut i | chances ce Gameday 100 | prochain 75 : 2 joueurs
-      D.Green (GSW) : Neck expected back 2026-12-12
-      D.Melton (GSW) : Back expected back 2026-12-12
   statut d | chances ce Gameday 25 | prochain 75 : 1 joueurs
       J.Duren (DET) : Ankle expected back 2026-12-13
-  statut d | chances ce Gameday 75 | prochain 75 : 1 joueurs
-      J.Reese (NOP) : Knee expected back 2026-12-11
+  statut i | chances ce Gameday 100 | prochain 75 : 1 joueurs
+      D.Melton (GSW) : Back expected back 2026-12-12
   statut i | chances ce Gameday 75 | prochain 75 : 1 joueurs
       L.Kennard (PHX) : Back expected back 2026-12-12
-  statut s | chances ce Gameday 25 | prochain 25 : 1 joueurs
-      F.Okpara (WAS) : Suspension expected back 2026-12-12
 
 ======================================================================
 LIGUE FIRST TEAM

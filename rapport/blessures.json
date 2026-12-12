@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-12T09:01:47.835616+00:00",
+ "lu": "2026-12-12T19:06:48.656973+00:00",
  "joueurs": {
   "mouhamed gueye": {
    "nom": "Mouhamed Gueye",
@@ -127,6 +127,15 @@
    "commentaire": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
    "date": "2026-11-30"
   },
+  "kyrie irving": {
+   "nom": "Kyrie Irving",
+   "statut": "Day-To-Day",
+   "blessure": "Left Arm Thumb",
+   "retour_espn": "2026-12-14",
+   "retour_commentaire": null,
+   "commentaire": "Mavericks head coach Dusty May stated Irving suffered a fractured left thumb in Thursday's 129-95 win over Phoenix, Mike Curtis of The Dallas Morning News reports.",
+   "date": "2026-12-12"
+  },
   "dereck lively": {
    "nom": "Dereck Lively II",
    "statut": "Out",
@@ -214,8 +223,17 @@
    "blessure": "Torso Back",
    "retour_espn": "2026-12-12",
    "retour_commentaire": null,
-   "commentaire": "Melton is questionable for Saturday's game Cleveland Denver due to right lower-back tightness.",
-   "date": "2026-12-11"
+   "commentaire": "Melton (back) is listed as probable for Saturday's game versus the Cavaliers.",
+   "date": "2026-12-12"
+  },
+  "draymond green": {
+   "nom": "Draymond Green",
+   "statut": "Out",
+   "blessure": "Right Arm Shoulder",
+   "retour_espn": "2026-12-14",
+   "retour_commentaire": null,
+   "commentaire": "Green (shoulder) is listed as out for Saturday's game in Cleveland.",
+   "date": "2026-12-12"
   },
   "charles bassey": {
    "nom": "Charles Bassey",
@@ -224,15 +242,6 @@
    "retour_espn": "2026-12-12",
    "retour_commentaire": null,
    "commentaire": "Bassey is questionable for Saturday's game against the Cavaliers due to left quadriceps soreness.",
-   "date": "2026-12-11"
-  },
-  "draymond green": {
-   "nom": "Draymond Green",
-   "statut": "Day-To-Day",
-   "blessure": "Head Neck",
-   "retour_espn": "2026-12-12",
-   "retour_commentaire": null,
-   "commentaire": "Green is questionable for Saturday's game against the Cavaliers due to a stiff neck.",
    "date": "2026-12-11"
   },
   "moses moody": {
@@ -354,12 +363,12 @@
   },
   "pelle larsson": {
    "nom": "Pelle Larsson",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Leg Ankle",
-   "retour_espn": "2026-12-12",
+   "retour_espn": "2026-12-14",
    "retour_commentaire": null,
-   "commentaire": "Larsson (ankle) is doubtful for Saturday's game against the Knicks.",
-   "date": "2026-12-11"
+   "commentaire": "Larsson (ankle) is listed as out for Saturday's game versus the Knicks.",
+   "date": "2026-12-12"
   },
   "gary trent": {
    "nom": "Gary Trent Jr.",
@@ -387,6 +396,15 @@
    "retour_commentaire": "2027-01-11",
    "commentaire": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
    "date": "2026-11-30"
+  },
+  "terrence shannon": {
+   "nom": "Terrence Shannon Jr.",
+   "statut": "Day-To-Day",
+   "blessure": "Left Arm Wrist",
+   "retour_espn": "2026-12-12",
+   "retour_commentaire": null,
+   "commentaire": "Shannon (wrist) is listed as questionable for Saturday's game versus Phoenix.",
+   "date": "2026-12-12"
   },
   "joan beringer": {
    "nom": "Joan Beringer",
@@ -450,15 +468,6 @@
    "retour_commentaire": null,
    "commentaire": "Mathurin (foot) is out for Thursday's game against the Nets.",
    "date": "2026-12-10"
-  },
-  "julian reese": {
-   "nom": "Julian Reese",
-   "statut": "Day-To-Day",
-   "blessure": "Right Leg Knee",
-   "retour_espn": "2026-12-11",
-   "retour_commentaire": null,
-   "commentaire": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
-   "date": "2026-11-25"
   },
   "miles mcbride": {
    "nom": "Miles McBride",
@@ -536,7 +545,7 @@
    "nom": "Alex Morales",
    "statut": "Day-To-Day",
    "blessure": "Left Arm Thumb",
-   "retour_espn": "2026-12-12",
+   "retour_espn": "2026-12-13",
    "retour_commentaire": null,
    "commentaire": "Morales is questionable for Saturday's game against the 76ers due to a sprained left thumb.",
    "date": "2026-12-11"
@@ -727,8 +736,8 @@
    "blessure": "Left Leg Knee",
    "retour_espn": "2026-12-22",
    "retour_commentaire": null,
-   "commentaire": "Leonard (knee) was recalled from the G League's Raptors 905 on Thursday, Vivek Jacob of the Raptors' official site reports.",
-   "date": "2026-12-11"
+   "commentaire": "Leonard (knee) did not practice Saturday, though he participated in individual workouts, Josh Lewenberg of TSN.ca reports.",
+   "date": "2026-12-12"
   },
   "trayce jackson davis": {
    "nom": "Trayce Jackson-Davis",
@@ -775,6 +784,15 @@
    "commentaire": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
    "date": "2026-12-05"
   },
+  "deandre ayton": {
+   "nom": "Deandre Ayton",
+   "statut": "Day-To-Day",
+   "blessure": "Leg Achilles",
+   "retour_espn": "2026-12-12",
+   "retour_commentaire": null,
+   "commentaire": "Ayton (illness) is listed as questionable for Saturday's game versus the Hornets.",
+   "date": "2026-12-12"
+  },
   "tristan vukcevic": {
    "nom": "Tristan Vukcevic",
    "statut": "Out",
@@ -783,15 +801,6 @@
    "retour_commentaire": null,
    "commentaire": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
    "date": "2026-12-02"
-  },
-  "felix okpara": {
-   "nom": "Felix Okpara",
-   "statut": "Suspension",
-   "blessure": "Other Suspension",
-   "retour_espn": "2026-12-12",
-   "retour_commentaire": null,
-   "commentaire": "Okpara (illness) is available for Friday's game against Toronto.",
-   "date": "2026-11-29"
   },
   "justin champagnie": {
    "nom": "Justin Champagnie",
