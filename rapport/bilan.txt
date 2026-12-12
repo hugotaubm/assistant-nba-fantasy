@@ -846,16 +846,16 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut d | chances ce Gameday 100 | prochain 75 : 7 joueurs
+  statut d | chances ce Gameday 100 | prochain 75 : 8 joueurs
       G.Nelson (BKN) : Ankle expected back 2026-12-13
+      L.Miller (CHI) : Illness expected back 2026-12-13
       K.Irving (DAL) : Thumb expected back 2026-12-14
       C.Bassey (GSW) : Quadriceps expected back 2026-12-12
-      T.Shannon Jr. (MIN) : Wrist expected back 2026-12-12
-  statut i | chances ce Gameday 100 | prochain 25 : 5 joueurs
+  statut i | chances ce Gameday 100 | prochain 25 : 6 joueurs
+      N.Powell (CHI) : Hamstring expected back 2026-12-14
       D.Green (GSW) : Shoulder expected back 2026-12-14
       P.Larsson (MIA) : Ankle expected back 2026-12-14
       K.Kuzma (MIL) : Groin expected back 2026-12-14
-      M.McBride (NYK) : Groin expected back 2026-12-14
   statut i | chances ce Gameday 25 | prochain 0 : 2 joueurs
       M.Gueye (ATL) : Foot expected back 2027-01-07
       I.Nelson (ORL) : Ankle expected back 2027-01-01
