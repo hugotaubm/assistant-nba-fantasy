@@ -1198,7 +1198,16 @@
 "equipe": "BKN",
 "fppg": 10.44,
 "fiabilite": 0.92,
-"source": "selon le prix"
+"source": "selon le prix",
+"rang_poste": 4,
+"poste_espn": "C",
+"devant": [
+"Day'Ron Sharpe",
+"Moritz Wagner",
+"Danny Wolf"
+],
+"presaison_matchs": 4,
+"presaison_min": 8.2
 },
 "58": {
 "nom": "N.Pringle",
@@ -11117,7 +11126,14 @@
 "equipe": "TOR",
 "fppg": 10.44,
 "fiabilite": 0.92,
-"source": "selon le prix"
+"source": "selon le prix",
+"rang_poste": 5,
+"poste_espn": "C",
+"devant": [
+"Jakob Poeltl",
+"Collin Murray-Boyles",
+"Trayce Jackson-Davis"
+]
 },
 "540": {
 "nom": "J.Bradley",
@@ -11936,6 +11952,6 @@
 "_source": "saison régulière 2025-26 (ESPN), mis à jour le 20/10/2026"
 },
 "roles": {
-"_source": "ESPN (hiérarchie + présaison), mis à jour le 13/12/2026"
+"_source": "ESPN (hiérarchie + présaison), mis à jour le 14/12/2026"
 }
 }
