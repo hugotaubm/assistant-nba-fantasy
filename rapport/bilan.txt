@@ -861,25 +861,24 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
+  statut i | chances ce Gameday 75 | prochain 25 : 6 joueurs
+      G.Nelson (BKN) : Ankle expected back 2026-12-14
+      L.Miller (CHI) : Illness expected back 2026-12-14
+      J.Duren (DET) : Ankle expected back 2026-12-14
+      T.Shannon Jr. (MIN) : Wrist expected back 2026-12-14
   statut d | chances ce Gameday 100 | prochain 75 : 6 joueurs
       J.Howard (DAL) : Knee expected back 2026-12-14
       T.Haliburton (IND) : Calf expected back 2026-12-13
       K.Murray (SAC) : Ankle expected back 2026-12-13
       V.Wembanyama (SAS) : Hip expected back 2026-12-13
-  statut i | chances ce Gameday 75 | prochain 25 : 5 joueurs
-      G.Nelson (BKN) : Ankle expected back 2026-12-14
-      J.Duren (DET) : Ankle expected back 2026-12-14
-      T.Shannon Jr. (MIN) : Wrist expected back 2026-12-14
-      A.Morales (ORL) : Thumb expected back 2026-12-14
   statut i | chances ce Gameday 100 | prochain 25 : 4 joueurs
       J.Johnson (ATL) : Ankle expected back 2026-12-14
       P.Pritchard (BOS) : Personal expected back 2026-12-14
       J.Furphy (IND) : Knee expected back 2026-12-16
       F.Wagner (ORL) : Ankle expected back 2026-12-14
-  statut d | chances ce Gameday 75 | prochain 75 : 4 joueurs
+  statut d | chances ce Gameday 75 | prochain 75 : 3 joueurs
       N.Queta (BOS) : Rest expected back 2026-12-13
       P.George (BOS) : Rest expected back 2026-12-13
-      L.Miller (CHI) : Illness expected back 2026-12-13
       K.Irving (DAL) : Thumb expected back 2026-12-14
   statut d | chances ce Gameday 25 | prochain 75 : 1 joueurs
       T.Harris (SAS) : Calf expected back 2026-12-13

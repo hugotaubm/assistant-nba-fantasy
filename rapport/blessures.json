@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-13T17:01:10.962958+00:00",
+ "lu": "2026-12-13T18:43:41.148067+00:00",
  "joueurs": {
   "jalen johnson": {
    "nom": "Jalen Johnson",
@@ -120,12 +120,12 @@
   },
   "leonard miller": {
    "nom": "Leonard Miller",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Other Illness",
-   "retour_espn": "2026-12-13",
+   "retour_espn": "2026-12-14",
    "retour_commentaire": null,
-   "commentaire": "Miller is questionable for Sunday's game against the Rockets due to illness.",
-   "date": "2026-12-12"
+   "commentaire": "Miller (illness) is listed as out for Sunday's game versus Houston.",
+   "date": "2026-12-13"
   },
   "norman powell": {
    "nom": "Norman Powell",
