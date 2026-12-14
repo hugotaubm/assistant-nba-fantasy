@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-14T21:08:05.569908+00:00",
+ "lu": "2026-12-14T22:41:42.043463+00:00",
  "joueurs": {
   "luguentz dort": {
    "nom": "Luguentz Dort",
@@ -120,11 +120,11 @@
   },
   "leonard miller": {
    "nom": "Leonard Miller",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Other Illness",
    "retour_espn": "2026-12-16",
    "retour_commentaire": null,
-   "commentaire": "Miller (illness) is doubtful for Monday's game against the Heat.",
+   "commentaire": "Miller (illness) has been ruled out for Monday's game against the Heat.",
    "date": "2026-12-14"
   },
   "caleb wilson": {
@@ -140,10 +140,19 @@
    "nom": "Nae'Qwan Tomlin",
    "statut": "Out",
    "blessure": "Torso Back",
-   "retour_espn": "2026-12-15",
+   "retour_espn": "2027-01-06",
    "retour_commentaire": null,
-   "commentaire": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
-   "date": "2026-11-30"
+   "commentaire": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
+   "date": "2026-12-14"
+  },
+  "moussa cisse": {
+   "nom": "Moussa Cisse",
+   "statut": "Day-To-Day",
+   "blessure": "Right Arm Shoulder",
+   "retour_espn": "2026-12-14",
+   "retour_commentaire": null,
+   "commentaire": "Cisse (shoulder) has been upgraded to probable for Monday's game against the Bucks.",
+   "date": "2026-12-14"
   },
   "kyrie irving": {
    "nom": "Kyrie Irving",
@@ -152,15 +161,6 @@
    "retour_espn": "2026-12-14",
    "retour_commentaire": null,
    "commentaire": "Irving (thumb) is doubtful for Monday's game against the Bucks.",
-   "date": "2026-12-13"
-  },
-  "moussa cisse": {
-   "nom": "Moussa Cisse",
-   "statut": "Day-To-Day",
-   "blessure": "Right Arm Shoulder",
-   "retour_espn": "2026-12-14",
-   "retour_commentaire": null,
-   "commentaire": "Cisse (shoulder) is questionable to play in Monday's game against the Bucks.",
    "date": "2026-12-13"
   },
   "sergio de larrea": {
@@ -360,6 +360,15 @@
    "retour_commentaire": "2027-02-22",
    "commentaire": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
    "date": "2026-08-26"
+  },
+  "bronny james": {
+   "nom": "Bronny James",
+   "statut": "Out",
+   "blessure": "Other Illness",
+   "retour_espn": "2026-12-16",
+   "retour_commentaire": null,
+   "commentaire": "James (illness) has been ruled out for Monday's game against the Pelicans, Trevor Lane of LakersNation.com reports.",
+   "date": "2026-12-14"
   },
   "luka doncic": {
    "nom": "Luka Doncic",
@@ -766,6 +775,15 @@
    "commentaire": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
    "date": "2026-10-21"
   },
+  "luke kornet": {
+   "nom": "Luke Kornet",
+   "statut": "Out",
+   "blessure": "Other Personal",
+   "retour_espn": "2026-12-16",
+   "retour_commentaire": null,
+   "commentaire": "Kornet (personal) is not listed on the injury report for Sunday's game against the Clippers, Paul Garcia of ProjectSpurs.com reports.",
+   "date": "2026-12-14"
+  },
   "de aaron fox": {
    "nom": "De'Aaron Fox",
    "statut": "Out",
@@ -797,7 +815,7 @@
    "nom": "Jayden Quaintance",
    "statut": "Out",
    "blessure": "Right Leg Knee",
-   "retour_espn": "2026-12-15",
+   "retour_espn": "2027-01-01",
    "retour_commentaire": null,
    "commentaire": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
    "date": "2026-12-03"

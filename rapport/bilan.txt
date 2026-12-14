@@ -856,7 +856,7 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
-  statut i | chances ce Gameday 25 | prochain 25 : 35 joueurs
+  statut i | chances ce Gameday 25 | prochain 25 : 33 joueurs
       J.Johnson (ATL) : Ankle expected back 2026-12-17
       C.McCollum (ATL) : Calf expected back 2026-12-19
       P.Pritchard (BOS) : Personal expected back 2026-12-16
@@ -876,20 +876,25 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
+  statut i | chances ce Gameday 100 | prochain 25 : 9 joueurs
+      J.Tatum (BOS) : Rest expected back 2026-12-16
+      M.Robinson (BOS) : Rest expected back 2026-12-16
+      T.Murphy III (BKN) : Knee expected back 2026-12-16
+      F.VanVleet (HOU) : Knee expected back 2026-12-16
   statut d | chances ce Gameday 100 | prochain 75 : 9 joueurs
       M.Cisse (DAL) : Shoulder expected back 2026-12-14
       G.Payton II (GSW) : Knee expected back 2026-12-14
       A.Sengun (HOU) : Illness expected back 2026-12-14
       J.Brunson (NYK) : Wrist expected back 2026-12-14
-  statut i | chances ce Gameday 100 | prochain 25 : 7 joueurs
-      J.Tatum (BOS) : Rest expected back 2026-12-16
-      M.Robinson (BOS) : Rest expected back 2026-12-16
-      T.Murphy III (BKN) : Knee expected back 2026-12-16
-      F.VanVleet (HOU) : Knee expected back 2026-12-16
+  statut i | chances ce Gameday 25 | prochain 0 : 4 joueurs
+      N.Tomlin (CLE) : Back expected back 2027-01-06
+      F.Wagner (ORL) : Ankle expected back 2026-12-23
+      D.Fox (SAS) : Hamstring expected back 2027-01-06
+      J.Quaintance (SAS) : Knee expected back 2027-01-01
   statut d | chances ce Gameday 25 | prochain 75 : 3 joueurs
       L.Dort (ATL) : Shoulder expected back 2026-12-14
       L.Miller (CHI) : Illness expected back 2026-12-16
-      J.Duren (DET) : Ankle expected back 2026-12-16
+      J.Duren (DET) : Ankle expected back 2026-12-14
   statut i | chances ce Gameday 75 | prochain 25 : 3 joueurs
       T.Haliburton (IND) : Calf expected back 2026-12-16
       K.Murray (SAC) : Ankle expected back 2026-12-16
@@ -897,9 +902,6 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
   statut d | chances ce Gameday 75 | prochain 75 : 2 joueurs
       K.Irving (DAL) : Thumb expected back 2026-12-14
       J.Howard (DAL) : Knee expected back 2026-12-14
-  statut i | chances ce Gameday 25 | prochain 0 : 2 joueurs
-      F.Wagner (ORL) : Ankle expected back 2026-12-23
-      D.Fox (SAS) : Hamstring expected back 2027-01-06
   statut d | chances ce Gameday 0 | prochain 75 : 1 joueurs
       J.Jackson Jr. (UTA) : Knee expected back 2026-12-14
 
