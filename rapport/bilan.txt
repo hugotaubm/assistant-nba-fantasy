@@ -856,17 +856,17 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
-  statut i | chances ce Gameday 25 | prochain 25 : 43 joueurs
+  statut i | chances ce Gameday 25 | prochain 25 : 35 joueurs
       J.Johnson (ATL) : Ankle expected back 2026-12-17
       C.McCollum (ATL) : Calf expected back 2026-12-19
-      P.Pritchard (BOS) : Personal expected back 2026-12-14
-      N.Queta (BOS) : Rest expected back 2026-12-14
+      P.Pritchard (BOS) : Personal expected back 2026-12-16
+      M.Wagner (BKN) : Knee expected back 2026-12-18
   statut u | chances ce Gameday 0 | prochain 0 : 31 joueurs
       A.Newell (ATL) : Toe expected back 2027-03-17
       K.Gilbert (ATL) : Knee expected back 2027-01-01
       H.Veesaar (ATL) : Knee expected back 2027-07-01
       N.Traore (BKN) : Hamstring expected back 2027-01-27
-  statut i | chances ce Gameday 0 | prochain 0 : 20 joueurs
+  statut i | chances ce Gameday 0 | prochain 0 : 19 joueurs
       M.Gueye (ATL) : Foot expected back 2027-01-07
       C.Wilson (CHI) : Hand expected back 2026-12-21
       D.Lively II (DAL) : Foot expected back 2026-12-22
@@ -876,11 +876,20 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut d | chances ce Gameday 100 | prochain 75 : 6 joueurs
+  statut d | chances ce Gameday 100 | prochain 75 : 9 joueurs
       M.Cisse (DAL) : Shoulder expected back 2026-12-14
       G.Payton II (GSW) : Knee expected back 2026-12-14
+      A.Sengun (HOU) : Illness expected back 2026-12-14
       J.Brunson (NYK) : Wrist expected back 2026-12-14
-      D.Barlow (PHI) : Knee expected back 2026-12-14
+  statut i | chances ce Gameday 100 | prochain 25 : 7 joueurs
+      J.Tatum (BOS) : Rest expected back 2026-12-16
+      M.Robinson (BOS) : Rest expected back 2026-12-16
+      T.Murphy III (BKN) : Knee expected back 2026-12-16
+      F.VanVleet (HOU) : Knee expected back 2026-12-16
+  statut d | chances ce Gameday 25 | prochain 75 : 3 joueurs
+      L.Dort (ATL) : Shoulder expected back 2026-12-14
+      L.Miller (CHI) : Illness expected back 2026-12-16
+      J.Duren (DET) : Ankle expected back 2026-12-16
   statut i | chances ce Gameday 75 | prochain 25 : 3 joueurs
       T.Haliburton (IND) : Calf expected back 2026-12-16
       K.Murray (SAC) : Ankle expected back 2026-12-16
@@ -888,13 +897,11 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
   statut d | chances ce Gameday 75 | prochain 75 : 2 joueurs
       K.Irving (DAL) : Thumb expected back 2026-12-14
       J.Howard (DAL) : Knee expected back 2026-12-14
-  statut i | chances ce Gameday 25 | prochain 75 : 2 joueurs
-      B.Mathurin (NOP) : Foot expected back 2026-12-14
-      K.Matkovic (NOP) : Achilles expected back 2026-12-14
-  statut d | chances ce Gameday 25 | prochain 75 : 1 joueurs
-      L.Dort (ATL) : Shoulder expected back 2026-12-14
-  statut i | chances ce Gameday 25 | prochain 0 : 1 joueurs
-      F.Wagner (ORL) : Ankle expected back 2026-12-28
+  statut i | chances ce Gameday 25 | prochain 0 : 2 joueurs
+      F.Wagner (ORL) : Ankle expected back 2026-12-23
+      D.Fox (SAS) : Hamstring expected back 2027-01-06
+  statut d | chances ce Gameday 0 | prochain 75 : 1 joueurs
+      J.Jackson Jr. (UTA) : Knee expected back 2026-12-14
 
 ======================================================================
 LIGUE FIRST TEAM
