@@ -854,10 +854,10 @@ CALIBRATION DU MODÈLE (points réels / points attendus, par rang)
   rang 3+  : 3739 joueurs-matchs | réel   18931 / attendu   16018 = 1.18 → facteur appliqué 1.150
   rang ?   :  817 joueurs-matchs | réel    2460 / attendu    3293 = 0.75 → facteur appliqué 0.774
 Erreur restante du modèle par tranche de prix (après la calibration par rang) :
-  10-15 M$  : 1897 joueurs-matchs | réel   59718 / attendu   57124 = 1.05 → facteur appliqué 1.045
-  7-10 M$   : 2636 joueurs-matchs | réel   54296 / attendu   52389 = 1.04 → facteur appliqué 1.036
-  < 7 M$    : 5703 joueurs-matchs | réel   40177 / attendu   38226 = 1.05 → facteur appliqué 1.051
-  ≥ 15 M$   :  595 joueurs-matchs | réel   26836 / attendu   25453 = 1.05 → facteur appliqué 1.053
+  10-15 M$  : 1897 joueurs-matchs | réel   59718 / attendu   57138 = 1.05 → facteur appliqué 1.045
+  7-10 M$   : 2636 joueurs-matchs | réel   54296 / attendu   52415 = 1.04 → facteur appliqué 1.036
+  < 7 M$    : 5703 joueurs-matchs | réel   40177 / attendu   38245 = 1.05 → facteur appliqué 1.050
+  ≥ 15 M$   :  595 joueurs-matchs | réel   26836 / attendu   25459 = 1.05 → facteur appliqué 1.053
 
 Vérification du barème (points du jeu vs formule des projections) :
   Statistiques fournies par le jeu : ['assists', 'blocks', 'can_auto_sub_in', 'can_auto_sub_out', 'in_dreamteam', 'minutes', 'played', 'points_scored', 'rebounds', 'steals', 'total_points']
@@ -872,11 +872,11 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
-  statut i | chances ce Gameday 25 | prochain 25 : 43 joueurs
-      C.McCollum (ATL) : Calf expected back 2026-12-19
-      J.Tatum (BOS) : Rest expected back 2026-12-16
+  statut i | chances ce Gameday 25 | prochain 25 : 36 joueurs
+      C.McCollum (ATL) : Calf expected back 2026-12-26
       P.Pritchard (BOS) : Personal expected back 2026-12-16
-      M.Robinson (BOS) : Rest expected back 2026-12-16
+      M.Wagner (BKN) : Knee expected back 2026-12-18
+      T.Murphy III (BKN) : Knee expected back 2026-12-16
   statut u | chances ce Gameday 0 | prochain 0 : 31 joueurs
       A.Newell (ATL) : Toe expected back 2027-03-17
       K.Gilbert (ATL) : Knee expected back 2027-01-01
@@ -887,26 +887,35 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Gueye (ATL) : Foot expected back 2027-01-07
       C.Wilson (CHI) : Hand expected back 2026-12-21
       N.Tomlin (CLE) : Back expected back 2027-01-06
-  statut u | chances ce Gameday 100 | prochain 100 : 15 joueurs
+  statut u | chances ce Gameday 100 | prochain 100 : 14 joueurs
       I.McKneely (ATL) : -
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut d | chances ce Gameday 100 | prochain 75 : 5 joueurs
+  statut d | chances ce Gameday 100 | prochain 75 : 7 joueurs
+      D.White (BOS) : Rest expected back 2026-12-16
+      E.Mobley (CLE) : Illness expected back 2026-12-15
       P.Washington (DAL) : Hand expected back 2026-12-16
       M.Diawara (NYK) : Calf expected back 2026-12-16
-      C.Gillespie (PHX) : Ankle expected back 2026-12-16
-      T.Camara (POR) : Illness expected back 2026-12-15
-  statut d | chances ce Gameday 75 | prochain 75 : 3 joueurs
+  statut i | chances ce Gameday 100 | prochain 25 : 4 joueurs
+      K.Peat (PHX) : Ankle expected back 2026-12-16
+      Y.Hansen (POR) : Ankle expected back 2026-12-17
+      K.Leonard (TOR) : Knee expected back 2026-12-22
+      D.Peterson (UTA) : Groin expected back 2026-12-23
+  statut d | chances ce Gameday 25 | prochain 75 : 3 joueurs
+      S.de Larrea (DAL) : Knee expected back 2026-12-16
+      F.VanVleet (HOU) : Rest expected back 2026-12-16
+      J.Beringer (MIN) : Knee expected back 2026-12-16
+  statut d | chances ce Gameday 75 | prochain 75 : 2 joueurs
       L.Miller (CHI) : Illness expected back 2026-12-16
       J.Howard (DAL) : Knee expected back 2026-12-16
-      J.Brunson (NYK) : Wrist expected back 2026-12-14
+  statut i | chances ce Gameday 25 | prochain 0 : 2 joueurs
+      D.Lillard (POR) : Calf expected back 2027-01-02
+      T.Vukcevic (WAS) : Hip expected back 2026-12-26
   statut i | chances ce Gameday 75 | prochain 25 : 1 joueurs
       A.Sengun (HOU) : Illness expected back 2026-12-16
-  statut d | chances ce Gameday 25 | prochain 75 : 1 joueurs
-      J.Beringer (MIN) : Knee expected back 2026-12-16
-  statut i | chances ce Gameday 100 | prochain 25 : 1 joueurs
-      K.Peat (PHX) : Ankle expected back 2026-12-16
+  statut u | chances ce Gameday 100 | prochain 0 : 1 joueurs
+      L.Lovering (MEM) : Toe expected back 2026-12-15
 
 ======================================================================
 LIGUE FIRST TEAM
