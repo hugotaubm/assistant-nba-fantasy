@@ -872,11 +872,11 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
-  statut i | chances ce Gameday 25 | prochain 25 : 36 joueurs
+  statut i | chances ce Gameday 25 | prochain 25 : 32 joueurs
       C.McCollum (ATL) : Calf expected back 2026-12-26
       P.Pritchard (BOS) : Personal expected back 2026-12-16
       M.Wagner (BKN) : Knee expected back 2026-12-18
-      T.Murphy III (BKN) : Knee expected back 2026-12-16
+      K.Knueppel (CHA) : Hamstring expected back 2026-12-18
   statut u | chances ce Gameday 0 | prochain 0 : 31 joueurs
       A.Newell (ATL) : Toe expected back 2027-03-17
       K.Gilbert (ATL) : Knee expected back 2027-01-01
@@ -892,30 +892,34 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
+  statut i | chances ce Gameday 100 | prochain 25 : 8 joueurs
+      J.Furphy (IND) : Knee expected back 2026-12-17
+      Y.Niederhäuser (LAC) : Toe expected back 2026-12-18
+      M.Diawara (NYK) : Calf expected back 2026-12-18
+      C.Gillespie (PHX) : Ankle expected back 2026-12-18
   statut d | chances ce Gameday 100 | prochain 75 : 7 joueurs
       D.White (BOS) : Rest expected back 2026-12-16
       E.Mobley (CLE) : Illness expected back 2026-12-15
       P.Washington (DAL) : Hand expected back 2026-12-16
-      M.Diawara (NYK) : Calf expected back 2026-12-16
-  statut i | chances ce Gameday 100 | prochain 25 : 4 joueurs
-      K.Peat (PHX) : Ankle expected back 2026-12-16
-      Y.Hansen (POR) : Ankle expected back 2026-12-17
-      K.Leonard (TOR) : Knee expected back 2026-12-22
-      D.Peterson (UTA) : Groin expected back 2026-12-23
+      N.Jovic (MIA) : Elbow expected back 2026-12-16
+  statut i | chances ce Gameday 25 | prochain 0 : 4 joueurs
+      J.Isaac (ORL) : Knee expected back 2026-12-29
+      N.Penda (ORL) : Hamstring expected back 2027-01-06
+      D.Lillard (POR) : Calf expected back 2027-01-02
+      T.Vukcevic (WAS) : Hip expected back 2026-12-26
   statut d | chances ce Gameday 25 | prochain 75 : 3 joueurs
       S.de Larrea (DAL) : Knee expected back 2026-12-16
-      F.VanVleet (HOU) : Rest expected back 2026-12-16
+      D.Green (GSW) : Shoulder expected back 2026-12-16
       J.Beringer (MIN) : Knee expected back 2026-12-16
   statut d | chances ce Gameday 75 | prochain 75 : 2 joueurs
       L.Miller (CHI) : Illness expected back 2026-12-16
       J.Howard (DAL) : Knee expected back 2026-12-16
-  statut i | chances ce Gameday 25 | prochain 0 : 2 joueurs
-      D.Lillard (POR) : Calf expected back 2027-01-02
-      T.Vukcevic (WAS) : Hip expected back 2026-12-26
   statut i | chances ce Gameday 75 | prochain 25 : 1 joueurs
       A.Sengun (HOU) : Illness expected back 2026-12-16
   statut u | chances ce Gameday 100 | prochain 0 : 1 joueurs
       L.Lovering (MEM) : Toe expected back 2026-12-15
+  statut i | chances ce Gameday 25 | prochain 75 : 1 joueurs
+      D.Harper (SAS) : Ankle expected back 2026-12-16
 
 ======================================================================
 LIGUE FIRST TEAM

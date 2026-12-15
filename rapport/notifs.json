@@ -283,8 +283,11 @@
   "a": "2026-12-14T21:07:57.039577+00:00"
  },
  "53": {
-  "resume": "✅ D.Avdija, S.Cissoko, V.Wembanyama\n🔁 Aucun transfert\n⭐ Capitaine : activer sur V.Wembanyama\n⚠️ Active le capitaine le Day 2 sur V.Wembanyama",
-  "resume_envoye": "✅ D.Avdija, S.Cissoko, V.Wembanyama\n🔁 Aucun transfert\n⭐ Capitaine : activer sur V.Wembanyama\n⚠️ Active le capitaine le Day 2 sur V.Wembanyama",
-  "a": "2026-12-15T22:04:58.993466+00:00"
+  "resume": "✅ D.Avdija, S.Cissoko, V.Wembanyama\n🔁 Aucun transfert\n⭐ Capitaine : activer sur V.Wembanyama\n⚠️ Active le capitaine ce soir sur V.Wembanyama",
+  "resume_envoye": "✅ D.Avdija, S.Cissoko, V.Wembanyama\n🔁 Aucun transfert\n⭐ Capitaine : activer sur V.Wembanyama\n⚠️ Active le capitaine ce soir sur V.Wembanyama",
+  "a": "2026-12-15T22:04:58.993466+00:00",
+  "c": [
+   "Active le capitaine ce soir sur V.Wembanyama"
+  ]
  }
 }
