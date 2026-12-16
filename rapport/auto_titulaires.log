@@ -416,3 +416,8 @@ Lecture de ton équipe impossible (403) : rien n'est envoyé.
 16/12 01:09 Gameweek 9 - Day 2 : cinq déjà en place
 16/12 01:19 Gameweek 9 - Day 2 : cinq déjà en place
 16/12 01:29 Gameweek 9 - Day 2 : cinq déjà en place
+16/12 22:02 Gameweek 9 - Day 3 : nouveau cinq C.Flagg, Y.Lendeborg, C.Spencer, D.Acuff Jr., V.Wembanyama
+Avant : titulaires C.Spencer, D.Acuff Jr., B.Hyland, V.Wembanyama, C.Flagg | banc D.Avdija, A.Mitchell, J.Smith, S.Cissoko, Y.Lendeborg
+POST my-team : 200
+Après (relu sur le site) : titulaires C.Spencer, D.Acuff Jr., C.Flagg, Y.Lendeborg, V.Wembanyama | banc B.Hyland, D.Avdija, A.Mitchell, J.Smith, S.Cissoko
+✅ Changement confirmé sur le site

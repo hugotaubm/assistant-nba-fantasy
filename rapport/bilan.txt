@@ -832,8 +832,8 @@ Projetés ≥ 20 pts mais 0 minute (absents / pas utilisés) : 1487 sur 6310
   - L.Doncic (LAL) (event 52) : projeté 65.5, statut actuel i, news : Calf expected back 2026-12-16
   - G.Antetokounmpo (MIA) (event 33) : projeté 60.2, statut actuel a, news : -
   - G.Antetokounmpo (MIA) (event 47) : projeté 60.2, statut actuel a, news : -
-  - V.Wembanyama (SAS) (event 34) : projeté 58.9, statut actuel a, news : -
-  - V.Wembanyama (SAS) (event 40) : projeté 58.9, statut actuel a, news : -
+  - V.Wembanyama (SAS) (event 34) : projeté 58.9, statut actuel d, news : Lower Body expected back 2026-12-16
+  - V.Wembanyama (SAS) (event 40) : projeté 58.9, statut actuel d, news : Lower Body expected back 2026-12-16
   - C.Cunningham (DET) (event 29) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-27
   - C.Cunningham (DET) (event 35) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-27
   - C.Cunningham (DET) (event 37) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-27
@@ -869,9 +869,9 @@ CALIBRATION DU MODÈLE (points réels / points attendus, par rang)
   rang 3+  : 3757 joueurs-matchs | réel   18997 / attendu   16072 = 1.18 → facteur appliqué 1.150
   rang ?   :  821 joueurs-matchs | réel    2476 / attendu    3304 = 0.75 → facteur appliqué 0.776
 Erreur restante du modèle par tranche de prix (après la calibration par rang) :
-  10-15 M$  : 1902 joueurs-matchs | réel   59948 / attendu   57312 = 1.05 → facteur appliqué 1.046
-  7-10 M$   : 2652 joueurs-matchs | réel   54558 / attendu   52715 = 1.03 → facteur appliqué 1.035
-  < 7 M$    : 5733 joueurs-matchs | réel   40393 / attendu   38424 = 1.05 → facteur appliqué 1.051
+  10-15 M$  : 1902 joueurs-matchs | réel   59948 / attendu   57313 = 1.05 → facteur appliqué 1.046
+  7-10 M$   : 2652 joueurs-matchs | réel   54558 / attendu   52720 = 1.03 → facteur appliqué 1.035
+  < 7 M$    : 5733 joueurs-matchs | réel   40393 / attendu   38428 = 1.05 → facteur appliqué 1.051
   ≥ 15 M$   :  600 joueurs-matchs | réel   27079 / attendu   25703 = 1.05 → facteur appliqué 1.053
 
 Vérification du barème (points du jeu vs formule des projections) :
@@ -887,11 +887,11 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
-  statut i | chances ce Gameday 25 | prochain 25 : 41 joueurs
+  statut i | chances ce Gameday 25 | prochain 25 : 37 joueurs
       C.McCollum (ATL) : Calf expected back 2026-12-26
-      P.Pritchard (BOS) : Personal expected back 2026-12-16
       M.Wagner (BKN) : Knee expected back 2026-12-18
       K.Knueppel (CHA) : Hamstring expected back 2026-12-18
+      T.Biberovic (DAL) : Heel expected back 2026-12-22
   statut u | chances ce Gameday 0 | prochain 0 : 32 joueurs
       A.Newell (ATL) : Toe expected back 2027-03-17
       K.Gilbert (ATL) : Knee expected back 2027-01-01
@@ -907,13 +907,28 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut d | chances ce Gameday 75 | prochain 75 : 11 joueurs
-      D.White (BOS) : Rest expected back 2026-12-16
-      D.Sharpe (BKN) : Knee expected back 2026-12-16
-      L.Miller (CHI) : Illness expected back 2026-12-16
-      P.Washington (DAL) : Hand expected back 2026-12-16
-  statut i | chances ce Gameday 75 | prochain 75 : 1 joueurs
+  statut d | chances ce Gameday 100 | prochain 75 : 5 joueurs
+      I.Joe (DET) : Illness expected back 2026-12-16
+      S.Curry (GSW) : Elbow expected back 2026-12-16
+      B.Hyland (MIN) : Lower Leg expected back 2026-12-16
+      V.Wembanyama (SAS) : Lower Body expected back 2026-12-16
+  statut i | chances ce Gameday 75 | prochain 75 : 4 joueurs
+      P.Washington (DAL) : Finger expected back 2026-12-17
+      J.Howard (DAL) : Knee expected back 2026-12-17
+      S.de Larrea (DAL) : Knee expected back 2026-12-17
       D.Harper (SAS) : Ankle expected back 2026-12-16
+  statut i | chances ce Gameday 75 | prochain 25 : 3 joueurs
+      D.White (BOS) : Rest expected back 2026-12-18
+      N.Ament (MIL) : Back expected back 2026-12-18
+      J.Beringer (MIN) : Knee expected back 2026-12-25
+  statut i | chances ce Gameday 100 | prochain 25 : 3 joueurs
+      K.Jakučionis (MIL) : Not Injury Related expected back 2026-12-18
+      L.Philon (PHI) : Illness expected back 2026-12-17
+      T.Harris (SAS) : Calf expected back 2026-12-18
+  statut d | chances ce Gameday 75 | prochain 75 : 1 joueurs
+      D.Green (GSW) : Shoulder expected back 2026-12-16
+  statut d | chances ce Gameday 100 | prochain 0 : 1 joueurs
+      A.Johnson (NOP) : Knee expected back 2026-12-27
 
 ======================================================================
 LIGUE FIRST TEAM
