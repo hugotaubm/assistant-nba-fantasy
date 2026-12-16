@@ -1,29 +1,26 @@
-Calcul lancé le 16/12/2026 à 22:00:28
+Calcul lancé le 16/12/2026 à 23:44:12
 ----------------------------------------
 Récupération des données…
 Optimisation (jusqu'à deux minutes)…
-  (force des conseils : 74 s)
+  (force des conseils : 55 s)
 
 === Gameweek 9 — prochaine deadline : Gameweek 9 - Day 3 le jeu. 17/12 00h30 (heure de Paris) ===
 Équipe lue depuis : my-team (connecté, à jour en direct) | Banque : 0.8 M$ | Transferts gratuits restants : 0 | Capitaine dispo : oui
 
 ⚠ À CORRIGER SUR LE SITE AVANT LA DEADLINE
-  - Y.Lendeborg joue le Day 3 mais est sur ton banc (conseillé titulaire)
-  - Ordre du banc : mets B.Hyland en 1er remplaçant (D.Avdija ne joue pas le Day 3) pour le remplacement automatique
   - Active le capitaine le Day 3 sur C.Flagg
 
-Changements depuis le calcul de 12h54 : capitaine : C.Flagg. Raison probable : V.Wembanyama : Lower Body expected back 2026-12-16.
-Wildcard (indicatif) : une équipe refaite avant la prochaine deadline rapporterait +99 pts sur cette semaine et la suivante, avec 3 joueur(s) changé(s) (A.Thompson (DET), A.Wiggins (ATL), T.Brazile (DEN)) → garde-la (seuil conseillé : +347 pts). Seuil du moment : +347 pts (il baisse jusqu'à +150 à la fin de la fenêtre, le dim. 07/02 20h30, car la wildcard est perdue si elle n'est pas jouée ; au début, le garder vaut cher en cas de série de blessures).
+Wildcard (indicatif) : une équipe refaite avant la prochaine deadline rapporterait +105 pts sur cette semaine et la suivante, avec 3 joueur(s) changé(s) (A.Thompson (DET), A.Wiggins (ATL), T.Brazile (DEN)) → garde-la (seuil conseillé : +347 pts). Seuil du moment : +347 pts (il baisse jusqu'à +150 à la fin de la fenêtre, le dim. 07/02 20h30, car la wildcard est perdue si elle n'est pas jouée ; au début, le garder vaut cher en cas de série de blessures).
 ⭐ All-Star (si c'est bien « budget illimité pour un Gameday, puis retour à ton équipe ») : gain par soir GW9 Day 3 (26 équipes) -39 | GW9 Day 4 (6 équipes) +129 | GW9 Day 5 (24 équipes) +43 | GW9 Day 6 (8 équipes) +102 | GW9 Day 7 (20 équipes) +49. Meilleur soir : GW9 Day 4, 258 pts attendus au lieu de 129, avec N.Jokic, C.Flagg, D.Avdija, T.Maxey, J.Murray.
 🏆 Ligue First Team : 68e sur 649, 12 pts du rang juste devant, 953 pts du 1er · devant toi, 64 sur 67 ont déjà joué leur wildcard et 46 leur All-Star · tes joueurs chez les 67 équipes devant toi : D.Acuff Jr. 60, Y.Lendeborg 59, V.Wembanyama 58, D.Avdija 38, S.Cissoko 37, C.Flagg 37, C.Spencer 32, B.Hyland 15, J.Smith 3, A.Mitchell 1
 📅 Jours creux du plan conseillé — semaine suivante : Day 4 1 vide(s) | semaine d'après (Gameweek 11, sans transfert) : 33 matchs pour ton effectif, 6 place(s) vide(s) ; joueurs dispo par jour : 2-6-4-4-4-6-7
-🧩 Combler les 1 place(s) vide(s) de la semaine suivante est possible : Day 2 : D.Acuff Jr. → A.Thompson, J.Smith → A.Mara. Semaine suivante +21 pts, au total -46 pts par rapport au plan conseillé (cette semaine + suivante pondérée).
+🧩 Combler les 1 place(s) vide(s) de la semaine suivante est possible : Day 2 : D.Acuff Jr. → A.Thompson, J.Smith → A.Mara. Semaine suivante +14 pts, au total -51 pts par rapport au plan conseillé (cette semaine + suivante pondérée).
 🛡️ Effet adversaire (points fantasy concédés par poste, déjà dans les prévisions) — face aux arrières, les plus perméables : MIA +10 %, NOP +7 %, LAL +6 % ; les plus dures : DET -10 %, BOS -10 %, NYK -7 % | face aux intérieurs, les plus perméables : ATL +8 %, CHI +7 %, MIL +7 % ; les plus dures : SAS -8 %, MIA -6 %, LAL -5 %
-📉 Vont perdre des minutes (retour d'un coéquipier blessé) : G.Bitadze (ORL) -34 % dès le 23/12 (retour : F.Wagner, P.Banchero) ; D.Gafford (DAL) -23 % dès le 17/12 (retour : D.Lively II, P.Washington) ; N.Essengue (CHI) -21 % dès le 21/12 (retour : C.Wilson) ; T.da Silva (ORL) -21 % dès le 23/12 (retour : F.Wagner, P.Banchero) ; L.Shamet (NYK) -19 % dès le 18/12 (retour : J.Clarkson, M.McBride) ; J.Smith (CHI) -19 % dès le 21/12 (retour : C.Wilson) ; I.Joe (DET) -15 % dès le 27/12 (retour : C.Cunningham) ; D.Robinson (DET) -12 % dès le 27/12 (retour : P.Reed, T.Prince)
-📈 Profitent d'une blessure (minutes libérées) : C.Kispert (ATL) +60 % sur 6 j. (absent : A.Newell, J.Johnson, M.Gueye) ; J.Clark (MIN) +48 % sur 6 j. (absent : A.Edwards, D.DiVincenzo, T.Shannon Jr.) ; J.Sims (MIL) +48 % sur 6 j. (absent : J.Jaquez Jr., M.Turner, N.Ament) ; I.Collier (UTA) +45 % sur 6 j. (absent : D.Peterson, J.Green) ; G.Santos (GSW) +43 % sur 7 j. (absent : J.Butler, K.Porzingis) ; D.Finney-Smith (ATL) +41 % sur 6 j. (absent : A.Newell, J.Johnson, M.Gueye) ; C.Martin (DAL) +40 % sur 3 j. (absent : D.Lively II, P.Washington) ; J.Wells (MEM) +37 % sur 7 j. (absent : C.Boozer, G.Jackson)
+📉 Vont perdre des minutes (retour d'un coéquipier blessé) : G.Bitadze (ORL) -34 % dès le 23/12 (retour : F.Wagner, P.Banchero) ; D.Gafford (DAL) -23 % dès le 17/12 (retour : D.Lively II, P.Washington) ; T.da Silva (ORL) -21 % dès le 23/12 (retour : F.Wagner, P.Banchero) ; L.Shamet (NYK) -19 % dès le 18/12 (retour : J.Clarkson, M.McBride) ; I.Joe (DET) -15 % dès le 27/12 (retour : C.Cunningham) ; D.Robinson (DET) -12 % dès le 27/12 (retour : P.Reed, T.Prince)
+📈 Profitent d'une blessure (minutes libérées) : C.Kispert (ATL) +60 % sur 6 j. (absent : A.Newell, J.Johnson, M.Gueye) ; J.Clark (MIN) +48 % sur 6 j. (absent : A.Edwards, D.DiVincenzo, T.Shannon Jr.) ; J.Sims (MIL) +48 % sur 6 j. (absent : J.Jaquez Jr., M.Turner, N.Ament) ; D.Melton (GSW) +47 % sur 7 j. (absent : M.Moody, S.Curry) ; I.Collier (UTA) +45 % sur 6 j. (absent : D.Peterson, J.Green) ; G.Santos (GSW) +43 % sur 7 j. (absent : J.Butler, K.Porzingis) ; D.Finney-Smith (ATL) +41 % sur 6 j. (absent : A.Newell, J.Johnson, M.Gueye) ; C.Martin (DAL) +40 % sur 3 j. (absent : D.Lively II, P.Washington)
 ⚠ ALERTES
-  - B.Hyland (MIN) : Lower Leg expected back 2026-12-16 | ESPN (Day-To-Day) : Hyland (shin) is listed as questionable for Wednesday's game against the Lakers. (chance de jouer 85 %)
   - V.Wembanyama (SAS) : Lower Body expected back 2026-12-16 | ESPN (Day-To-Day) : Wembanyama (right glute contusion) is questionable for Wednesday's game in Toronto, per Jared Weiss of The Athletic. (chance de jouer 85 %)
+  - B.Hyland (MIN) : Lower Leg expected back 2026-12-16 | ESPN (Day-To-Day) : Hyland (shin) is listed as questionable for Wednesday's game against the Lakers. (chance de jouer 85 %)
 
 ▶ CINQ DE DÉPART POUR LE PROCHAIN GAMEDAY
   BC  C.Spencer (MEM)              proj. 38.3
@@ -37,7 +34,7 @@ Wildcard (indicatif) : une équipe refaite avant la prochaine deadline rapporter
   Prévu la semaine suivante (indicatif) : Day 2 : S.Cissoko→A.Thompson, D.Avdija→K.George
 
 ▶ TES JOUEURS, DU MOINS UTILE AU PLUS UTILE (points attendus ; semaine suivante pondérée × 0.8)
-  J.Smith (CHI)                 8.0 M$ | 29.2 pts/match, fiabilité 0.87 | cette semaine 3 m.   78 pts | suivante 3 m.   61 pts | 15.8 pts/M$
+  J.Smith (CHI)                 8.0 M$ | 29.2 pts/match, fiabilité 0.87 | cette semaine 3 m.   78 pts | suivante 3 m.   81 pts | 17.8 pts/M$
   D.Avdija (POR)               14.7 M$ | 52.7 pts/match, fiabilité 0.92 | cette semaine 2 m.   99 pts | suivante 4 m.  203 pts | 17.8 pts/M$
   V.Wembanyama (SAS)           19.7 M$ | 69.9 pts/match, fiabilité 0.92 | cette semaine 3 m.  168 pts | suivante 4 m.  237 pts | 18.2 pts/M$
   A.Mitchell (OKC)              9.0 M$ | 35.2 pts/match, fiabilité 0.79 | cette semaine 3 m.   86 pts | suivante 4 m.  113 pts | 19.6 pts/M$
@@ -60,7 +57,7 @@ Wildcard (indicatif) : une équipe refaite avant la prochaine deadline rapporter
   Day 2  deadline mer. 23/12 00h30 : C.Flagg, A.Thompson, Y.Lendeborg, A.Mitchell, K.George  [~213 pts] ← après S.Cissoko→A.Thompson, D.Avdija→K.George
   Day 3  deadline jeu. 24/12 00h30 : C.Flagg (B2B), A.Thompson (B2B), Y.Lendeborg (B2B), D.Acuff Jr., V.Wembanyama  [~252 pts]
   Day 4  deadline ven. 25/12 17h30 : Y.Lendeborg, B.Hyland, A.Mitchell, V.Wembanyama  (1 place(s) vide(s))  [~162 pts]
-  Day 5  deadline sam. 26/12 18h30 : J.Smith, C.Flagg, A.Thompson, C.Spencer, K.George  [~202 pts]
+  Day 5  deadline sam. 26/12 18h30 : J.Smith, C.Flagg, A.Thompson, C.Spencer, K.George  [~210 pts]
   Day 6  deadline dim. 27/12 21h00 : A.Thompson (B2B), Y.Lendeborg, D.Acuff Jr., V.Wembanyama, K.George (B2B)  [~235 pts]
 
 Projection Gameweek (jours restants) : ~1040 pts  |  sans transfert : ~1040 pts
@@ -68,4 +65,4 @@ Sources : joueurs = en ligne, calendrier (fantasy) = en ligne, calendrier (NBA) 
 
 Rapport enregistré : /home/runner/work/assistant-nba-fantasy/assistant-nba-fantasy/rapport.html
 ----------------------------------------
-Terminé le 16/12/2026 à 22:01:56 (code de sortie : 0)
+Terminé le 16/12/2026 à 23:45:11 (code de sortie : 0)

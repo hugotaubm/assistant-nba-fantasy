@@ -291,8 +291,11 @@
   ]
  },
  "54": {
-  "resume": "✅ C.Flagg, Y.Lendeborg, C.Spencer, D.Acuff Jr., V.Wembanyama (B2B)\n🔁 Aucun transfert\n⭐ Capitaine : activer sur C.Flagg\n⚠️ Y.Lendeborg joue le Day 3 mais est sur ton banc (conseillé titulaire)\n⚠️ Ordre du banc : mets B.Hyland en 1er remplaçant (D.Avdija ne joue pas le Day 3) pour le remplacement automatique\n⚠️ Active le capitaine le Day 3 sur C.Flagg",
-  "resume_envoye": "✅ C.Flagg, Y.Lendeborg, C.Spencer, D.Acuff Jr., V.Wembanyama (B2B)\n🔁 Aucun transfert\n⭐ Capitaine : activer sur C.Flagg\n⚠️ Y.Lendeborg joue le Day 3 mais est sur ton banc (conseillé titulaire)\n⚠️ Ordre du banc : mets B.Hyland en 1er remplaçant (D.Avdija ne joue pas le Day 3) pour le remplacement automatique\n⚠️ Active le capitaine le Day 3 sur C.Flagg",
-  "a": "2026-12-16T21:00:28.192523+00:00"
+  "resume": "✅ C.Flagg, Y.Lendeborg, C.Spencer, D.Acuff Jr., V.Wembanyama (B2B)\n🔁 Aucun transfert\n⭐ Capitaine : activer sur C.Flagg\n⚠️ Active le capitaine le Day 3 sur C.Flagg",
+  "resume_envoye": "✅ C.Flagg, Y.Lendeborg, C.Spencer, D.Acuff Jr., V.Wembanyama (B2B)\n🔁 Aucun transfert\n⭐ Capitaine : activer sur C.Flagg\n⚠️ Active le capitaine le Day 3 sur C.Flagg",
+  "a": "2026-12-16T21:00:28.192523+00:00",
+  "c": [
+   "Active le capitaine le Day 3 sur C.Flagg"
+  ]
  }
 }

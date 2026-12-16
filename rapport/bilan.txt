@@ -900,7 +900,7 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
   statut i | chances ce Gameday 0 | prochain 0 : 28 joueurs
       J.Johnson (ATL) : Ankle expected back 2026-12-26
       M.Gueye (ATL) : Foot expected back 2027-01-07
-      C.Wilson (CHI) : Hand expected back 2026-12-21
+      C.Wilson (CHI) : Hand expected back 2027-01-02
       N.Tomlin (CLE) : Back expected back 2027-01-06
   statut u | chances ce Gameday 100 | prochain 100 : 14 joueurs
       I.McKneely (ATL) : -
@@ -909,7 +909,7 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       J.Poulakidas (DAL) : -
   statut d | chances ce Gameday 100 | prochain 75 : 5 joueurs
       I.Joe (DET) : Illness expected back 2026-12-16
-      S.Curry (GSW) : Elbow expected back 2026-12-16
+      Q.Post (MEM) : Ankle expected back 2026-12-16
       B.Hyland (MIN) : Lower Leg expected back 2026-12-16
       V.Wembanyama (SAS) : Lower Body expected back 2026-12-16
   statut i | chances ce Gameday 75 | prochain 75 : 4 joueurs
@@ -917,18 +917,23 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       J.Howard (DAL) : Knee expected back 2026-12-17
       S.de Larrea (DAL) : Knee expected back 2026-12-17
       D.Harper (SAS) : Ankle expected back 2026-12-16
+  statut i | chances ce Gameday 100 | prochain 25 : 4 joueurs
+      S.Curry (GSW) : Elbow expected back 2026-12-18
+      K.Jakučionis (MIL) : Not Injury Related expected back 2026-12-18
+      L.Philon (PHI) : Illness expected back 2026-12-17
+      T.Harris (SAS) : Calf expected back 2026-12-18
   statut i | chances ce Gameday 75 | prochain 25 : 3 joueurs
       D.White (BOS) : Rest expected back 2026-12-18
       N.Ament (MIL) : Back expected back 2026-12-18
       J.Beringer (MIN) : Knee expected back 2026-12-25
-  statut i | chances ce Gameday 100 | prochain 25 : 3 joueurs
-      K.Jakučionis (MIL) : Not Injury Related expected back 2026-12-18
-      L.Philon (PHI) : Illness expected back 2026-12-17
-      T.Harris (SAS) : Calf expected back 2026-12-18
+  statut i | chances ce Gameday 100 | prochain 75 : 1 joueurs
+      T.Lawal (DAL) : Ankle expected back 2026-12-17
   statut d | chances ce Gameday 75 | prochain 75 : 1 joueurs
       D.Green (GSW) : Shoulder expected back 2026-12-16
   statut d | chances ce Gameday 100 | prochain 0 : 1 joueurs
       A.Johnson (NOP) : Knee expected back 2026-12-27
+  statut d | chances ce Gameday 25 | prochain 75 : 1 joueurs
+      D.Wade (PHI) : Hamstring expected back 2026-12-17
 
 ======================================================================
 LIGUE FIRST TEAM
