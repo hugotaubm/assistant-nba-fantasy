@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-15T23:47:30.032816+00:00",
+ "lu": "2026-12-16T11:53:44.484612+00:00",
  "joueurs": {
   "cj mccollum": {
    "nom": "CJ McCollum",
@@ -64,6 +64,15 @@
    "commentaire": "White (rest) is listed as doubtful for Wednesday's game against Washington, per Justin Turpin of WEEI.com.",
    "date": "2026-12-15"
   },
+  "day ron sharpe": {
+   "nom": "Day'Ron Sharpe",
+   "statut": "Day-To-Day",
+   "blessure": "Left Leg Knee",
+   "retour_espn": "2026-12-16",
+   "retour_commentaire": null,
+   "commentaire": "Sharpe is probable to play Wednesday against the Mavs due to soreness in his left knee, Erik Slater of ClutchPoints.com reports.",
+   "date": "2026-12-15"
+  },
   "moritz wagner": {
    "nom": "Moritz Wagner",
    "statut": "Out",
@@ -108,15 +117,6 @@
    "retour_commentaire": null,
    "commentaire": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",
    "date": "2026-12-10"
-  },
-  "evan mobley": {
-   "nom": "Evan Mobley",
-   "statut": "Day-To-Day",
-   "blessure": "Other Illness",
-   "retour_espn": "2026-12-15",
-   "retour_commentaire": null,
-   "commentaire": "Mobley (illness) has been downgraded to questionable for Tuesday's game against the Spurs.",
-   "date": "2026-12-15"
   },
   "nae qwan tomlin": {
    "nom": "Nae'Qwan Tomlin",
@@ -322,7 +322,7 @@
    "blessure": "Right Leg Toe",
    "retour_espn": "2026-12-18",
    "retour_commentaire": null,
-   "commentaire": "Niederhauser (toe) has been ruled out for Thursday's game against the Rockets, Tomer Azarly of ClutchPoints.com reports.",
+   "commentaire": "Niederhauser (toe) has been ruled out for Wednesday's game against the Hornets.",
    "date": "2026-12-15"
   },
   "bradley beal": {
@@ -674,7 +674,7 @@
    "retour_espn": "2026-12-16",
    "retour_commentaire": null,
    "commentaire": "Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
-   "date": "2026-12-15"
+   "date": "2026-12-16"
   },
   "koa peat": {
    "nom": "Koa Peat",
@@ -730,15 +730,6 @@
    "commentaire": "Holiday (shoulder) has been ruled out for Tuesday's game against the Nuggets.",
    "date": "2026-12-15"
   },
-  "toumani camara": {
-   "nom": "Toumani Camara",
-   "statut": "Day-To-Day",
-   "blessure": "Other Illness",
-   "retour_espn": "2026-12-15",
-   "retour_commentaire": null,
-   "commentaire": "Camara (illness) is listed as questionable for Tuesday's game against the Nuggets.",
-   "date": "2026-12-15"
-  },
   "vit krejci": {
    "nom": "Vit Krejci",
    "statut": "Out",
@@ -781,7 +772,7 @@
    "blessure": "Right Leg Ankle",
    "retour_espn": "2026-12-16",
    "retour_commentaire": null,
-   "commentaire": "Harper (ankle) is questionable for Tuesday's game versus Cleveland, Jared Weiss of The Athletic reports.",
+   "commentaire": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
    "date": "2026-12-15"
   },
   "luke kornet": {
