@@ -902,11 +902,11 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
-  statut i | chances ce Gameday 25 | prochain 25 : 40 joueurs
+  statut i | chances ce Gameday 25 | prochain 25 : 35 joueurs
       C.McCollum (ATL) : Calf expected back 2026-12-26
-      D.White (BOS) : Rest expected back 2026-12-18
-      M.Wagner (BKN) : Knee expected back 2026-12-23
       K.Knueppel (CHA) : Hamstring expected back 2026-12-21
+      T.Biberovic (DAL) : Heel expected back 2026-12-22
+      S.Jones (DEN) : Thumb expected back 2026-12-23
   statut u | chances ce Gameday 0 | prochain 0 : 32 joueurs
       A.Newell (ATL) : Toe expected back 2027-03-17
       K.Gilbert (ATL) : Knee expected back 2027-01-01
@@ -922,28 +922,31 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut d | chances ce Gameday 100 | prochain 75 : 10 joueurs
-      N.Essengue (CHI) : Neck expected back 2026-12-18
-      A.Gordon (DEN) : Not Injury Related expected back 2026-12-18
-      Z.Nnaji (DEN) : Not Injury Related expected back 2026-12-18
-      S.Adams (HOU) : Back expected back 2026-12-18
-  statut i | chances ce Gameday 100 | prochain 25 : 7 joueurs
+  statut i | chances ce Gameday 100 | prochain 25 : 12 joueurs
       P.Pritchard (BOS) : Personal expected back 2026-12-18
-      P.George (BOS) : Knee expected back 2026-12-18
+      C.White (CHA) : Calf expected back 2026-12-18
       K.Irving (DAL) : Knee expected back 2026-12-19
-      D.Jones Jr. (LAC) : Not Injury Related expected back 2026-12-19
-  statut i | chances ce Gameday 75 | prochain 25 : 4 joueurs
+      A.Gordon (DEN) : Not Injury Related expected back 2026-12-20
+  statut d | chances ce Gameday 100 | prochain 75 : 6 joueurs
+      B.Scheierman (BOS) : Rest expected back 2026-12-18
+      N.Essengue (CHI) : Neck expected back 2026-12-18
+      S.Adams (HOU) : Back expected back 2026-12-18
+      T.McConnell (IND) : Hamstring expected back 2026-12-17
+  statut i | chances ce Gameday 75 | prochain 25 : 5 joueurs
       J.Howard (DAL) : Knee expected back 2026-12-19
+      S.de Larrea (DAL) : Knee expected back 2026-12-19
       D.Melton (GSW) : Knee expected back 2026-12-18
       Q.Post (MEM) : Ankle expected back 2026-12-18
-      B.Hyland (MIN) : Lower Leg expected back 2026-12-18
-  statut i | chances ce Gameday 75 | prochain 75 : 2 joueurs
-      S.de Larrea (DAL) : Knee expected back 2026-12-17
+  statut d | chances ce Gameday 25 | prochain 75 : 2 joueurs
+      M.Wagner (BKN) : Knee expected back 2026-12-18
+      P.Reed (DET) : Ankle expected back 2026-12-18
+  statut d | chances ce Gameday 75 | prochain 75 : 2 joueurs
+      D.Green (GSW) : Abdomen expected back 2026-12-18
+      D.Wade (PHI) : Hamstring expected back 2026-12-17
+  statut i | chances ce Gameday 75 | prochain 75 : 1 joueurs
       T.Lawal (DAL) : Ankle expected back 2026-12-17
   statut d | chances ce Gameday 0 | prochain 0 : 1 joueurs
       A.Johnson (NOP) : Knee expected back 2026-12-27
-  statut d | chances ce Gameday 75 | prochain 75 : 1 joueurs
-      D.Wade (PHI) : Hamstring expected back 2026-12-17
   statut i | chances ce Gameday 25 | prochain 0 : 1 joueurs
       K.Leonard (TOR) : Knee expected back 2027-02-26
 
