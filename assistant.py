@@ -1862,8 +1862,11 @@ def main():
         avant = h[-2]["rang"] - d_["rang"] if len(h) > 1 else 0
         jk = lg.get("jokers") or {}
         allstar = ((lg.get("jetons") or {}).get("par_chip") or {}).get("rich", {}).get("equipes", 0)
-        jk_txt = (f" · devant toi, {jk['joues']} sur {jk['lus']} ont déjà joué leur wildcard et {allstar} leur All-Star"
-                  if jk.get("lus") else "")
+        jk_txt = ((f" · devant toi, {jk.get('joues_fenetre', 0)} sur {jk['lus']} ont déjà joué la wildcard de la période en cours"
+                   f" ({jk['joues']} en ont joué au moins une depuis le début) et {allstar} leur All-Star")
+                  if jk.get("lus") and jk.get("fenetre") else
+                  (f" · devant toi, {jk['joues']} sur {jk['lus']} ont déjà joué une wildcard et {allstar} leur All-Star"
+                   if jk.get("lus") else ""))
         pos_ = lg.get("possession") or {}
         if pos_.get("lus"):
             communs = sorted(((pos_["compte"].get(str(q), 0), joueurs[q]["nom"]) for q in equipe), reverse=True)

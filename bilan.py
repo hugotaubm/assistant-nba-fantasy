@@ -309,7 +309,17 @@ def ligue(cfg):
     # Chips déjà joués (wildcard, All-Star = « rich », capitaine…) par les équipes devant toi, d'après
     # l'historique public de chaque équipe, une fois par jour. Seuls les totaux sont gardés.
     jk = hist.get("jetons") or {}
-    if jk.get("date") != point["date"]:
+    # fenêtre de wildcard en cours (le jeu en donne une par période) : on compte aussi qui a déjà joué CELLE-CI
+    try:
+        b_ = get("bootstrap-static/")
+        maint_ = datetime.now(timezone.utc)
+        prochain_ = min((e for e in b_["events"] if datetime.fromisoformat(e["deadline_time"].replace("Z", "+00:00")) > maint_),
+                        key=lambda e: e["id"])["id"]
+        fen = next(((c["start_event"], c["stop_event"]) for c in b_.get("chips", [])
+                    if c.get("name") == "wildcard" and c["start_event"] <= prochain_ <= c["stop_event"]), None)
+    except Exception:
+        fen = None
+    if jk.get("date") != point["date"] or jk.get("v") != 2:
         devant_ids = [r["entry"] for r in tri if r["rank"] < moi["rank"]]
         par_chip, lus = {}, 0
         for k, e_id in enumerate(devant_ids):
@@ -323,12 +333,17 @@ def ligue(cfg):
                 d_["equipes"] += 1
                 ev = max(c.get("event") or 0 for c in chips if c.get("name") == nom_chip)
                 d_["par_event"][str(ev)] = d_["par_event"].get(str(ev), 0) + 1
+            if fen and any(c.get("name") == "wildcard" and fen[0] <= (c.get("event") or 0) <= fen[1] for c in chips):
+                d_ = par_chip.setdefault("wildcard_fenetre", {"equipes": 0, "par_event": {}})
+                d_["equipes"] += 1
             if k % 10 == 9:
                 time.sleep(1)   # ménage le site
-        jk = dict(date=point["date"], devant=len(devant_ids), lus=lus, par_chip=par_chip)
+        jk = dict(date=point["date"], devant=len(devant_ids), lus=lus, par_chip=par_chip, v=2, fenetre=fen)
     w = (jk.get("par_chip") or {}).get("wildcard", {})
     jokers = dict(date=jk.get("date"), devant=jk.get("devant"), lus=jk.get("lus"), joues=w.get("equipes", 0),
-                  par_event=w.get("par_event", {}))
+                  par_event=w.get("par_event", {}),
+                  joues_fenetre=((jk.get("par_chip") or {}).get("wildcard_fenetre") or {}).get("equipes", 0),
+                  fenetre=jk.get("fenetre"))
     # Joueurs possédés par les équipes devant toi (composition publique du dernier Gameday commencé),
     # une fois par Gameday. Seuls les totaux par joueur NBA sont gardés.
     pos = hist.get("possession") or {}
