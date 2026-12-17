@@ -884,9 +884,9 @@ CALIBRATION DU MODÈLE (points réels / points attendus, par rang)
   rang 3+  : 3882 joueurs-matchs | réel   19823 / attendu   16574 = 1.20 → facteur appliqué 1.150
   rang ?   :  851 joueurs-matchs | réel    2600 / attendu    3388 = 0.77 → facteur appliqué 0.792
 Erreur restante du modèle par tranche de prix (après la calibration par rang) :
-  10-15 M$  : 1967 joueurs-matchs | réel   61835 / attendu   59150 = 1.05 → facteur appliqué 1.045
-  7-10 M$   : 2755 joueurs-matchs | réel   56646 / attendu   54664 = 1.04 → facteur appliqué 1.036
-  < 7 M$    : 5932 joueurs-matchs | réel   41980 / attendu   39716 = 1.06 → facteur appliqué 1.056
+  10-15 M$  : 1967 joueurs-matchs | réel   61835 / attendu   59153 = 1.05 → facteur appliqué 1.045
+  7-10 M$   : 2755 joueurs-matchs | réel   56646 / attendu   54671 = 1.04 → facteur appliqué 1.036
+  < 7 M$    : 5932 joueurs-matchs | réel   41980 / attendu   39733 = 1.06 → facteur appliqué 1.056
   ≥ 15 M$   :  618 joueurs-matchs | réel   27940 / attendu   26377 = 1.06 → facteur appliqué 1.058
 
 Vérification du barème (points du jeu vs formule des projections) :
@@ -902,11 +902,11 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
-  statut i | chances ce Gameday 25 | prochain 25 : 41 joueurs
+  statut i | chances ce Gameday 25 | prochain 25 : 40 joueurs
       C.McCollum (ATL) : Calf expected back 2026-12-26
       D.White (BOS) : Rest expected back 2026-12-18
-      M.Wagner (BKN) : Knee expected back 2026-12-18
-      K.Knueppel (CHA) : Hamstring expected back 2026-12-18
+      M.Wagner (BKN) : Knee expected back 2026-12-23
+      K.Knueppel (CHA) : Hamstring expected back 2026-12-21
   statut u | chances ce Gameday 0 | prochain 0 : 32 joueurs
       A.Newell (ATL) : Toe expected back 2027-03-17
       K.Gilbert (ATL) : Knee expected back 2027-01-01
@@ -922,26 +922,30 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut i | chances ce Gameday 100 | prochain 25 : 3 joueurs
+  statut d | chances ce Gameday 100 | prochain 75 : 10 joueurs
+      N.Essengue (CHI) : Neck expected back 2026-12-18
+      A.Gordon (DEN) : Not Injury Related expected back 2026-12-18
+      Z.Nnaji (DEN) : Not Injury Related expected back 2026-12-18
+      S.Adams (HOU) : Back expected back 2026-12-18
+  statut i | chances ce Gameday 100 | prochain 25 : 7 joueurs
       P.Pritchard (BOS) : Personal expected back 2026-12-18
       P.George (BOS) : Knee expected back 2026-12-18
-      C.Carr (LAL) : Illness expected back 2026-12-18
-  statut i | chances ce Gameday 75 | prochain 75 : 3 joueurs
-      J.Howard (DAL) : Knee expected back 2026-12-17
-      S.de Larrea (DAL) : Knee expected back 2026-12-17
-      T.Lawal (DAL) : Ankle expected back 2026-12-17
-  statut i | chances ce Gameday 75 | prochain 25 : 3 joueurs
+      K.Irving (DAL) : Knee expected back 2026-12-19
+      D.Jones Jr. (LAC) : Not Injury Related expected back 2026-12-19
+  statut i | chances ce Gameday 75 | prochain 25 : 4 joueurs
+      J.Howard (DAL) : Knee expected back 2026-12-19
       D.Melton (GSW) : Knee expected back 2026-12-18
       Q.Post (MEM) : Ankle expected back 2026-12-18
       B.Hyland (MIN) : Lower Leg expected back 2026-12-18
-  statut i | chances ce Gameday 25 | prochain 75 : 1 joueurs
-      T.Haliburton (IND) : Leg expected back 2026-12-17
+  statut i | chances ce Gameday 75 | prochain 75 : 2 joueurs
+      S.de Larrea (DAL) : Knee expected back 2026-12-17
+      T.Lawal (DAL) : Ankle expected back 2026-12-17
   statut d | chances ce Gameday 0 | prochain 0 : 1 joueurs
       A.Johnson (NOP) : Knee expected back 2026-12-27
-  statut d | chances ce Gameday 100 | prochain 75 : 1 joueurs
-      A.Caruso (OKC) : Ankle expected back 2026-12-16
   statut d | chances ce Gameday 75 | prochain 75 : 1 joueurs
       D.Wade (PHI) : Hamstring expected back 2026-12-17
+  statut i | chances ce Gameday 25 | prochain 0 : 1 joueurs
+      K.Leonard (TOR) : Knee expected back 2027-02-26
 
 ======================================================================
 LIGUE FIRST TEAM
