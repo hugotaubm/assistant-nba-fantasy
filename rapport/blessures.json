@@ -1,13 +1,13 @@
 {
- "lu": "2026-12-18T21:07:08.272818+00:00",
+ "lu": "2026-12-18T22:48:12.174400+00:00",
  "joueurs": {
   "aaron wiggins": {
    "nom": "Aaron Wiggins",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Left Leg Achilles",
-   "retour_espn": "2026-12-19",
+   "retour_espn": "2026-12-20",
    "retour_commentaire": null,
-   "commentaire": "Wiggins (Achilles) won't return to Thursday's game against Denver. He finished with two points (0-3 FG, 0-1 3Pt, 2-2 FT), one assist and one steal over 11 minutes.",
+   "commentaire": "Wiggins (Achilles) won't play in Saturday's game against the Magic, Brad Rowland of the Locked On Podcast Network reports.",
    "date": "2026-12-18"
   },
   "mouhamed gueye": {
@@ -97,8 +97,8 @@
    "blessure": "Leg Calf",
    "retour_espn": "2026-12-19",
    "retour_commentaire": null,
-   "commentaire": "White (left calf) is out for Friday's game against the Thunder.",
-   "date": "2026-12-17"
+   "commentaire": "Head coach Charles Lee said that White (calf injury management), who has been ruled out for Friday's game against the Thunder, will play Saturday against Portland, Will Palaszczuk of Sports Radio WFNZ reports.",
+   "date": "2026-12-18"
   },
   "kon knueppel": {
    "nom": "Kon Knueppel",
@@ -280,6 +280,15 @@
    "commentaire": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
    "date": "2026-11-24"
   },
+  "de anthony melton": {
+   "nom": "De'Anthony Melton",
+   "statut": "Out",
+   "blessure": "Left Leg Knee",
+   "retour_espn": "2026-12-20",
+   "retour_commentaire": null,
+   "commentaire": "Melton (knee) has been ruled out for Friday's game at Toronto.",
+   "date": "2026-12-18"
+  },
   "draymond green": {
    "nom": "Draymond Green",
    "statut": "Out",
@@ -288,15 +297,6 @@
    "retour_commentaire": null,
    "commentaire": "Green (abdomen) has been ruled out for Friday's game against the Raptors.",
    "date": "2026-12-18"
-  },
-  "de anthony melton": {
-   "nom": "De'Anthony Melton",
-   "statut": "Day-To-Day",
-   "blessure": "Left Leg Knee",
-   "retour_espn": "2026-12-18",
-   "retour_commentaire": null,
-   "commentaire": "Melton (left knee soreness) is questionable for Friday's game against Toronto, Luca Evans of the San Francisco Chronicle reports.",
-   "date": "2026-12-17"
   },
   "stephen curry": {
    "nom": "Stephen Curry",
@@ -811,23 +811,23 @@
    "commentaire": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
    "date": "2026-09-11"
   },
-  "jrue holiday": {
-   "nom": "Jrue Holiday",
-   "statut": "Out",
-   "blessure": "Left Arm Shoulder",
-   "retour_espn": "2026-12-19",
-   "retour_commentaire": null,
-   "commentaire": "Holiday (shoulder) is listed as out for Thursday's game versus the Pacers.",
-   "date": "2026-12-17"
-  },
   "yang hansen": {
    "nom": "Yang Hansen",
    "statut": "Out",
    "blessure": "Left Leg Ankle",
    "retour_espn": "2026-12-19",
    "retour_commentaire": null,
-   "commentaire": "Hansen (ankle) won't play in Thursday's game against the Pacers.",
-   "date": "2026-12-16"
+   "commentaire": "Hansen (ankle) is questionable for Saturday's game against Charlotte.",
+   "date": "2026-12-18"
+  },
+  "jrue holiday": {
+   "nom": "Jrue Holiday",
+   "statut": "Out",
+   "blessure": "Left Arm Shoulder",
+   "retour_espn": "2026-12-19",
+   "retour_commentaire": null,
+   "commentaire": "Holiday (shoulder) is questionable for Saturday's game in Charlotte.",
+   "date": "2026-12-18"
   },
   "damian lillard": {
    "nom": "Damian Lillard",
@@ -901,23 +901,14 @@
    "commentaire": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
    "date": "2026-12-10"
   },
-  "collin murray boyles": {
-   "nom": "Collin Murray-Boyles",
-   "statut": "Out",
-   "blessure": "Left Leg Lower Leg",
-   "retour_espn": "2026-12-18",
-   "retour_commentaire": null,
-   "commentaire": "Murray-Boyles (shin) is questionable for Friday's game against the Warriors.",
-   "date": "2026-12-17"
-  },
   "jamison battle": {
    "nom": "Jamison Battle",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Torso Back",
-   "retour_espn": "2026-12-18",
+   "retour_espn": "2026-12-20",
    "retour_commentaire": null,
-   "commentaire": "Battle (back) is questionable for Friday's game against the Warriors.",
-   "date": "2026-12-17"
+   "commentaire": "Battle (back) won't play in Friday's game against the Warriors, Blake Murphy of Sportsnet.ca reports.",
+   "date": "2026-12-18"
   },
   "scottie barnes": {
    "nom": "Scottie Barnes",

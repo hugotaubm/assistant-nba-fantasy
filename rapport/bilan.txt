@@ -917,7 +917,7 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
-  statut i | chances ce Gameday 25 | prochain 25 : 44 joueurs
+  statut i | chances ce Gameday 25 | prochain 25 : 43 joueurs
       C.McCollum (ATL) : Calf expected back 2026-12-26
       P.Pritchard (BOS) : Personal expected back 2026-12-18
       K.Knueppel (CHA) : Hamstring expected back 2026-12-21
@@ -952,7 +952,7 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       D.Green (GSW) : Abdomen expected back 2026-12-20
       B.McGowens (NOP) : Illness expected back 2026-12-20
   statut i | chances ce Gameday 100 | prochain 25 : 2 joueurs
-      A.Wiggins (ATL) : Achilles expected back 2026-12-19
+      A.Wiggins (ATL) : Achilles expected back 2026-12-20
       A.Wiggins (MIA) : Personal expected back 2026-12-20
   statut i | chances ce Gameday 25 | prochain 75 : 1 joueurs
       C.White (CHA) : Calf expected back 2026-12-19
