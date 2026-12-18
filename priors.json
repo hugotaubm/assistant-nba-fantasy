@@ -6434,7 +6434,16 @@
 "equipe": "MIA",
 "fppg": 10.44,
 "fiabilite": 0.92,
-"source": "selon le prix"
+"source": "selon le prix",
+"rang_poste": 4,
+"poste_espn": "PG",
+"devant": [
+"Davion Mitchell",
+"Dru Smith",
+"Ryan Conwell"
+],
+"presaison_matchs": 5,
+"presaison_min": 13.8
 },
 "313": {
 "nom": "J.Hadley",
@@ -11174,7 +11183,16 @@
 "equipe": "TOR",
 "fppg": 13.05,
 "fiabilite": 0.92,
-"source": "selon le prix"
+"source": "selon le prix",
+"rang_poste": 4,
+"poste_espn": "SG",
+"devant": [
+"Ja'Kobe Walter",
+"Alijah Martin",
+"Jamal Shead"
+],
+"presaison_matchs": 5,
+"presaison_min": 17.2
 },
 "543": {
 "nom": "J.Green",
@@ -11952,6 +11970,6 @@
 "_source": "saison régulière 2025-26 (ESPN), mis à jour le 20/10/2026"
 },
 "roles": {
-"_source": "ESPN (hiérarchie + présaison), mis à jour le 18/12/2026"
+"_source": "ESPN (hiérarchie + présaison), mis à jour le 19/12/2026"
 }
 }
