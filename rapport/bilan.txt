@@ -900,8 +900,8 @@ CALIBRATION DU MODÈLE (points réels / points attendus, par rang)
   rang ?   :  853 joueurs-matchs | réel    2606 / attendu    3396 = 0.77 → facteur appliqué 0.792
 Erreur restante du modèle par tranche de prix (après la calibration par rang) :
   10-15 M$  : 1982 joueurs-matchs | réel   62416 / attendu   59620 = 1.05 → facteur appliqué 1.047
-  7-10 M$   : 2773 joueurs-matchs | réel   56980 / attendu   54997 = 1.04 → facteur appliqué 1.036
-  < 7 M$    : 5972 joueurs-matchs | réel   42292 / attendu   40032 = 1.06 → facteur appliqué 1.056
+  7-10 M$   : 2773 joueurs-matchs | réel   56980 / attendu   55003 = 1.04 → facteur appliqué 1.036
+  < 7 M$    : 5972 joueurs-matchs | réel   42292 / attendu   40034 = 1.06 → facteur appliqué 1.056
   ≥ 15 M$   :  623 joueurs-matchs | réel   28205 / attendu   26588 = 1.06 → facteur appliqué 1.060
 
 Vérification du barème (points du jeu vs formule des projections) :
@@ -912,16 +912,16 @@ Vérification du barème (points du jeu vs formule des projections) :
 ======================================================================
 STATUTS DU JEU (joueurs non disponibles à 100 %)
 ======================================================================
-  statut i | chances ce Gameday 25 | prochain 25 : 48 joueurs
-      C.McCollum (ATL) : Calf expected back 2026-12-26
-      P.Pritchard (BOS) : Personal expected back 2026-12-18
-      K.Knueppel (CHA) : Hamstring expected back 2026-12-21
-      K.Irving (DAL) : Knee expected back 2026-12-19
   statut u | chances ce Gameday None | prochain None : 47 joueurs
       T.DeVries (BOS) : -
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
+  statut i | chances ce Gameday 25 | prochain 25 : 44 joueurs
+      C.McCollum (ATL) : Calf expected back 2026-12-26
+      P.Pritchard (BOS) : Personal expected back 2026-12-18
+      K.Knueppel (CHA) : Hamstring expected back 2026-12-21
+      K.Irving (DAL) : Knee expected back 2026-12-19
   statut i | chances ce Gameday 0 | prochain 0 : 32 joueurs
       J.Johnson (ATL) : Ankle expected back 2026-12-26
       M.Gueye (ATL) : Foot expected back 2027-01-07
@@ -937,19 +937,31 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut d | chances ce Gameday 75 | prochain 75 : 10 joueurs
+  statut d | chances ce Gameday 100 | prochain 75 : 6 joueurs
+      E.Dëmin (BKN) : Illness expected back 2026-12-18
+      D.Mitchell (MIA) : Hamstring expected back 2026-12-18
+      C.LeVert (MIL) : Knee expected back 2026-12-18
+      T.Herro (MIL) : Foot expected back 2026-12-18
+  statut d | chances ce Gameday 75 | prochain 75 : 5 joueurs
       B.Scheierman (BOS) : Rest expected back 2026-12-18
-      M.Wagner (BKN) : Knee expected back 2026-12-18
       N.Essengue (CHI) : Neck expected back 2026-12-18
-      P.Reed (DET) : Ankle expected back 2026-12-18
-  statut i | chances ce Gameday 100 | prochain 25 : 1 joueurs
+      S.Adams (HOU) : Back expected back 2026-12-18
+      L.Doncic (LAL) : Calf expected back 2026-12-18
+  statut i | chances ce Gameday 75 | prochain 25 : 3 joueurs
+      P.Reed (DET) : Ankle expected back 2026-12-20
+      D.Green (GSW) : Abdomen expected back 2026-12-20
+      B.McGowens (NOP) : Illness expected back 2026-12-20
+  statut i | chances ce Gameday 100 | prochain 25 : 2 joueurs
       A.Wiggins (ATL) : Achilles expected back 2026-12-19
+      A.Wiggins (MIA) : Personal expected back 2026-12-20
   statut i | chances ce Gameday 25 | prochain 75 : 1 joueurs
       C.White (CHA) : Calf expected back 2026-12-19
-  statut d | chances ce Gameday 100 | prochain 75 : 1 joueurs
-      T.Herro (MIL) : Foot expected back 2026-12-18
+  statut i | chances ce Gameday 25 | prochain 0 : 1 joueurs
+      T.Haliburton (IND) : Leg expected back 2027-01-02
   statut d | chances ce Gameday 0 | prochain 75 : 1 joueurs
       A.Johnson (NOP) : Knee expected back 2026-12-20
+  statut d | chances ce Gameday 25 | prochain 75 : 1 joueurs
+      L.Kennard (PHX) : Back expected back 2026-12-18
 
 ======================================================================
 LIGUE FIRST TEAM

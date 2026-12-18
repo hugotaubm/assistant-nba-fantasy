@@ -450,3 +450,8 @@ Après (relu sur le site) : titulaires C.Spencer, D.Acuff Jr., C.Flagg, Y.Lendeb
 18/12 00:04 Gameweek 9 - Day 4 : cinq déjà en place
 18/12 00:15 Gameweek 9 - Day 4 : cinq déjà en place
 18/12 00:25 Gameweek 9 - Day 4 : cinq déjà en place
+18/12 22:07 Gameweek 9 - Day 5 : nouveau cinq Y.Lendeborg, C.Spencer, B.Hyland, D.Acuff Jr., V.Wembanyama
+Avant : titulaires C.Spencer, D.Acuff Jr., A.Mitchell, Y.Lendeborg, V.Wembanyama | banc B.Hyland, J.Smith, D.Avdija, C.Flagg, S.Cissoko
+POST my-team : 200
+Après (relu sur le site) : titulaires C.Spencer, B.Hyland, D.Acuff Jr., Y.Lendeborg, V.Wembanyama | banc A.Mitchell, J.Smith, D.Avdija, C.Flagg, S.Cissoko
+✅ Changement confirmé sur le site
