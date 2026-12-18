@@ -147,7 +147,7 @@ BILAN DES GAMEDAYS JOUÉS
   TITULAIRE D.Sabonis (SAC)              40 min        réel  47.0 | projeté  50.1
   banc      Y.Lendeborg (GSW)            pas de match  réel   0.0 | projeté   0.0
   banc      W.Carter Jr. (ORL)           pas de match  réel   0.0 | projeté   0.0
-  banc      K.Dunn (LAC)                 pas de match  réel   0.0 | projeté   0.0
+  banc      K.Dunn (DEN)                 pas de match  réel   0.0 | projeté   0.0
   banc      T.da Silva (ORL)             pas de match  réel   0.0 | projeté   0.0
   banc      N.Traore (BKN)               pas de match  réel   0.0 | projeté   0.0
   → Titulaires : 193.0 pts réels pour 221.3 projetés (-28.3) [projection du modèle].
@@ -156,7 +156,7 @@ BILAN DES GAMEDAYS JOUÉS
 --- Gameweek 2 - Day 5 : moyenne des joueurs 146.2 | meilleur 337.0
   Ton score : 101.0 | banc : 0.0 | rang : 42057 | transferts : 0 (coût 0)
   TITULAIRE N.Traore (BKN)               25 min        réel  24.0 | projeté  23.3
-  TITULAIRE K.Dunn (LAC)                 31 min        réel  24.0 | projeté  34.1
+  TITULAIRE K.Dunn (DEN)                 31 min        réel  24.0 | projeté  34.1
   TITULAIRE Y.Lendeborg (GSW)            24 min        réel   7.0 | projeté  41.5
   TITULAIRE W.Carter Jr. (ORL)           39 min        réel  35.0 | projeté  33.8
   TITULAIRE T.da Silva (ORL)             23 min        réel  11.0 | projeté  25.2
@@ -179,14 +179,14 @@ BILAN DES GAMEDAYS JOUÉS
   banc      W.Carter Jr. (ORL)           pas de match  réel   0.0 | projeté   0.0
   banc      T.da Silva (ORL)             pas de match  réel   0.0 | projeté   0.0
   banc      N.Traore (BKN)               pas de match  réel   0.0 | projeté   0.0
-  banc      K.Dunn (LAC)                 pas de match  réel   0.0 | projeté   0.0
+  banc      K.Dunn (DEN)                 pas de match  réel   0.0 | projeté   0.0
   → Titulaires : 172.0 pts réels pour 211.6 projetés (-39.6) [projection du modèle].
   → Meilleur cinq possible après coup : 172.0 pts (hors capitaine), soit 0.0 pts laissés sur le banc.
 
 --- Gameweek 2 - Day 7 : moyenne des joueurs 89.1 | meilleur 379.0
   Ton score : 192.0 | banc : 0.0 | rang : 3404 | transferts : 0 (coût 0)
   TITULAIRE N.Traore (BKN)               30 min        réel  33.0 | projeté  25.7
-  TITULAIRE K.Dunn (LAC)                 26 min        réel  43.0 | projeté  37.9
+  TITULAIRE K.Dunn (DEN)                 pas de match  réel  43.0 | projeté   0.0
   TITULAIRE Y.Lendeborg (GSW)            33 min        réel  56.0 | projeté  38.8
   TITULAIRE W.Carter Jr. (ORL)           35 min        réel  23.0 | projeté  32.1
   TITULAIRE T.da Silva (ORL)             35 min        réel  37.0 | projeté  21.3
@@ -195,7 +195,7 @@ BILAN DES GAMEDAYS JOUÉS
   banc      T.Jerome (MEM)               pas de match  réel   0.0 | projeté   0.0
   banc      J.Johnson (ATL)              pas de match  réel   0.0 | projeté   0.0
   banc      D.Sabonis (SAC)              pas de match  réel   0.0 | projeté   0.0
-  → Titulaires : 192.0 pts réels pour 155.8 projetés (+36.2) [projection du modèle].
+  → Titulaires : 192.0 pts réels pour 118.0 projetés (+74.0) [projection du modèle].
   → Meilleur cinq possible après coup : 192.0 pts (hors capitaine), soit 0.0 pts laissés sur le banc.
 
 --- Gameweek 3 - Day 1 : moyenne des joueurs 206.0 | meilleur 396.0
@@ -206,7 +206,7 @@ BILAN DES GAMEDAYS JOUÉS
   TITULAIRE D.Sabonis (SAC)              30 min        réel  27.0 | projeté  47.4
   TITULAIRE V.Wembanyama (SAS)           24 min        réel  45.0 | projeté  61.0
   banc      N.Traore (BKN)               24 min        réel  34.0 | projeté  29.0
-  banc      K.Dunn (LAC)                 29 min        réel  24.0 | projeté  33.8
+  banc      K.Dunn (DEN)                 29 min        réel  24.0 | projeté  33.8
   banc      W.Carter Jr. (ORL)           34 min        réel  18.0 | projeté  33.2
   banc      T.da Silva (ORL)             32 min        réel  20.0 | projeté  24.9
   banc      A.Mitchell (OKC)             35 min        réel  30.0 | projeté  39.4
@@ -222,7 +222,7 @@ BILAN DES GAMEDAYS JOUÉS
   TITULAIRE V.Wembanyama (SAS)           34 min        réel 110.0 | projeté  59.1
   banc      Y.Lendeborg (GSW)            pas de match  réel   0.0 | projeté   0.0
   banc      N.Traore (BKN)               27 min        réel  33.0 | projeté  30.4
-  banc      K.Dunn (LAC)                 35 min        réel  25.0 | projeté  32.9
+  banc      K.Dunn (DEN)                 35 min        réel  25.0 | projeté  32.9
   banc      W.Carter Jr. (ORL)           pas de match  réel   0.0 | projeté   0.0
   banc      T.da Silva (ORL)             pas de match  réel   0.0 | projeté   0.0
   → Titulaires : 280.0 pts réels pour 226.4 projetés (+53.6) [projection du modèle].
@@ -237,7 +237,7 @@ BILAN DES GAMEDAYS JOUÉS
   TITULAIRE Y.Lendeborg (GSW)            30 min        réel  49.0 | projeté  46.5
   banc      V.Wembanyama (SAS)           pas de match  réel   0.0 | projeté   0.0
   banc      N.Traore (BKN)               pas de match  réel   0.0 | projeté   0.0
-  banc      K.Dunn (LAC)                 pas de match  réel   0.0 | projeté   0.0
+  banc      K.Dunn (DEN)                 pas de match  réel   0.0 | projeté   0.0
   banc      D.Sabonis (SAC)              pas de match  réel   0.0 | projeté   0.0
   banc      D.Acuff Jr. (SAC)            pas de match  réel   0.0 | projeté   0.0
   → Titulaires : 121.0 pts réels pour 96.3 projetés (+24.7) [projection du modèle].
@@ -252,7 +252,7 @@ BILAN DES GAMEDAYS JOUÉS
   TITULAIRE D.Sabonis (SAC)              31 min        réel  39.0 | projeté  44.4
   banc      T.da Silva (ORL)             pas de match  réel   0.0 | projeté   0.0
   banc      N.Traore (BKN)               pas de match  réel   0.0 | projeté   0.0
-  banc      K.Dunn (LAC)                 pas de match  réel   0.0 | projeté   0.0
+  banc      K.Dunn (DEN)                 pas de match  réel   0.0 | projeté   0.0
   banc      W.Carter Jr. (ORL)           pas de match  réel   0.0 | projeté   0.0
   banc      Y.Lendeborg (GSW)            pas de match  réel   0.0 | projeté   0.0
   → Titulaires : 219.0 pts réels pour 239.5 projetés (-20.5) [projection du modèle].
@@ -267,7 +267,7 @@ BILAN DES GAMEDAYS JOUÉS
   TITULAIRE W.Carter Jr. (ORL)           39 min        réel  36.0 | projeté  29.2
   banc      D.Sabonis (SAC)              pas de match  réel   0.0 | projeté   0.0
   banc      D.Acuff Jr. (SAC)            pas de match  réel   0.0 | projeté   0.0
-  banc      K.Dunn (LAC)                 pas de match  réel   0.0 | projeté   0.0
+  banc      K.Dunn (DEN)                  0 min        réel   0.0 | projeté   0.0
   banc      T.da Silva (ORL)             38 min        réel  33.0 | projeté  21.2
   banc      T.Jerome (MEM)               pas de match  réel   0.0 | projeté   0.0
   → Titulaires : 236.0 pts réels pour 261.3 projetés (-25.3) [projection du modèle].
@@ -277,7 +277,7 @@ BILAN DES GAMEDAYS JOUÉS
   Ton score : 109.0 | banc : 0.0 | rang : 30302 | transferts : 0 (coût 0)
   TITULAIRE D.Acuff Jr. (SAC)            39 min        réel  60.0 | projeté  46.8
   TITULAIRE N.Traore (BKN)               21 min        réel  19.0 | projeté  37.6
-  TITULAIRE K.Dunn (LAC)                 23 min        réel  30.0 | projeté  30.9
+  TITULAIRE K.Dunn (DEN)                 pas de match  réel  30.0 | projeté   0.0
   TITULAIRE D.Sabonis (SAC)               0 min        réel   0.0 | projeté  45.1
   TITULAIRE W.Carter Jr. (ORL)           pas de match  réel   0.0 | projeté   0.0
   banc      V.Wembanyama (SAS)           pas de match  réel   0.0 | projeté   0.0
@@ -285,7 +285,7 @@ BILAN DES GAMEDAYS JOUÉS
   banc      Y.Lendeborg (GSW)            pas de match  réel   0.0 | projeté   0.0
   banc      T.da Silva (ORL)             pas de match  réel   0.0 | projeté   0.0
   banc      T.Jerome (MEM)               pas de match  réel   0.0 | projeté   0.0
-  → Titulaires : 109.0 pts réels pour 160.5 projetés (-51.5) [projection du modèle].
+  → Titulaires : 109.0 pts réels pour 129.6 projetés (-20.6) [projection du modèle].
   → Meilleur cinq possible après coup : 109.0 pts (hors capitaine), soit 0.0 pts laissés sur le banc.
 
 --- Gameweek 4 - Day 1 : moyenne des joueurs 170.0 | meilleur 418.0
@@ -297,7 +297,7 @@ BILAN DES GAMEDAYS JOUÉS
   TITULAIRE V.Wembanyama (SAS)           25 min        réel  84.0 | projeté  65.2 (CAPITAINE x2)
   banc      D.Acuff Jr. (SAC)            pas de match  réel   0.0 | projeté   0.0
   banc      N.Traore (BKN)               pas de match  réel   0.0 | projeté   0.0
-  banc      K.Dunn (LAC)                 pas de match  réel   0.0 | projeté   0.0
+  banc      K.Dunn (DEN)                  0 min        réel   0.0 | projeté   0.0
   banc      W.Carter Jr. (ORL)           pas de match  réel   0.0 | projeté   0.0
   banc      T.da Silva (ORL)             pas de match  réel   0.0 | projeté   0.0
   → Titulaires : 323.0 pts réels pour 260.7 projetés (+62.3) [projection du modèle].
@@ -305,7 +305,7 @@ BILAN DES GAMEDAYS JOUÉS
 
 --- Gameweek 4 - Day 2 : moyenne des joueurs 102.8 | meilleur 315.0
   Ton score : 121.0 | banc : 0.0 | rang : 18773 | transferts : 0 (coût 0)
-  TITULAIRE K.Dunn (LAC)                 18 min        réel  11.0 | projeté  30.5
+  TITULAIRE K.Dunn (DEN)                 pas de match  réel  11.0 | projeté   0.0
   TITULAIRE A.Mitchell (OKC)             27 min        réel  26.0 | projeté  40.1
   TITULAIRE D.Acuff Jr. (SAC)            39 min        réel  51.0 | projeté  45.8
   TITULAIRE W.Carter Jr. (ORL)           32 min        réel  33.0 | projeté  32.5
@@ -315,13 +315,13 @@ BILAN DES GAMEDAYS JOUÉS
   banc      T.Jerome (MEM)               pas de match  réel   0.0 | projeté   0.0
   banc      C.Flagg (DAL)                pas de match  réel   0.0 | projeté   0.0
   banc      Y.Lendeborg (GSW)            pas de match  réel   0.0 | projeté   0.0
-  → Titulaires : 121.0 pts réels pour 167.7 projetés (-46.7) [projection du modèle].
+  → Titulaires : 121.0 pts réels pour 137.2 projetés (-16.2) [projection du modèle].
   → Meilleur cinq possible après coup : 121.0 pts (hors capitaine), soit 0.0 pts laissés sur le banc.
 
 --- Gameweek 4 - Day 3 : moyenne des joueurs 166.3 | meilleur 332.0
   Ton score : 161.0 | banc : 0.0 | rang : 30127 | transferts : 0 (coût 0)
   TITULAIRE T.Jerome (MEM)               32 min        réel  34.0 | projeté  43.2
-  TITULAIRE K.Dunn (LAC)                 pas de match  réel   0.0 | projeté   0.0
+  TITULAIRE K.Dunn (DEN)                  0 min        réel   0.0 | projeté   0.0
   TITULAIRE Y.Lendeborg (GSW)            36 min        réel  41.0 | projeté  42.9
   TITULAIRE W.Carter Jr. (ORL)           27 min        réel  22.0 | projeté  33.4
   TITULAIRE V.Wembanyama (SAS)           31 min        réel  64.0 | projeté  71.4
@@ -336,7 +336,7 @@ BILAN DES GAMEDAYS JOUÉS
 --- Gameweek 4 - Day 4 : moyenne des joueurs 68.4 | meilleur 319.0
   Ton score : 52.0 | banc : 0.0 | rang : 32788 | transferts : 1 (coût 0)
   TITULAIRE T.Jerome (MEM)               pas de match  réel   0.0 | projeté   0.0
-  TITULAIRE K.Dunn (LAC)                 pas de match  réel   0.0 | projeté   0.0
+  TITULAIRE K.Dunn (DEN)                 pas de match  réel   0.0 | projeté   0.0
   TITULAIRE C.Flagg (DAL)                27 min        réel  31.0 | projeté  47.3
   TITULAIRE D.Robinson (DET)             40 min        réel  21.0 | projeté  31.2
   TITULAIRE Y.Lendeborg (GSW)            pas de match  réel   0.0 | projeté   0.0
@@ -350,7 +350,7 @@ BILAN DES GAMEDAYS JOUÉS
 
 --- Gameweek 4 - Day 5 : moyenne des joueurs 139.9 | meilleur 342.0
   Ton score : 156.0 | banc : 22.0 | rang : 20471 | transferts : 0 (coût 0)
-  TITULAIRE K.Dunn (LAC)                 19 min        réel  17.0 | projeté  31.9
+  TITULAIRE K.Dunn (DEN)                 pas de match  réel  17.0 | projeté   0.0
   TITULAIRE T.Jerome (MEM)               28 min        réel  40.0 | projeté  43.5
   TITULAIRE D.Acuff Jr. (SAC)            35 min        réel  39.0 | projeté  47.0
   TITULAIRE Y.Lendeborg (GSW)            23 min        réel  15.0 | projeté  40.2
@@ -360,12 +360,12 @@ BILAN DES GAMEDAYS JOUÉS
   banc      N.Traore (BKN)               pas de match  réel   0.0 | projeté   0.0
   banc      A.Mitchell (OKC)              0 min        réel   0.0 | projeté   6.9
   banc      T.da Silva (ORL)             31 min        réel  22.0 | projeté  20.2
-  → Titulaires : 156.0 pts réels pour 226.4 projetés (-70.4) [projection du modèle].
+  → Titulaires : 156.0 pts réels pour 194.5 projetés (-38.5) [projection du modèle].
   → Meilleur cinq possible après coup : 163.0 pts (hors capitaine), soit 7.0 pts laissés sur le banc.
 
 --- Gameweek 4 - Day 6 : moyenne des joueurs 83.8 | meilleur 350.0
   Ton score : 71.0 | banc : 0.0 | rang : 31563 | transferts : 0 (coût 0)
-  TITULAIRE K.Dunn (LAC)                 pas de match  réel   0.0 | projeté   0.0
+  TITULAIRE K.Dunn (DEN)                  0 min        réel   0.0 | projeté   0.0
   TITULAIRE T.Jerome (MEM)                0 min        réel   0.0 | projeté   0.0
   TITULAIRE N.Traore (BKN)               19 min        réel  19.0 | projeté   5.4
   TITULAIRE C.Flagg (DAL)                38 min        réel  39.0 | projeté  45.4
@@ -384,7 +384,7 @@ BILAN DES GAMEDAYS JOUÉS
   Remplacement automatique : N.Traore (BKN) → D.Acuff Jr. (SAC)
   Remplacement automatique : D.Robinson (DET) → A.Mitchell (OKC)
   ENTRÉ     D.Acuff Jr. (SAC)            32 min        réel  38.0 | projeté  45.1
-  TITULAIRE K.Dunn (LAC)                 18 min        réel  15.0 | projeté  35.8
+  TITULAIRE K.Dunn (DEN)                 pas de match  réel  15.0 | projeté   0.0
   ENTRÉ     A.Mitchell (OKC)             27 min        réel  33.0 | projeté   6.7
   ENTRÉ     V.Wembanyama (SAS)           35 min        réel  66.0 | projeté  66.3
   TITULAIRE C.Flagg (DAL)                26 min        réel  34.0 | projeté  41.7
@@ -393,7 +393,7 @@ BILAN DES GAMEDAYS JOUÉS
   SORTI     N.Traore (BKN)               pas de match  réel   0.0 | projeté   0.0
   SORTI     D.Robinson (DET)             pas de match  réel   0.0 | projeté   0.0
   banc      T.da Silva (ORL)             pas de match  réel   0.0 | projeté   0.0
-  → Titulaires : 186.0 pts réels pour 195.5 projetés (-9.5) [projection du modèle].
+  → Titulaires : 186.0 pts réels pour 159.8 projetés (+26.2) [projection du modèle].
   → Meilleur cinq possible après coup : 186.0 pts (hors capitaine), soit 0.0 pts laissés sur le banc.
 
 --- Gameweek 5 - Day 1 : moyenne des joueurs 132.6 | meilleur 346.0
@@ -403,7 +403,7 @@ BILAN DES GAMEDAYS JOUÉS
   TITULAIRE Y.Lendeborg (GSW)            32 min        réel  51.0 | projeté  49.4
   TITULAIRE T.da Silva (ORL)             31 min        réel  34.0 | projeté  18.9
   TITULAIRE D.Avdija (POR)               29 min        réel  49.0 | projeté  48.5
-  banc      K.Dunn (LAC)                 pas de match  réel   0.0 | projeté   0.0
+  banc      K.Dunn (DEN)                  0 min        réel   0.0 | projeté   0.0
   banc      D.Robinson (DET)             pas de match  réel   0.0 | projeté   0.0
   banc      V.Wembanyama (SAS)           pas de match  réel   0.0 | projeté   0.0
   banc      D.Acuff Jr. (SAC)            pas de match  réel   0.0 | projeté   0.0
@@ -413,7 +413,7 @@ BILAN DES GAMEDAYS JOUÉS
 
 --- Gameweek 5 - Day 2 : moyenne des joueurs 107.7 | meilleur 314.0
   Ton score : 190.0 | banc : 0.0 | rang : 4333 | transferts : 0 (coût 0)
-  TITULAIRE K.Dunn (LAC)                 25 min        réel  29.0 | projeté  34.3
+  TITULAIRE K.Dunn (DEN)                 pas de match  réel  29.0 | projeté   0.0
   TITULAIRE A.Dosunmu (MIN)              39 min        réel  47.0 | projeté  38.9
   TITULAIRE D.Robinson (DET)              0 min        réel   0.0 | projeté   0.0
   TITULAIRE V.Wembanyama (SAS)           33 min        réel  57.0 | projeté  71.2 (CAPITAINE x2)
@@ -423,7 +423,7 @@ BILAN DES GAMEDAYS JOUÉS
   banc      T.da Silva (ORL)             pas de match  réel   0.0 | projeté   0.0
   banc      D.Acuff Jr. (SAC)            pas de match  réel   0.0 | projeté   0.0
   banc      A.Mitchell (OKC)             pas de match  réel   0.0 | projeté   0.0
-  → Titulaires : 190.0 pts réels pour 250.3 projetés (-60.3) [projection du modèle].
+  → Titulaires : 190.0 pts réels pour 216.0 projetés (-26.0) [projection du modèle].
   → Meilleur cinq possible après coup : 133.0 pts (hors capitaine), soit 0.0 pts laissés sur le banc.
 
 --- Gameweek 5 - Day 3 : moyenne des joueurs 178.7 | meilleur 382.0
@@ -433,7 +433,7 @@ BILAN DES GAMEDAYS JOUÉS
   TITULAIRE D.Acuff Jr. (SAC)            35 min        réel  58.0 | projeté  46.0
   TITULAIRE Y.Lendeborg (GSW)            30 min        réel  32.0 | projeté  44.0
   TITULAIRE T.da Silva (ORL)             27 min        réel  14.0 | projeté  19.9
-  banc      K.Dunn (LAC)                 pas de match  réel   0.0 | projeté   0.0
+  banc      K.Dunn (DEN)                  0 min        réel   0.0 | projeté   0.0
   banc      V.Wembanyama (SAS)           pas de match  réel   0.0 | projeté   0.0
   banc      D.Avdija (POR)               pas de match  réel   0.0 | projeté   0.0
   banc      D.Robinson (DET)              0 min        réel   0.0 | projeté   0.0
@@ -443,7 +443,7 @@ BILAN DES GAMEDAYS JOUÉS
 
 --- Gameweek 5 - Day 4 : moyenne des joueurs 86.5 | meilleur 288.0
   Ton score : 133.0 | banc : 0.0 | rang : 9448 | transferts : 0 (coût 0)
-  TITULAIRE K.Dunn (LAC)                 20 min        réel  15.0 | projeté  34.2
+  TITULAIRE K.Dunn (DEN)                 pas de match  réel  15.0 | projeté   0.0
   TITULAIRE A.Dosunmu (MIN)              32 min        réel  21.0 | projeté  34.0
   TITULAIRE D.Avdija (POR)                0 min        réel   0.0 | projeté  12.0
   TITULAIRE Y.Lendeborg (GSW)            32 min        réel  42.0 | projeté  49.5
@@ -453,7 +453,7 @@ BILAN DES GAMEDAYS JOUÉS
   banc      N.Traore (BKN)               pas de match  réel   0.0 | projeté   0.0
   banc      D.Robinson (DET)             pas de match  réel   0.0 | projeté   0.0
   banc      D.Acuff Jr. (SAC)            pas de match  réel   0.0 | projeté   0.0
-  → Titulaires : 133.0 pts réels pour 192.5 projetés (-59.5) [projection du modèle].
+  → Titulaires : 133.0 pts réels pour 158.3 projetés (-25.3) [projection du modèle].
   → Meilleur cinq possible après coup : 133.0 pts (hors capitaine), soit 0.0 pts laissés sur le banc.
 
 --- Gameweek 5 - Day 5 : moyenne des joueurs 135.9 | meilleur 318.0
@@ -463,7 +463,7 @@ BILAN DES GAMEDAYS JOUÉS
   TITULAIRE D.Acuff Jr. (SAC)            36 min        réel  46.0 | projeté  51.7
   TITULAIRE D.Avdija (POR)               pas de match  réel   0.0 | projeté   0.0
   TITULAIRE T.da Silva (ORL)             23 min        réel  11.0 | projeté  20.2
-  banc      K.Dunn (LAC)                 pas de match  réel   0.0 | projeté   0.0
+  banc      K.Dunn (DEN)                  0 min        réel   0.0 | projeté   0.0
   banc      V.Wembanyama (SAS)           pas de match  réel   0.0 | projeté   0.0
   banc      A.Dosunmu (MIN)              pas de match  réel   0.0 | projeté   0.0
   banc      D.Robinson (DET)              0 min        réel   0.0 | projeté   0.0
@@ -474,7 +474,7 @@ BILAN DES GAMEDAYS JOUÉS
 --- Gameweek 5 - Day 6 : moyenne des joueurs 133.3 | meilleur 386.0
   Ton score : 245.0 | banc : 0.0 | rang : 2292 | transferts : 0 (coût 0)
   TITULAIRE A.Dosunmu (MIN)              33 min        réel  34.0 | projeté  34.5
-  TITULAIRE K.Dunn (LAC)                 18 min        réel  26.0 | projeté  29.8
+  TITULAIRE K.Dunn (DEN)                 pas de match  réel  26.0 | projeté   0.0
   TITULAIRE D.Acuff Jr. (SAC)            39 min        réel  43.0 | projeté  45.2
   TITULAIRE D.Avdija (POR)               35 min        réel  45.0 | projeté   9.9
   TITULAIRE V.Wembanyama (SAS)           31 min        réel  97.0 | projeté  67.4
@@ -483,12 +483,12 @@ BILAN DES GAMEDAYS JOUÉS
   banc      A.Mitchell (OKC)             pas de match  réel   0.0 | projeté   0.0
   banc      D.Robinson (DET)             pas de match  réel   0.0 | projeté   0.0
   banc      Y.Lendeborg (GSW)            pas de match  réel   0.0 | projeté   0.0
-  → Titulaires : 245.0 pts réels pour 186.8 projetés (+58.2) [projection du modèle].
+  → Titulaires : 245.0 pts réels pour 157.1 projetés (+87.9) [projection du modèle].
   → Meilleur cinq possible après coup : 245.0 pts (hors capitaine), soit 0.0 pts laissés sur le banc.
 
 --- Gameweek 5 - Day 7 : moyenne des joueurs 105.5 | meilleur 367.0
   Ton score : 79.0 | banc : 0.0 | rang : 39960 | transferts : 0 (coût 0)
-  TITULAIRE K.Dunn (LAC)                 pas de match  réel   0.0 | projeté   0.0
+  TITULAIRE K.Dunn (DEN)                  0 min        réel   0.0 | projeté   0.0
   TITULAIRE A.Mitchell (OKC)             21 min        réel  32.0 | projeté  27.7
   TITULAIRE D.Robinson (DET)              0 min        réel   0.0 | projeté   0.0
   TITULAIRE Y.Lendeborg (GSW)            33 min        réel  26.0 | projeté  43.1
@@ -508,7 +508,7 @@ BILAN DES GAMEDAYS JOUÉS
   TITULAIRE D.Acuff Jr. (SAC)            32 min        réel  21.0 | projeté  44.6
   TITULAIRE D.Avdija (POR)               29 min        réel  51.0 | projeté  44.2
   TITULAIRE V.Wembanyama (SAS)            0 min        réel   0.0 | projeté  51.3
-  banc      K.Dunn (LAC)                 22 min        réel  22.0 | projeté  25.3
+  banc      K.Dunn (DEN)                 pas de match  réel  22.0 | projeté   0.0
   banc      N.Traore (BKN)                0 min        réel   0.0 | projeté   0.0
   banc      T.da Silva (ORL)             pas de match  réel   0.0 | projeté   0.0
   banc      D.Robinson (DET)             pas de match  réel   0.0 | projeté   0.0
@@ -818,33 +818,48 @@ BILAN DES GAMEDAYS JOUÉS
   → Titulaires : 271.0 pts réels pour 230.5 projetés (+40.5) [projection du modèle].
   → Meilleur cinq possible après coup : 277.0 pts (hors capitaine), soit 6.0 pts laissés sur le banc.
 
+--- Gameweek 9 - Day 4 : moyenne des joueurs 52.5 | meilleur 364.0
+  Ton score : 125.0 | banc : 0.0 | rang : 4647 | transferts : 0 (coût 0)
+  TITULAIRE C.Spencer (MEM)              pas de match  réel   0.0 | projeté   0.0
+  TITULAIRE S.Cissoko (POR)              27 min        réel  12.0 | projeté  24.6
+  TITULAIRE C.Flagg (DAL)                39 min        réel  67.0 | projeté  55.2
+  TITULAIRE Y.Lendeborg (GSW)            pas de match  réel   0.0 | projeté   0.0
+  TITULAIRE D.Avdija (POR)               36 min        réel  46.0 | projeté  48.5
+  banc      B.Hyland (MIN)               pas de match  réel   0.0 | projeté   0.0
+  banc      A.Mitchell (OKC)             pas de match  réel   0.0 | projeté   0.0
+  banc      V.Wembanyama (SAS)           pas de match  réel   0.0 | projeté   0.0
+  banc      J.Smith (CHI)                pas de match  réel   0.0 | projeté   0.0
+  banc      D.Acuff Jr. (SAC)            pas de match  réel   0.0 | projeté   0.0
+  → Titulaires : 125.0 pts réels pour 128.3 projetés (-3.3) [projection du modèle].
+  → Meilleur cinq possible après coup : 125.0 pts (hors capitaine), soit 0.0 pts laissés sur le banc.
+
 ======================================================================
 QUALITÉ DES PROJECTIONS (toute la ligue, joueurs projetés ≥ 20 pts)
 ======================================================================
-Matchs joués : 4995 | biais moyen (réel − projeté) : -2.7 pts | erreur moyenne : 9.5 pts
-Corrélation projeté/réel : 0.63
+Matchs joués : 4986 | biais moyen (réel − projeté) : -2.8 pts | erreur moyenne : 9.6 pts
+Corrélation projeté/réel : 0.64
 Minutes moyennes : 26.4
 Par prix :
-  10-15 M$               2499 matchs | 0 min : 638 | biais  -2.1 | réel/projeté 0.94 | minutes 29.8
-  7-10 M$                2846 matchs | 0 min : 594 | biais  -2.8 | réel/projeté 0.89 | minutes 23.0
-  < 7 M$                 443 matchs | 0 min : 156 | biais  -5.5 | réel/projeté 0.75 | minutes 17.7
-  ≥ 15 M$                740 matchs | 0 min : 145 | biais  -3.0 | réel/projeté 0.94 | minutes 32.9
+  10-15 M$               2520 matchs | 0 min : 644 | biais  -2.1 | réel/projeté 0.94 | minutes 29.8
+  7-10 M$                2863 matchs | 0 min : 644 | biais  -2.9 | réel/projeté 0.89 | minutes 23.0
+  < 7 M$                 448 matchs | 0 min : 157 | biais  -5.5 | réel/projeté 0.75 | minutes 17.7
+  ≥ 15 M$                747 matchs | 0 min : 147 | biais  -3.0 | réel/projeté 0.94 | minutes 33.0
 Par rang dans la hiérarchie ESPN (1 = titulaire) :
-  rang 1                 3557 matchs | 0 min : 516 | biais  -0.8 | réel/projeté 0.98 | minutes 29.9
-  rang 2                 1729 matchs | 0 min : 313 | biais  -5.3 | réel/projeté 0.79 | minutes 20.9
-  rang 3                 239 matchs | 0 min : 50 | biais  -6.3 | réel/projeté 0.74 | minutes 18.5
-  rang 4                 158 matchs | 0 min : 61 | biais -11.9 | réel/projeté 0.60 | minutes 17.7
-  rang 5                  82 matchs | 0 min : 41 | biais  -5.4 | réel/projeté 0.87 | minutes 28.9
-  rang 6                 286 matchs | 0 min : 199 | biais  -4.0 | réel/projeté 0.85 | minutes 22.0
-  rang 7                 184 matchs | 0 min : 141 | biais  -0.3 | réel/projeté 0.99 | minutes 27.9
+  rang 1                 3611 matchs | 0 min : 545 | biais  -0.9 | réel/projeté 0.98 | minutes 30.0
+  rang 2                 1766 matchs | 0 min : 326 | biais  -4.9 | réel/projeté 0.81 | minutes 21.3
+  rang 3                 298 matchs | 0 min : 98 | biais -11.1 | réel/projeté 0.53 | minutes 13.3
+  rang 4                  54 matchs | 0 min : 26 | biais -11.2 | réel/projeté 0.74 | minutes 25.0
+  rang 5                 132 matchs | 0 min : 73 | biais  -7.0 | réel/projeté 0.80 | minutes 25.8
+  rang 6                 264 matchs | 0 min : 177 | biais  -4.0 | réel/projeté 0.85 | minutes 22.0
+  rang 7                 160 matchs | 0 min : 135 | biais  -1.4 | réel/projeté 0.96 | minutes 24.9
   rang 8                 131 matchs | 0 min : 112 | biais  -1.9 | réel/projeté 0.95 | minutes 28.7
   rang 9                  54 matchs | 0 min : 39 | biais -10.8 | réel/projeté 0.61 | minutes 17.8
   rang inconnu           108 matchs | 0 min : 61 | biais -11.6 | réel/projeté 0.62 | minutes 20.8
-Projetés ≥ 20 pts mais 0 minute (absents / pas utilisés) : 1533 sur 6528
-  - L.Doncic (LAL) (event 9) : projeté 65.5, statut actuel a, news : -
-  - L.Doncic (LAL) (event 19) : projeté 65.5, statut actuel a, news : -
-  - L.Doncic (LAL) (event 49) : projeté 65.5, statut actuel a, news : -
-  - L.Doncic (LAL) (event 52) : projeté 65.5, statut actuel a, news : -
+Projetés ≥ 20 pts mais 0 minute (absents / pas utilisés) : 1592 sur 6578
+  - L.Doncic (LAL) (event 9) : projeté 65.5, statut actuel d, news : Calf expected back 2026-12-18
+  - L.Doncic (LAL) (event 19) : projeté 65.5, statut actuel d, news : Calf expected back 2026-12-18
+  - L.Doncic (LAL) (event 49) : projeté 65.5, statut actuel d, news : Calf expected back 2026-12-18
+  - L.Doncic (LAL) (event 52) : projeté 65.5, statut actuel d, news : Calf expected back 2026-12-18
   - G.Antetokounmpo (MIA) (event 33) : projeté 60.2, statut actuel a, news : -
   - G.Antetokounmpo (MIA) (event 47) : projeté 60.2, statut actuel a, news : -
   - V.Wembanyama (SAS) (event 34) : projeté 58.9, statut actuel a, news : -
@@ -879,85 +894,71 @@ Plus grosses sous-estimations :
 ======================================================================
 CALIBRATION DU MODÈLE (points réels / points attendus, par rang)
 ======================================================================
-  rang 1   : 3457 joueurs-matchs | réel  113172 / attendu  106158 = 1.07 → facteur appliqué 1.066
-  rang 2   : 3082 joueurs-matchs | réel   52806 / attendu   51250 = 1.03 → facteur appliqué 1.030
-  rang 3+  : 3882 joueurs-matchs | réel   19823 / attendu   16574 = 1.20 → facteur appliqué 1.150
-  rang ?   :  851 joueurs-matchs | réel    2600 / attendu    3388 = 0.77 → facteur appliqué 0.792
+  rang 1   : 3481 joueurs-matchs | réel  114070 / attendu  106944 = 1.07 → facteur appliqué 1.066
+  rang 2   : 3107 joueurs-matchs | réel   53292 / attendu   51665 = 1.03 → facteur appliqué 1.031
+  rang 3+  : 3909 joueurs-matchs | réel   19925 / attendu   16663 = 1.20 → facteur appliqué 1.150
+  rang ?   :  853 joueurs-matchs | réel    2606 / attendu    3396 = 0.77 → facteur appliqué 0.792
 Erreur restante du modèle par tranche de prix (après la calibration par rang) :
-  10-15 M$  : 1967 joueurs-matchs | réel   61835 / attendu   59153 = 1.05 → facteur appliqué 1.045
-  7-10 M$   : 2755 joueurs-matchs | réel   56646 / attendu   54671 = 1.04 → facteur appliqué 1.036
-  < 7 M$    : 5932 joueurs-matchs | réel   41980 / attendu   39733 = 1.06 → facteur appliqué 1.056
-  ≥ 15 M$   :  618 joueurs-matchs | réel   27940 / attendu   26377 = 1.06 → facteur appliqué 1.058
+  10-15 M$  : 1982 joueurs-matchs | réel   62416 / attendu   59620 = 1.05 → facteur appliqué 1.047
+  7-10 M$   : 2773 joueurs-matchs | réel   56980 / attendu   54997 = 1.04 → facteur appliqué 1.036
+  < 7 M$    : 5972 joueurs-matchs | réel   42292 / attendu   40032 = 1.06 → facteur appliqué 1.056
+  ≥ 15 M$   :  623 joueurs-matchs | réel   28205 / attendu   26588 = 1.06 → facteur appliqué 1.060
 
 Vérification du barème (points du jeu vs formule des projections) :
   Statistiques fournies par le jeu : ['assists', 'blocks', 'can_auto_sub_in', 'can_auto_sub_out', 'in_dreamteam', 'minutes', 'played', 'points_scored', 'rebounds', 'steals', 'total_points']
-  Écart moyen jeu − formule : +0.40 pts (sur 8674 matchs) ; écart absolu moyen 0.89
-  Rapport points du jeu / formule (médiane) : 10.11
+  Écart moyen jeu − formule : +0.40 pts (sur 8686 matchs) ; écart absolu moyen 0.89
+  Rapport points du jeu / formule (médiane) : 10.12
 
 ======================================================================
 STATUTS DU JEU (joueurs non disponibles à 100 %)
 ======================================================================
+  statut i | chances ce Gameday 25 | prochain 25 : 48 joueurs
+      C.McCollum (ATL) : Calf expected back 2026-12-26
+      P.Pritchard (BOS) : Personal expected back 2026-12-18
+      K.Knueppel (CHA) : Hamstring expected back 2026-12-21
+      K.Irving (DAL) : Knee expected back 2026-12-19
   statut u | chances ce Gameday None | prochain None : 47 joueurs
       T.DeVries (BOS) : -
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
-  statut i | chances ce Gameday 25 | prochain 25 : 35 joueurs
-      C.McCollum (ATL) : Calf expected back 2026-12-26
-      K.Knueppel (CHA) : Hamstring expected back 2026-12-21
-      T.Biberovic (DAL) : Heel expected back 2026-12-22
-      S.Jones (DEN) : Thumb expected back 2026-12-23
-  statut u | chances ce Gameday 0 | prochain 0 : 32 joueurs
-      A.Newell (ATL) : Toe expected back 2027-03-17
-      K.Gilbert (ATL) : Knee expected back 2027-01-01
-      H.Veesaar (ATL) : Knee expected back 2027-07-01
-      N.Traore (BKN) : Hamstring expected back 2027-01-27
-  statut i | chances ce Gameday 0 | prochain 0 : 29 joueurs
+  statut i | chances ce Gameday 0 | prochain 0 : 32 joueurs
       J.Johnson (ATL) : Ankle expected back 2026-12-26
       M.Gueye (ATL) : Foot expected back 2027-01-07
       C.Wilson (CHI) : Hand expected back 2027-01-02
       N.Tomlin (CLE) : Back expected back 2027-01-06
+  statut u | chances ce Gameday 0 | prochain 0 : 30 joueurs
+      A.Newell (ATL) : Toe expected back 2027-03-17
+      K.Gilbert (ATL) : Knee expected back 2027-01-01
+      H.Veesaar (ATL) : Knee expected back 2027-07-01
+      N.Traore (BKN) : Hamstring expected back 2027-01-27
   statut u | chances ce Gameday 100 | prochain 100 : 14 joueurs
       I.McKneely (ATL) : -
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut i | chances ce Gameday 100 | prochain 25 : 12 joueurs
-      P.Pritchard (BOS) : Personal expected back 2026-12-18
-      C.White (CHA) : Calf expected back 2026-12-18
-      K.Irving (DAL) : Knee expected back 2026-12-19
-      A.Gordon (DEN) : Not Injury Related expected back 2026-12-20
-  statut d | chances ce Gameday 100 | prochain 75 : 6 joueurs
+  statut d | chances ce Gameday 75 | prochain 75 : 10 joueurs
       B.Scheierman (BOS) : Rest expected back 2026-12-18
-      N.Essengue (CHI) : Neck expected back 2026-12-18
-      S.Adams (HOU) : Back expected back 2026-12-18
-      T.McConnell (IND) : Hamstring expected back 2026-12-17
-  statut i | chances ce Gameday 75 | prochain 25 : 5 joueurs
-      J.Howard (DAL) : Knee expected back 2026-12-19
-      S.de Larrea (DAL) : Knee expected back 2026-12-19
-      D.Melton (GSW) : Knee expected back 2026-12-18
-      Q.Post (MEM) : Ankle expected back 2026-12-18
-  statut d | chances ce Gameday 25 | prochain 75 : 2 joueurs
       M.Wagner (BKN) : Knee expected back 2026-12-18
+      N.Essengue (CHI) : Neck expected back 2026-12-18
       P.Reed (DET) : Ankle expected back 2026-12-18
-  statut d | chances ce Gameday 75 | prochain 75 : 2 joueurs
-      D.Green (GSW) : Abdomen expected back 2026-12-18
-      D.Wade (PHI) : Hamstring expected back 2026-12-17
-  statut i | chances ce Gameday 75 | prochain 75 : 1 joueurs
-      T.Lawal (DAL) : Ankle expected back 2026-12-17
-  statut d | chances ce Gameday 0 | prochain 0 : 1 joueurs
-      A.Johnson (NOP) : Knee expected back 2026-12-27
-  statut i | chances ce Gameday 25 | prochain 0 : 1 joueurs
-      K.Leonard (TOR) : Knee expected back 2027-02-26
+  statut i | chances ce Gameday 100 | prochain 25 : 1 joueurs
+      A.Wiggins (ATL) : Achilles expected back 2026-12-19
+  statut i | chances ce Gameday 25 | prochain 75 : 1 joueurs
+      C.White (CHA) : Calf expected back 2026-12-19
+  statut d | chances ce Gameday 100 | prochain 75 : 1 joueurs
+      T.Herro (MIL) : Foot expected back 2026-12-18
+  statut d | chances ce Gameday 0 | prochain 75 : 1 joueurs
+      A.Johnson (NOP) : Knee expected back 2026-12-20
 
 ======================================================================
 LIGUE FIRST TEAM
 ======================================================================
-  Rang : 65 / 649 (+3 depuis la dernière journée) | total 9044 pts | dernière journée 271 pts
-  Écart avec le 1er : 973 pts
-  Écart avec le rang juste devant (64e) : 0 pts
-  Avance sur le rang juste derrière (66e) : 7 pts
-  Joueurs les plus présents chez les 64 équipes devant toi (Gameday 54) : Y.Lendeborg (GSW) 58, D.Acuff Jr. (SAC) 57, V.Wembanyama (SAS) 56, D.Mitchell (MIA) 50, C.Flagg (DAL) 38, S.Cissoko (POR) 36, D.Avdija (POR) 35, C.Spencer (MEM) 33, K.George (WAS) 22, J.Fears (NOP) 17, A.Mara (OKC) 16, D.Jenkins (DET) 13, B.Hyland (MIN) 13, S.Barnes (TOR) 11, T.Shannon Jr. (MIN) 10
-  All-Star : déjà joué par 46 des 64 équipes devant toi (72 %) ; par Gameday : event 2 : 2, event 3 : 4, event 4 : 1, event 5 : 1, event 8 : 1, event 12 : 1, event 13 : 4, event 14 : 3, event 15 : 1, event 16 : 1, event 18 : 1, event 21 : 1, event 23 : 3, event 25 : 2, event 28 : 1, event 35 : 3, event 38 : 4, event 44 : 5, event 46 : 3, event 47 : 1, event 48 : 2, event 53 : 1
-  Wildcard : déjà joué par 62 des 64 équipes devant toi (97 %) ; par Gameday : event 4 : 1, event 9 : 1, event 13 : 4, event 14 : 1, event 16 : 1, event 19 : 1, event 20 : 1, event 21 : 1, event 22 : 2, event 23 : 5, event 24 : 1, event 25 : 1, event 27 : 2, event 30 : 1, event 33 : 1, event 35 : 2, event 40 : 8, event 41 : 2, event 42 : 2, event 43 : 6, event 45 : 3, event 47 : 6, event 48 : 1, event 50 : 2, event 52 : 3, event 53 : 3
-  wildcard_fenetre : déjà joué par 36 des 64 équipes devant toi (56 %) ; par Gameday : 
+  Rang : 63 / 649 (+2 depuis la dernière journée) | total 9169 pts | dernière journée 125 pts
+  Écart avec le 1er : 1005 pts
+  Écart avec le rang juste devant (62e) : 3 pts
+  Avance sur le rang juste derrière (64e) : 11 pts
+  Joueurs les plus présents chez les 62 équipes devant toi (Gameday 55) : Y.Lendeborg (GSW) 57, D.Acuff Jr. (SAC) 56, V.Wembanyama (SAS) 53, D.Mitchell (MIA) 48, C.Flagg (DAL) 43, D.Avdija (POR) 36, S.Cissoko (POR) 35, C.Spencer (MEM) 31, K.George (WAS) 21, A.Mara (OKC) 17, J.Fears (NOP) 14, B.Hyland (MIN) 12, D.Jenkins (DET) 11, T.Shannon Jr. (MIN) 9, J.Murray (DEN) 9
+  All-Star : déjà joué par 44 des 62 équipes devant toi (71 %) ; par Gameday : event 2 : 2, event 3 : 3, event 5 : 1, event 8 : 1, event 9 : 1, event 12 : 1, event 13 : 4, event 14 : 3, event 15 : 1, event 18 : 1, event 21 : 1, event 23 : 3, event 25 : 2, event 28 : 1, event 35 : 3, event 38 : 4, event 44 : 5, event 46 : 3, event 47 : 1, event 48 : 2, event 53 : 1
+  Wildcard : déjà joué par 60 des 62 équipes devant toi (97 %) ; par Gameday : event 4 : 1, event 13 : 4, event 14 : 1, event 16 : 1, event 19 : 1, event 20 : 1, event 21 : 1, event 22 : 2, event 23 : 5, event 24 : 1, event 25 : 1, event 27 : 2, event 30 : 1, event 33 : 1, event 35 : 2, event 40 : 8, event 41 : 2, event 42 : 2, event 43 : 6, event 45 : 3, event 47 : 6, event 50 : 1, event 52 : 3, event 53 : 3, event 55 : 1
+  wildcard_fenetre : déjà joué par 35 des 62 équipes devant toi (56 %) ; par Gameday : 
