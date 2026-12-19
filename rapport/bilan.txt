@@ -914,10 +914,10 @@ CALIBRATION DU MODÈLE (points réels / points attendus, par rang)
   rang 3+  : 4024 joueurs-matchs | réel   20470 / attendu   17050 = 1.20 → facteur appliqué 1.150
   rang ?   :  881 joueurs-matchs | réel    2712 / attendu    3472 = 0.78 → facteur appliqué 0.804
 Erreur restante du modèle par tranche de prix (après la calibration par rang) :
-  10-15 M$  : 2038 joueurs-matchs | réel   64167 / attendu   61176 = 1.05 → facteur appliqué 1.049
-  7-10 M$   : 2864 joueurs-matchs | réel   58984 / attendu   56735 = 1.04 → facteur appliqué 1.039
-  < 7 M$    : 6160 joueurs-matchs | réel   43647 / attendu   41220 = 1.06 → facteur appliqué 1.058
-  ≥ 15 M$   :  640 joueurs-matchs | réel   28987 / attendu   27305 = 1.06 → facteur appliqué 1.061
+  10-15 M$  : 2038 joueurs-matchs | réel   64167 / attendu   61191 = 1.05 → facteur appliqué 1.048
+  7-10 M$   : 2864 joueurs-matchs | réel   58984 / attendu   56762 = 1.04 → facteur appliqué 1.039
+  < 7 M$    : 6160 joueurs-matchs | réel   43647 / attendu   41241 = 1.06 → facteur appliqué 1.058
+  ≥ 15 M$   :  640 joueurs-matchs | réel   28987 / attendu   27310 = 1.06 → facteur appliqué 1.061
 
 Vérification du barème (points du jeu vs formule des projections) :
   Statistiques fournies par le jeu : ['assists', 'blocks', 'can_auto_sub_in', 'can_auto_sub_out', 'in_dreamteam', 'minutes', 'played', 'points_scored', 'rebounds', 'steals', 'total_points']
@@ -932,7 +932,7 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
-  statut i | chances ce Gameday 25 | prochain 25 : 45 joueurs
+  statut i | chances ce Gameday 25 | prochain 25 : 42 joueurs
       A.Wiggins (ATL) : Achilles expected back 2026-12-20
       C.McCollum (ATL) : Calf expected back 2026-12-26
       E.Dëmin (BKN) : Illness expected back 2026-12-20
@@ -952,26 +952,27 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut d | chances ce Gameday 100 | prochain 75 : 9 joueurs
+  statut d | chances ce Gameday 100 | prochain 75 : 13 joueurs
       N.Queta (BOS) : Knee expected back 2026-12-20
       B.Miller (CHA) : Head expected back 2026-12-19
-      J.Duren (DET) : Hamstring expected back 2026-12-20
-      B.Ingram (LAC) : Head expected back 2026-12-20
-  statut i | chances ce Gameday 75 | prochain 25 : 6 joueurs
+      P.Williams (CHI) : Hamstring expected back 2026-12-19
+      J.Smith (CHI) : Calf expected back 2026-12-19
+  statut i | chances ce Gameday 75 | prochain 25 : 7 joueurs
       B.Scheierman (BOS) : Rest expected back 2026-12-20
+      T.Biberovic (DAL) : Heel expected back 2026-12-22
       S.Adams (HOU) : Back expected back 2026-12-20
       D.Mitchell (MIA) : Hamstring expected back 2026-12-20
-      C.LeVert (MIL) : Knee expected back 2026-12-20
   statut d | chances ce Gameday 75 | prochain 75 : 3 joueurs
-      T.Biberovic (DAL) : Heel expected back 2026-12-19
+      N.Essengue (CHI) : Pelvis expected back 2026-12-19
       A.Johnson (NOP) : Knee expected back 2026-12-20
       K.McCullar Jr. (TOR) : Hamstring expected back 2026-12-20
-  statut i | chances ce Gameday 75 | prochain 75 : 2 joueurs
-      N.Essengue (CHI) : Neck expected back 2026-12-19
-      W.Carter Jr. (ORL) : Ankle expected back 2026-12-19
   statut i | chances ce Gameday 100 | prochain 25 : 2 joueurs
       T.Brazile (DEN) : Thumb expected back 2026-12-21
       I.Jackson (LAC) : Head expected back 2026-12-20
+  statut i | chances ce Gameday 100 | prochain 0 : 1 joueurs
+      A.Mitchell (OKC) : Knee expected back 2027-10-01
+  statut i | chances ce Gameday 75 | prochain 75 : 1 joueurs
+      W.Carter Jr. (ORL) : Ankle expected back 2026-12-19
 
 ======================================================================
 LIGUE FIRST TEAM

@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-19T11:05:44.569383+00:00",
+ "lu": "2026-12-19T20:09:28.503964+00:00",
  "joueurs": {
   "aaron wiggins": {
    "nom": "Aaron Wiggins",
@@ -97,7 +97,7 @@
    "blessure": "Head Head",
    "retour_espn": "2026-12-19",
    "retour_commentaire": null,
-   "commentaire": "Miller exited Friday's 121-109 win over the Thunder at halftime due to concussion-like symptoms, ending the game with seven points (2-9 FG, 1-6 3Pt, 2-2 FT), five rebounds and four assists across 16 minutes.",
+   "commentaire": "Miller (concussion-like symptoms) is listed as probable for Saturday's game against the Trail Blazers.",
    "date": "2026-12-19"
   },
   "kon knueppel": {
@@ -109,13 +109,58 @@
    "commentaire": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",
    "date": "2026-12-10"
   },
+  "norman powell": {
+   "nom": "Norman Powell",
+   "statut": "Day-To-Day",
+   "blessure": "Other Illness",
+   "retour_espn": "2026-12-19",
+   "retour_commentaire": null,
+   "commentaire": "Powell (illness) is listed as questionable ahead of Saturday's game against the Mavericks.",
+   "date": "2026-12-19"
+  },
+  "patrick williams": {
+   "nom": "Patrick Williams",
+   "statut": "Day-To-Day",
+   "blessure": "Right Leg Hamstring",
+   "retour_espn": "2026-12-19",
+   "retour_commentaire": null,
+   "commentaire": "Williams (hamstring) is listed as probable for Saturday's game against the Mavericks.",
+   "date": "2026-12-19"
+  },
+  "jalen smith": {
+   "nom": "Jalen Smith",
+   "statut": "Day-To-Day",
+   "blessure": "Left Leg Calf",
+   "retour_espn": "2026-12-19",
+   "retour_commentaire": null,
+   "commentaire": "Smith (calf) is listed as doubtful for Saturday's game versus Dallas.",
+   "date": "2026-12-19"
+  },
+  "tre jones": {
+   "nom": "Tre Jones",
+   "statut": "Day-To-Day",
+   "blessure": "Other Illness",
+   "retour_espn": "2026-12-19",
+   "retour_commentaire": null,
+   "commentaire": "Jones is questionable for Saturday's game against Dallas due to an illness.",
+   "date": "2026-12-19"
+  },
   "noa essengue": {
    "nom": "Noa Essengue",
    "statut": "Day-To-Day",
-   "blessure": "Head Neck",
+   "blessure": "Left Groin Pelvis",
    "retour_espn": "2026-12-19",
    "retour_commentaire": null,
-   "commentaire": "Essengue (neck) is out for Friday's game against the Spurs.",
+   "commentaire": "Essengue is listed as questionable for Saturday's game against the Mavericks due to a left pelvic contusion.",
+   "date": "2026-12-19"
+  },
+  "josh giddey": {
+   "nom": "Josh Giddey",
+   "statut": "Day-To-Day",
+   "blessure": "Left Arm Shoulder",
+   "retour_espn": "2026-12-19",
+   "retour_commentaire": null,
+   "commentaire": "Giddey (shoulder) is listed as probable for Saturday's game in Dallas.",
    "date": "2026-12-19"
   },
   "caleb wilson": {
@@ -136,6 +181,24 @@
    "commentaire": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
    "date": "2026-12-14"
   },
+  "sergio de larrea": {
+   "nom": "Sergio de Larrea",
+   "statut": "Out",
+   "blessure": "Right Leg Knee",
+   "retour_espn": "2026-12-19",
+   "retour_commentaire": null,
+   "commentaire": "De Larrea (knee) is listed as doubtful for Saturday's game against the Bulls.",
+   "date": "2026-12-19"
+  },
+  "tarik biberovic": {
+   "nom": "Tarik Biberovic",
+   "statut": "Out",
+   "blessure": "Right Leg Heel",
+   "retour_espn": "2026-12-22",
+   "retour_commentaire": null,
+   "commentaire": "Biberovic (heel) has been ruled out for Saturday's game against Chicago.",
+   "date": "2026-12-19"
+  },
   "jett howard": {
    "nom": "Jett Howard",
    "statut": "Out",
@@ -143,24 +206,6 @@
    "retour_espn": "2026-12-22",
    "retour_commentaire": null,
    "commentaire": "Howard (knee) has been ruled out for Saturday's game against the Bulls.",
-   "date": "2026-12-18"
-  },
-  "sergio de larrea": {
-   "nom": "Sergio de Larrea",
-   "statut": "Out",
-   "blessure": "Right Leg Knee",
-   "retour_espn": "2026-12-19",
-   "retour_commentaire": null,
-   "commentaire": "De Larrea (knee) is listed as questionable for Saturday's game against the Bulls.",
-   "date": "2026-12-18"
-  },
-  "tarik biberovic": {
-   "nom": "Tarik Biberovic",
-   "statut": "Out",
-   "blessure": "Right Leg Heel",
-   "retour_espn": "2026-12-19",
-   "retour_commentaire": null,
-   "commentaire": "Biberovic (heel) is doubtful to play Saturday against the Bulls.",
    "date": "2026-12-18"
   },
   "kyrie irving": {
@@ -190,24 +235,6 @@
    "commentaire": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.",
    "date": "2026-12-07"
   },
-  "derrick jones": {
-   "nom": "Derrick Jones Jr.",
-   "statut": "Day-To-Day",
-   "blessure": "Not Injury Related",
-   "retour_espn": "2026-12-19",
-   "retour_commentaire": null,
-   "commentaire": "Jones (trade pending) is listed as questionable for Saturday's game against the Lakers.",
-   "date": "2026-12-19"
-  },
-  "rui hachimura": {
-   "nom": "Rui Hachimura",
-   "statut": "Day-To-Day",
-   "blessure": "Not Injury Related",
-   "retour_espn": "2026-12-19",
-   "retour_commentaire": null,
-   "commentaire": "Hachimura (trade pending) is listed as questionable for Saturday's game against the Lakers.",
-   "date": "2026-12-19"
-  },
   "trevon brazile": {
    "nom": "Trevon Brazile",
    "statut": "Out",
@@ -215,15 +242,6 @@
    "retour_espn": "2026-12-21",
    "retour_commentaire": null,
    "commentaire": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
-   "date": "2026-12-19"
-  },
-  "kris dunn": {
-   "nom": "Kris Dunn",
-   "statut": "Day-To-Day",
-   "blessure": "Not Injury Related",
-   "retour_espn": "2026-12-19",
-   "retour_commentaire": null,
-   "commentaire": "Dunn (trade) is questionable for Saturday's game against the Lakers.",
    "date": "2026-12-19"
   },
   "jalen duren": {
@@ -667,6 +685,15 @@
    "commentaire": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
    "date": "2026-12-16"
   },
+  "ajay mitchell": {
+   "nom": "Ajay Mitchell",
+   "statut": "Out",
+   "blessure": "Left Leg Knee",
+   "retour_espn": "2027-10-01",
+   "retour_commentaire": "2027-06-17",
+   "commentaire": "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports.",
+   "date": "2026-12-19"
+  },
   "alex caruso": {
    "nom": "Alex Caruso",
    "statut": "Day-To-Day",
@@ -683,15 +710,6 @@
    "retour_espn": "2026-12-20",
    "retour_commentaire": null,
    "commentaire": "Williams exited Friday's 121-109 loss to the Hornets in the third quarter due to an apparent back injury and didn't return, finishing with three points (1-5 FG, 1-4 3Pt), five rebounds and an assist across 16 minutes.",
-   "date": "2026-12-19"
-  },
-  "ajay mitchell": {
-   "nom": "Ajay Mitchell",
-   "statut": "Day-To-Day",
-   "blessure": "Left Leg Knee",
-   "retour_espn": "2026-12-20",
-   "retour_commentaire": null,
-   "commentaire": "Mitchell exited Friday's 121-109 loss to the Hornets in the second quarter and did not return due to an apparent left knee injury, finishing with 12 points (5-7 FG, 1-3 3Pt, 1-2 FT), four assists, two rebounds and one steal across 15 minutes.",
    "date": "2026-12-19"
   },
   "jalen williams": {
@@ -736,7 +754,7 @@
    "blessure": "Left Leg Ankle",
    "retour_espn": "2026-12-19",
    "retour_commentaire": null,
-   "commentaire": "Carter has been ruled out for Friday's game in Brooklyn due to a sprained left ankle.",
+   "commentaire": "Carter (ankle) is listed as questionable for Saturday's game in Atlanta.",
    "date": "2026-12-19"
   },
   "noah penda": {
