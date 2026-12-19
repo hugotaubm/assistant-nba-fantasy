@@ -4398,7 +4398,7 @@
 "b2b_presence": 1.0,
 "presence": 0.81,
 "age": 28,
-"rang_poste": 5,
+"rang_poste": 6,
 "poste_espn": "PG",
 "devant": [
 "Tyrese Haliburton",
@@ -4533,7 +4533,7 @@
 "presence": 0.97,
 "age": 25,
 "min_proj": 18.7,
-"rang_poste": 6,
+"rang_poste": 7,
 "poste_espn": "PG",
 "devant": [
 "Tyrese Haliburton",
@@ -4606,7 +4606,7 @@
 "presence": 0.94,
 "age": 21,
 "min_proj": 16.1,
-"rang_poste": 5,
+"rang_poste": 6,
 "poste_espn": "SG",
 "devant": [
 "Andrew Nembhard",
@@ -4905,7 +4905,7 @@
 "b2b_presence": 0.91,
 "presence": 0.95,
 "age": 26,
-"rang_poste": 6,
+"rang_poste": 5,
 "poste_espn": "PG",
 "devant": [
 "Darius Garland",
@@ -5037,7 +5037,7 @@
 "presence": 0.6,
 "age": 33,
 "min_proj": 25.3,
-"rang_poste": 5,
+"rang_poste": 4,
 "poste_espn": "PG",
 "devant": [
 "Darius Garland",
@@ -11970,6 +11970,6 @@
 "_source": "saison régulière 2025-26 (ESPN), mis à jour le 20/10/2026"
 },
 "roles": {
-"_source": "ESPN (hiérarchie + présaison), mis à jour le 19/12/2026"
+"_source": "ESPN (hiérarchie + présaison), mis à jour le 20/12/2026"
 }
 }
