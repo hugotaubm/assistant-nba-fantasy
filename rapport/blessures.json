@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-19T20:09:28.503964+00:00",
+ "lu": "2026-12-19T21:41:42.909052+00:00",
  "joueurs": {
   "aaron wiggins": {
    "nom": "Aaron Wiggins",
@@ -55,6 +55,15 @@
    "commentaire": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
    "date": "2026-09-21"
   },
+  "neemias queta": {
+   "nom": "Neemias Queta",
+   "statut": "Day-To-Day",
+   "blessure": "Right Leg Knee",
+   "retour_espn": "2026-12-20",
+   "retour_commentaire": null,
+   "commentaire": "Queta (knee) is questionable for Sunday's game against the Pistons.",
+   "date": "2026-12-19"
+  },
   "baylor scheierman": {
    "nom": "Baylor Scheierman",
    "statut": "Day-To-Day",
@@ -62,24 +71,6 @@
    "retour_espn": "2026-12-20",
    "retour_commentaire": null,
    "commentaire": "Scheierman (rest) won't play in Friday's game against the Jazz, Zack Cox of the Boston Herald reports.",
-   "date": "2026-12-19"
-  },
-  "neemias queta": {
-   "nom": "Neemias Queta",
-   "statut": "Day-To-Day",
-   "blessure": "Right Leg Knee",
-   "retour_espn": "2026-12-20",
-   "retour_commentaire": null,
-   "commentaire": "Queta (knee) won't return to Friday's game against the Jazz, Bobby Manning of CLNS Media Network reports.",
-   "date": "2026-12-19"
-  },
-  "egor demin": {
-   "nom": "Egor Demin",
-   "statut": "Day-To-Day",
-   "blessure": "Other Illness",
-   "retour_espn": "2026-12-20",
-   "retour_commentaire": null,
-   "commentaire": "Demin won't play in Friday's game against the Magic due to an illness, Erik Slater of ClutchPoints.com reports.",
    "date": "2026-12-19"
   },
   "nolan traore": {
@@ -433,23 +424,41 @@
    "commentaire": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
    "date": "2026-08-26"
   },
+  "adou thiero": {
+   "nom": "Adou Thiero",
+   "statut": "Day-To-Day",
+   "blessure": "Head Face",
+   "retour_espn": "2026-12-19",
+   "retour_commentaire": null,
+   "commentaire": "Thiero is questionable to play Saturday in Denver due to a left orbital contusion, Dave McMenamin of ESPN.com reports.",
+   "date": "2026-12-19"
+  },
   "matisse thybulle": {
    "nom": "Matisse Thybulle",
    "statut": "Day-To-Day",
    "blessure": "Right Leg Knee",
    "retour_espn": "2026-12-19",
    "retour_commentaire": null,
-   "commentaire": "Thybulle (knee) will not return to Friday's game at Minnesota, Thuc Nhi Nguyen of the Los Angeles Times reports. He'll finish with two steals in six minutes.",
+   "commentaire": "Thybulle (knee) is questionable for Saturday's game against Denver, Dave McMenamin of ESPN.com reports.",
    "date": "2026-12-19"
   },
   "bronny james": {
    "nom": "Bronny James",
    "statut": "Out",
    "blessure": "Other Illness",
-   "retour_espn": "2026-12-19",
+   "retour_espn": "2026-12-21",
    "retour_commentaire": null,
-   "commentaire": "James (illness) is listed as out for Friday's game in Minnesota.",
-   "date": "2026-12-17"
+   "commentaire": "James (illness) is out for Saturday's game in Denver, Dave McMenamin of ESPN.com reports.",
+   "date": "2026-12-19"
+  },
+  "luka doncic": {
+   "nom": "Luka Doncic",
+   "statut": "Out",
+   "blessure": "Right Leg Calf",
+   "retour_espn": "2026-12-21",
+   "retour_commentaire": null,
+   "commentaire": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
+   "date": "2026-12-19"
   },
   "quinten post": {
    "nom": "Quinten Post",
@@ -865,20 +874,11 @@
    "commentaire": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
    "date": "2026-09-11"
   },
-  "yang hansen": {
-   "nom": "Yang Hansen",
-   "statut": "Out",
-   "blessure": "Left Leg Ankle",
-   "retour_espn": "2026-12-19",
-   "retour_commentaire": null,
-   "commentaire": "Hansen (ankle) is questionable for Saturday's game against Charlotte.",
-   "date": "2026-12-18"
-  },
   "jrue holiday": {
    "nom": "Jrue Holiday",
    "statut": "Out",
-   "blessure": "Left Arm Shoulder",
-   "retour_espn": "2026-12-19",
+   "blessure": "",
+   "retour_espn": null,
    "retour_commentaire": null,
    "commentaire": "Holiday (shoulder) is questionable for Saturday's game in Charlotte.",
    "date": "2026-12-18"
@@ -955,6 +955,15 @@
    "commentaire": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
    "date": "2026-12-10"
   },
+  "scottie barnes": {
+   "nom": "Scottie Barnes",
+   "statut": "Out",
+   "blessure": "Right Leg Knee",
+   "retour_espn": "2026-12-22",
+   "retour_commentaire": null,
+   "commentaire": "Barnes (knee) is out for Friday's game against the Warriors.",
+   "date": "2026-12-19"
+  },
   "jamison battle": {
    "nom": "Jamison Battle",
    "statut": "Day-To-Day",
@@ -962,15 +971,6 @@
    "retour_espn": "2026-12-20",
    "retour_commentaire": null,
    "commentaire": "Battle (back) won't play in Friday's game against the Warriors, Blake Murphy of Sportsnet.ca reports.",
-   "date": "2026-12-19"
-  },
-  "scottie barnes": {
-   "nom": "Scottie Barnes",
-   "statut": "Day-To-Day",
-   "blessure": "Right Leg Knee",
-   "retour_espn": "2026-12-20",
-   "retour_commentaire": null,
-   "commentaire": "Barnes (knee) is out for Friday's game against the Warriors.",
    "date": "2026-12-19"
   },
   "jakob poeltl": {

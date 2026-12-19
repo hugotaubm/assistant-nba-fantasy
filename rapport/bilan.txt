@@ -871,10 +871,10 @@ Par rang dans la hiérarchie ESPN (1 = titulaire) :
   rang 9                  56 matchs | 0 min : 41 | biais -10.8 | réel/projeté 0.61 | minutes 17.8
   rang inconnu           112 matchs | 0 min : 63 | biais -11.4 | réel/projeté 0.62 | minutes 20.7
 Projetés ≥ 20 pts mais 0 minute (absents / pas utilisés) : 1656 sur 6774
-  - L.Doncic (LAL) (event 9) : projeté 65.5, statut actuel a, news : -
-  - L.Doncic (LAL) (event 19) : projeté 65.5, statut actuel a, news : -
-  - L.Doncic (LAL) (event 49) : projeté 65.5, statut actuel a, news : -
-  - L.Doncic (LAL) (event 52) : projeté 65.5, statut actuel a, news : -
+  - L.Doncic (LAL) (event 9) : projeté 65.5, statut actuel i, news : Calf expected back 2026-12-21
+  - L.Doncic (LAL) (event 19) : projeté 65.5, statut actuel i, news : Calf expected back 2026-12-21
+  - L.Doncic (LAL) (event 49) : projeté 65.5, statut actuel i, news : Calf expected back 2026-12-21
+  - L.Doncic (LAL) (event 52) : projeté 65.5, statut actuel i, news : Calf expected back 2026-12-21
   - G.Antetokounmpo (MIA) (event 33) : projeté 60.2, statut actuel a, news : -
   - G.Antetokounmpo (MIA) (event 47) : projeté 60.2, statut actuel a, news : -
   - V.Wembanyama (SAS) (event 34) : projeté 58.9, statut actuel a, news : -
@@ -932,11 +932,11 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
-  statut i | chances ce Gameday 25 | prochain 25 : 42 joueurs
+  statut i | chances ce Gameday 25 | prochain 25 : 40 joueurs
       A.Wiggins (ATL) : Achilles expected back 2026-12-20
       C.McCollum (ATL) : Calf expected back 2026-12-26
-      E.Dëmin (BKN) : Illness expected back 2026-12-20
       K.Knueppel (CHA) : Hamstring expected back 2026-12-21
+      K.Irving (DAL) : Knee expected back 2026-12-22
   statut i | chances ce Gameday 0 | prochain 0 : 34 joueurs
       J.Johnson (ATL) : Ankle expected back 2026-12-26
       M.Gueye (ATL) : Foot expected back 2027-01-07
@@ -952,16 +952,16 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut d | chances ce Gameday 100 | prochain 75 : 13 joueurs
+  statut d | chances ce Gameday 100 | prochain 75 : 14 joueurs
       N.Queta (BOS) : Knee expected back 2026-12-20
       B.Miller (CHA) : Head expected back 2026-12-19
       P.Williams (CHI) : Hamstring expected back 2026-12-19
       J.Smith (CHI) : Calf expected back 2026-12-19
-  statut i | chances ce Gameday 75 | prochain 25 : 7 joueurs
+  statut i | chances ce Gameday 75 | prochain 25 : 8 joueurs
       B.Scheierman (BOS) : Rest expected back 2026-12-20
       T.Biberovic (DAL) : Heel expected back 2026-12-22
       S.Adams (HOU) : Back expected back 2026-12-20
-      D.Mitchell (MIA) : Hamstring expected back 2026-12-20
+      L.Doncic (LAL) : Calf expected back 2026-12-21
   statut d | chances ce Gameday 75 | prochain 75 : 3 joueurs
       N.Essengue (CHI) : Pelvis expected back 2026-12-19
       A.Johnson (NOP) : Knee expected back 2026-12-20
