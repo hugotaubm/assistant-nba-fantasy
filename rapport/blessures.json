@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-20T17:04:40.372315+00:00",
+ "lu": "2026-12-20T18:47:13.631419+00:00",
  "joueurs": {
   "aaron wiggins": {
    "nom": "Aaron Wiggins",
@@ -181,6 +181,15 @@
    "commentaire": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
    "date": "2026-12-20"
   },
+  "jalen duren": {
+   "nom": "Jalen Duren",
+   "statut": "Out",
+   "blessure": "Right Leg Hamstring",
+   "retour_espn": "2026-12-22",
+   "retour_commentaire": null,
+   "commentaire": "Duren (hamstring) has been ruled out for Sunday's game against the Celtics.",
+   "date": "2026-12-20"
+  },
   "javonte green": {
    "nom": "Javonte Green",
    "statut": "Out",
@@ -197,15 +206,6 @@
    "retour_espn": "2026-12-20",
    "retour_commentaire": null,
    "commentaire": "Reed (ankle) is questionable to face the Celtics on Sunday.",
-   "date": "2026-12-19"
-  },
-  "jalen duren": {
-   "nom": "Jalen Duren",
-   "statut": "Day-To-Day",
-   "blessure": "Right Leg Hamstring",
-   "retour_espn": "2026-12-20",
-   "retour_commentaire": null,
-   "commentaire": "Duren (hamstring) is questionable for Sunday's game in Boston.",
    "date": "2026-12-19"
   },
   "cade cunningham": {
@@ -496,41 +496,23 @@
    "commentaire": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
    "date": "2026-11-07"
   },
-  "andrew wiggins": {
-   "nom": "Andrew Wiggins",
-   "statut": "Day-To-Day",
-   "blessure": "Other Personal",
-   "retour_espn": "2026-12-20",
+  "caris levert": {
+   "nom": "Caris LeVert",
+   "statut": "Out",
+   "blessure": "Leg Knee",
+   "retour_espn": "2026-12-21",
    "retour_commentaire": null,
-   "commentaire": "Wiggins (personal) is listed as questionable for Sunday's game versus Sacramento.",
-   "date": "2026-12-19"
-  },
-  "davion mitchell": {
-   "nom": "Davion Mitchell",
-   "statut": "Day-To-Day",
-   "blessure": "Leg Hamstring",
-   "retour_espn": "2026-12-20",
-   "retour_commentaire": null,
-   "commentaire": "Mitchell (hamstring) is probable for Sunday's game against the Kings.",
-   "date": "2026-12-19"
+   "commentaire": "LeVert (knee) has been ruled out for Sunday's game against the Warriors.",
+   "date": "2026-12-20"
   },
   "nate ament": {
    "nom": "Nate Ament",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Torso Back",
-   "retour_espn": "2026-12-20",
+   "retour_espn": "2026-12-21",
    "retour_commentaire": null,
-   "commentaire": "Ament (back) is questionable for Sunday's game against Golden State.",
-   "date": "2026-12-19"
-  },
-  "caris levert": {
-   "nom": "Caris LeVert",
-   "statut": "Day-To-Day",
-   "blessure": "Leg Knee",
-   "retour_espn": "2026-12-20",
-   "retour_commentaire": null,
-   "commentaire": "LeVert (knee) is questionable for Sunday's game versus the Warriors.",
-   "date": "2026-12-19"
+   "commentaire": "Ament (back) has been ruled out for Sunday's game against Golden State.",
+   "date": "2026-12-20"
   },
   "jaime jaquez": {
    "nom": "Jaime Jaquez Jr.",
@@ -550,6 +532,15 @@
    "commentaire": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
    "date": "2026-11-30"
   },
+  "donte divincenzo": {
+   "nom": "Donte DiVincenzo",
+   "statut": "Out",
+   "blessure": "Right Leg Achilles",
+   "retour_espn": "2027-01-03",
+   "retour_commentaire": null,
+   "commentaire": "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.",
+   "date": "2026-12-20"
+  },
   "terrence shannon": {
    "nom": "Terrence Shannon Jr.",
    "statut": "Out",
@@ -567,15 +558,6 @@
    "retour_commentaire": "2026-12-24",
    "commentaire": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
    "date": "2026-12-16"
-  },
-  "donte divincenzo": {
-   "nom": "Donte DiVincenzo",
-   "statut": "Out",
-   "blessure": "Right Leg Achilles",
-   "retour_espn": "2027-01-03",
-   "retour_commentaire": null,
-   "commentaire": "DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
-   "date": "2026-12-07"
   },
   "anthony edwards": {
    "nom": "Anthony Edwards",
@@ -783,6 +765,24 @@
    "retour_commentaire": null,
    "commentaire": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",
    "date": "2026-12-11"
+  },
+  "dominick barlow": {
+   "nom": "Dominick Barlow",
+   "statut": "Day-To-Day",
+   "blessure": "Other Illness",
+   "retour_espn": "2026-12-21",
+   "retour_commentaire": null,
+   "commentaire": "Barlow (illness) didn't practice Sunday, Adam Aaronson of PhillyVoice.com reports.",
+   "date": "2026-12-20"
+  },
+  "joel embiid": {
+   "nom": "Joel Embiid",
+   "statut": "Day-To-Day",
+   "blessure": "Left Leg Ankle",
+   "retour_espn": "2026-12-21",
+   "retour_commentaire": null,
+   "commentaire": "Embiid didn't practice Sunday due to a left ankle injury, Adam Aaronson of PhillyVoice.com reports.",
+   "date": "2026-12-20"
   },
   "jabari walker": {
    "nom": "Jabari Walker",

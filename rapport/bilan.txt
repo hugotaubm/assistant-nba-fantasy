@@ -947,7 +947,7 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
-  statut i | chances ce Gameday 25 | prochain 25 : 43 joueurs
+  statut i | chances ce Gameday 25 | prochain 25 : 39 joueurs
       C.McCollum (ATL) : Calf expected back 2026-12-26
       K.Knueppel (CHA) : Hamstring expected back 2026-12-21
       K.Irving (DAL) : Knee expected back 2026-12-22
@@ -967,24 +967,26 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut d | chances ce Gameday 75 | prochain 75 : 10 joueurs
+  statut d | chances ce Gameday 75 | prochain 75 : 9 joueurs
       N.Queta (BOS) : Knee expected back 2026-12-20
-      J.Duren (DET) : Hamstring expected back 2026-12-20
       B.Ingram (LAC) : Head expected back 2026-12-20
       T.Watford (NOP) : Ankle expected back 2026-12-20
-  statut i | chances ce Gameday 75 | prochain 25 : 4 joueurs
-      J.Smith (CHI) : Calf expected back 2026-12-21
-      N.Essengue (CHI) : Pelvis expected back 2026-12-21
-      A.Thiero (LAL) : Face expected back 2026-12-21
-      M.Thybulle (LAL) : Knee expected back 2026-12-21
-  statut d | chances ce Gameday 100 | prochain 75 : 4 joueurs
+      A.Johnson (NOP) : Knee expected back 2026-12-20
+  statut d | chances ce Gameday 100 | prochain 75 : 6 joueurs
       S.Curry (GSW) : Elbow expected back 2026-12-20
       G.Santos (GSW) : Pelvis expected back 2026-12-20
       B.Smith (IND) : Shoulder expected back 2026-12-20
       Y.Niederhäuser (LAC) : Toe expected back 2026-12-20
-  statut i | chances ce Gameday 25 | prochain 75 : 2 joueurs
+  statut i | chances ce Gameday 75 | prochain 25 : 5 joueurs
+      J.Smith (CHI) : Calf expected back 2026-12-21
+      N.Essengue (CHI) : Pelvis expected back 2026-12-21
+      J.Duren (DET) : Hamstring expected back 2026-12-22
+      A.Thiero (LAL) : Face expected back 2026-12-21
+  statut i | chances ce Gameday 25 | prochain 75 : 4 joueurs
       A.Gordon (LAC) : Not Injury Related expected back 2026-12-21
+      C.LeVert (MIL) : Knee expected back 2026-12-21
       J.Jaquez Jr. (MIL) : Ankle expected back 2026-12-21
+      N.Ament (MIL) : Back expected back 2026-12-21
   statut i | chances ce Gameday 0 | prochain 25 : 1 joueurs
       C.Boozer (MEM) : Ankle expected back 2026-12-21
   statut i | chances ce Gameday 100 | prochain 25 : 1 joueurs
