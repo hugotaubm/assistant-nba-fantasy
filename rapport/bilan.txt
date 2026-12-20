@@ -929,10 +929,10 @@ CALIBRATION DU MODÈLE (points réels / points attendus, par rang)
   rang 3+  : 4063 joueurs-matchs | réel   20577 / attendu   17154 = 1.20 → facteur appliqué 1.150
   rang ?   :  889 joueurs-matchs | réel    2712 / attendu    3484 = 0.78 → facteur appliqué 0.801
 Erreur restante du modèle par tranche de prix (après la calibration par rang) :
-  10-15 M$  : 2060 joueurs-matchs | réel   64973 / attendu   61834 = 1.05 → facteur appliqué 1.050
-  7-10 M$   : 2894 joueurs-matchs | réel   59646 / attendu   57259 = 1.04 → facteur appliqué 1.041
-  < 7 M$    : 6224 joueurs-matchs | réel   44060 / attendu   41673 = 1.06 → facteur appliqué 1.057
-  ≥ 15 M$   :  643 joueurs-matchs | réel   29109 / attendu   27403 = 1.06 → facteur appliqué 1.061
+  10-15 M$  : 2060 joueurs-matchs | réel   64973 / attendu   61846 = 1.05 → facteur appliqué 1.050
+  7-10 M$   : 2894 joueurs-matchs | réel   59646 / attendu   57285 = 1.04 → facteur appliqué 1.041
+  < 7 M$    : 6224 joueurs-matchs | réel   44060 / attendu   41682 = 1.06 → facteur appliqué 1.057
+  ≥ 15 M$   :  643 joueurs-matchs | réel   29109 / attendu   27409 = 1.06 → facteur appliqué 1.061
 
 Vérification du barème (points du jeu vs formule des projections) :
   Statistiques fournies par le jeu : ['assists', 'blocks', 'can_auto_sub_in', 'can_auto_sub_out', 'in_dreamteam', 'minutes', 'played', 'points_scored', 'rebounds', 'steals', 'total_points']
@@ -985,8 +985,8 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
   statut i | chances ce Gameday 25 | prochain 75 : 2 joueurs
       A.Gordon (LAC) : Not Injury Related expected back 2026-12-21
       J.Jaquez Jr. (MIL) : Ankle expected back 2026-12-21
-  statut d | chances ce Gameday 0 | prochain 75 : 1 joueurs
-      C.Boozer (MEM) : Ankle expected back 2026-12-20
+  statut i | chances ce Gameday 0 | prochain 25 : 1 joueurs
+      C.Boozer (MEM) : Ankle expected back 2026-12-21
   statut i | chances ce Gameday 100 | prochain 25 : 1 joueurs
       G.Bitadze (ORL) : Shoulder expected back 2026-12-21
   statut i | chances ce Gameday 100 | prochain 75 : 1 joueurs

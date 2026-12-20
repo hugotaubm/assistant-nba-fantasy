@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-20T09:05:39.732224+00:00",
+ "lu": "2026-12-20T17:04:40.372315+00:00",
  "joueurs": {
   "aaron wiggins": {
    "nom": "Aaron Wiggins",
@@ -84,21 +84,21 @@
   },
   "noa essengue": {
    "nom": "Noa Essengue",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Left Groin Pelvis",
    "retour_espn": "2026-12-21",
    "retour_commentaire": null,
    "commentaire": "Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
-   "date": "2026-12-19"
+   "date": "2026-12-20"
   },
   "jalen smith": {
    "nom": "Jalen Smith",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Left Leg Calf",
    "retour_espn": "2026-12-21",
    "retour_commentaire": null,
    "commentaire": "Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
-   "date": "2026-12-19"
+   "date": "2026-12-20"
   },
   "caleb wilson": {
    "nom": "Caleb Wilson",
@@ -117,6 +117,15 @@
    "retour_commentaire": null,
    "commentaire": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
    "date": "2026-12-14"
+  },
+  "kyrie irving": {
+   "nom": "Kyrie Irving",
+   "statut": "Day-To-Day",
+   "blessure": "Left Leg Knee",
+   "retour_espn": "2026-12-22",
+   "retour_commentaire": null,
+   "commentaire": "Irving (knee) has been ruled out for Saturday's game against the Bulls.",
+   "date": "2026-12-20"
   },
   "sergio de larrea": {
    "nom": "Sergio de Larrea",
@@ -145,15 +154,6 @@
    "commentaire": "Howard (knee) has been ruled out for Saturday's game against the Bulls.",
    "date": "2026-12-18"
   },
-  "kyrie irving": {
-   "nom": "Kyrie Irving",
-   "statut": "Out",
-   "blessure": "Left Leg Knee",
-   "retour_espn": "2026-12-22",
-   "retour_commentaire": null,
-   "commentaire": "Irving (knee) has been ruled out for Saturday's game against the Bulls.",
-   "date": "2026-12-18"
-  },
   "p j washington": {
    "nom": "P.J. Washington",
    "statut": "Out",
@@ -174,12 +174,12 @@
   },
   "trevon brazile": {
    "nom": "Trevon Brazile",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Right Arm Thumb",
    "retour_espn": "2026-12-21",
    "retour_commentaire": null,
    "commentaire": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
-   "date": "2026-12-19"
+   "date": "2026-12-20"
   },
   "javonte green": {
    "nom": "Javonte Green",
@@ -397,22 +397,31 @@
    "commentaire": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
    "date": "2026-08-26"
   },
+  "adou thiero": {
+   "nom": "Adou Thiero",
+   "statut": "Day-To-Day",
+   "blessure": "Head Face",
+   "retour_espn": "2026-12-21",
+   "retour_commentaire": null,
+   "commentaire": "Thiero (face) is out for Saturday's game against the Nuggets.",
+   "date": "2026-12-20"
+  },
   "matisse thybulle": {
    "nom": "Matisse Thybulle",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Right Leg Knee",
    "retour_espn": "2026-12-21",
    "retour_commentaire": null,
    "commentaire": "Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of SI.com reports.",
    "date": "2026-12-20"
   },
-  "adou thiero": {
-   "nom": "Adou Thiero",
-   "statut": "Out",
-   "blessure": "Head Face",
+  "luka doncic": {
+   "nom": "Luka Doncic",
+   "statut": "Day-To-Day",
+   "blessure": "Right Leg Calf",
    "retour_espn": "2026-12-21",
    "retour_commentaire": null,
-   "commentaire": "Thiero (face) is out for Saturday's game against the Nuggets.",
+   "commentaire": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
    "date": "2026-12-20"
   },
   "bronny james": {
@@ -424,14 +433,14 @@
    "commentaire": "James (illness) is out for Saturday's game in Denver, Dave McMenamin of ESPN.com reports.",
    "date": "2026-12-19"
   },
-  "luka doncic": {
-   "nom": "Luka Doncic",
+  "cameron boozer": {
+   "nom": "Cameron Boozer",
    "statut": "Out",
-   "blessure": "Right Leg Calf",
+   "blessure": "Right Leg Ankle",
    "retour_espn": "2026-12-21",
    "retour_commentaire": null,
-   "commentaire": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
-   "date": "2026-12-19"
+   "commentaire": "Boozer (ankle) has been ruled out for Sunday's game against the Suns.",
+   "date": "2026-12-20"
   },
   "karim lopez": {
    "nom": "Karim Lopez",
@@ -451,20 +460,11 @@
    "commentaire": "Post (ankle) has been ruled out for Sunday's game against the Suns.",
    "date": "2026-12-19"
   },
-  "cameron boozer": {
-   "nom": "Cameron Boozer",
-   "statut": "Out",
-   "blessure": "Right Leg Ankle",
-   "retour_espn": "2026-12-20",
-   "retour_commentaire": null,
-   "commentaire": "Boozer (ankle) is listed as doubtful for Sunday's game against the Suns.",
-   "date": "2026-12-19"
-  },
   "lawson lovering": {
    "nom": "Lawson Lovering",
    "statut": "Day-To-Day",
    "blessure": "Right Leg Toe",
-   "retour_espn": "2026-12-19",
+   "retour_espn": "2026-12-21",
    "retour_commentaire": null,
    "commentaire": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
    "date": "2026-12-15"
@@ -732,7 +732,7 @@
   },
   "goga bitadze": {
    "nom": "Goga Bitadze",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Left Arm Shoulder",
    "retour_espn": "2026-12-21",
    "retour_commentaire": null,
