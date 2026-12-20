@@ -5916,12 +5916,12 @@
 "b2b_presence": 0.83,
 "presence": 0.83,
 "age": 25,
-"rang_poste": 5,
+"rang_poste": 4,
 "poste_espn": "SF",
 "devant": [
-"Ajay Mitchell",
 "Kenrich Williams",
-"Nique Clifford"
+"Nique Clifford",
+"Alex Caruso"
 ]
 },
 "289": {
@@ -8214,11 +8214,9 @@
 "presence": 0.91,
 "age": 31,
 "min_proj": 15.4,
-"rang_poste": 2,
+"rang_poste": 1,
 "poste_espn": "SF",
-"devant": [
-"Ajay Mitchell"
-],
+"devant": [],
 "presaison_matchs": 4,
 "presaison_min": 16.5
 },
@@ -8238,12 +8236,12 @@
 "presence": 0.88,
 "age": 25,
 "min_proj": 32.8,
-"rang_poste": 9,
+"rang_poste": 8,
 "poste_espn": "SF",
 "devant": [
-"Ajay Mitchell",
 "Kenrich Williams",
-"Nique Clifford"
+"Nique Clifford",
+"Alex Caruso"
 ],
 "presaison_matchs": 3,
 "presaison_min": 21.7
@@ -8287,7 +8285,7 @@
 "presence": 0.96,
 "age": 22,
 "min_proj": 26.4,
-"rang_poste": 6,
+"rang_poste": 5,
 "poste_espn": "PG",
 "devant": [
 "Shai Gilgeous-Alexander",
@@ -8313,9 +8311,13 @@
 "presence": 0.95,
 "age": 24,
 "min_proj": 23.5,
-"rang_poste": 1,
-"poste_espn": "SF",
-"devant": [],
+"rang_poste": 6,
+"poste_espn": "PG",
+"devant": [
+"Shai Gilgeous-Alexander",
+"Bennett Stirtz",
+"Jared McCain"
+],
 "presaison_matchs": 3,
 "presaison_min": 19.7
 },
@@ -8332,11 +8334,11 @@
 "presence": 0.78,
 "age": 21,
 "rang_poste": 4,
-"poste_espn": "SG",
+"poste_espn": "PG",
 "devant": [
-"Jared McCain",
-"Nique Clifford",
-"Bennett Stirtz"
+"Shai Gilgeous-Alexander",
+"Bennett Stirtz",
+"Jared McCain"
 ]
 },
 "403": {
@@ -8352,12 +8354,12 @@
 "b2b_presence": 0.6,
 "presence": 0.59,
 "age": 24,
-"rang_poste": 7,
+"rang_poste": 6,
 "poste_espn": "SF",
 "devant": [
-"Ajay Mitchell",
 "Kenrich Williams",
-"Nique Clifford"
+"Nique Clifford",
+"Alex Caruso"
 ],
 "presaison_matchs": 5,
 "presaison_min": 23.6
@@ -8407,12 +8409,12 @@
 "fppg": 10.44,
 "fiabilite": 0.92,
 "source": "selon le prix",
-"rang_poste": 6,
+"rang_poste": 5,
 "poste_espn": "SF",
 "devant": [
-"Ajay Mitchell",
 "Kenrich Williams",
-"Nique Clifford"
+"Nique Clifford",
+"Alex Caruso"
 ],
 "presaison_matchs": 5,
 "presaison_min": 24.0
@@ -10827,7 +10829,7 @@
 "presence": 0.92,
 "age": 35,
 "min_proj": 32.8,
-"rang_poste": 8,
+"rang_poste": 7,
 "poste_espn": "SF",
 "devant": [
 "RJ Barrett",
@@ -11970,6 +11972,6 @@
 "_source": "saison régulière 2025-26 (ESPN), mis à jour le 20/10/2026"
 },
 "roles": {
-"_source": "ESPN (hiérarchie + présaison), mis à jour le 20/12/2026"
+"_source": "ESPN (hiérarchie + présaison), mis à jour le 21/12/2026"
 }
 }
