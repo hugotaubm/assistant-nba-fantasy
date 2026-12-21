@@ -18,7 +18,7 @@ priors = json.loads((a.ICI / "priors.json").read_text(encoding="utf-8"))["joueur
 el = {e["id"]: e for e in boot["elements"]}
 noms = [x.lower() for x in sys.argv[1:]] or ["l.doncic", "v.wembanyama"]
 for q, p in joueurs.items():
-    if p["nom"].lower() not in noms:
+    if not any(p["nom"].lower().startswith(n) for n in noms):
         continue
     e, s, v = el[q], saison.get(q, {}), priors.get(str(q), {})
     print(f"{p['nom']} ({p['equipe']}, {p['prix'] / 10} M$) : projection {p['proj']:.1f} pts/match | fiabilité {p['fiabilite']:.3f} "
