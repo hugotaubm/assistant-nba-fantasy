@@ -944,10 +944,10 @@ CALIBRATION DU MODÈLE (points réels / points attendus, par rang)
   rang 3+  : 4161 joueurs-matchs | réel   20925 / attendu   17508 = 1.20 → facteur appliqué 1.150
   rang ?   :  908 joueurs-matchs | réel    2788 / attendu    3555 = 0.78 → facteur appliqué 0.806
 Erreur restante du modèle par tranche de prix (après la calibration par rang) :
-  10-15 M$  : 2105 joueurs-matchs | réel   66463 / attendu   63095 = 1.05 → facteur appliqué 1.053
-  7-10 M$   : 2975 joueurs-matchs | réel   61347 / attendu   58854 = 1.04 → facteur appliqué 1.042
-  < 7 M$    : 6377 joueurs-matchs | réel   45093 / attendu   42601 = 1.06 → facteur appliqué 1.058
-  ≥ 15 M$   :  656 joueurs-matchs | réel   29810 / attendu   27969 = 1.07 → facteur appliqué 1.065
+  10-15 M$  : 2105 joueurs-matchs | réel   66463 / attendu   63118 = 1.05 → facteur appliqué 1.053
+  7-10 M$   : 2975 joueurs-matchs | réel   61347 / attendu   58878 = 1.04 → facteur appliqué 1.042
+  < 7 M$    : 6377 joueurs-matchs | réel   45093 / attendu   42614 = 1.06 → facteur appliqué 1.058
+  ≥ 15 M$   :  656 joueurs-matchs | réel   29810 / attendu   27979 = 1.07 → facteur appliqué 1.065
 
 Vérification du barème (points du jeu vs formule des projections) :
   Statistiques fournies par le jeu : ['assists', 'blocks', 'can_auto_sub_in', 'can_auto_sub_out', 'in_dreamteam', 'minutes', 'played', 'points_scored', 'rebounds', 'steals', 'total_points']
@@ -964,10 +964,10 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       P.Connaughton (CHA) : -
   statut i | chances ce Gameday 25 | prochain 25 : 36 joueurs
       C.McCollum (ATL) : Calf expected back 2026-12-26
-      K.Knueppel (CHA) : Hamstring expected back 2026-12-23
+      K.Knueppel (CHA) : Hamstring expected back 2026-12-29
       J.Smith (CHI) : Calf expected back 2026-12-23
       N.Essengue (CHI) : Pelvis expected back 2026-12-21
-  statut i | chances ce Gameday 0 | prochain 0 : 34 joueurs
+  statut i | chances ce Gameday 0 | prochain 0 : 32 joueurs
       J.Johnson (ATL) : Ankle expected back 2026-12-26
       M.Gueye (ATL) : Foot expected back 2027-01-07
       A.Wiggins (ATL) : Achilles expected back 2027-01-10
@@ -987,29 +987,30 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       A.Gordon (LAC) : Not Injury Related expected back 2026-12-21
       Y.Niederhäuser (LAC) : Toe expected back 2026-12-21
       C.LeVert (MIL) : Knee expected back 2026-12-21
-  statut d | chances ce Gameday 100 | prochain 75 : 5 joueurs
+  statut d | chances ce Gameday 100 | prochain 75 : 6 joueurs
       N.Claxton (CHI) : Groin expected back 2026-12-21
+      P.Watson (CLE) : Back expected back 2026-12-21
       J.Smith Jr. (HOU) : Ankle expected back 2026-12-23
       B.Hyland (MIN) : Ankle expected back 2026-12-21
-      R.Rupert (PHI) : Personal expected back 2026-12-21
   statut i | chances ce Gameday 75 | prochain 25 : 3 joueurs
       N.Queta (BOS) : Knee expected back 2026-12-23
       J.Williams (OKC) : Back expected back 2026-12-22
       J.Embiid (PHI) : Ankle expected back 2026-12-29
+  statut i | chances ce Gameday 0 | prochain 25 : 3 joueurs
+      D.Lively II (DAL) : Foot expected back 2026-12-26
+      A.Edwards (MIN) : Knee expected back 2026-12-28
+      F.Wagner (ORL) : Ankle expected back 2026-12-29
   statut i | chances ce Gameday 100 | prochain 75 : 2 joueurs
       A.Wiggins (MIA) : Back expected back 2026-12-21
       T.Herro (MIL) : Back expected back 2026-12-21
-  statut d | chances ce Gameday 75 | prochain 75 : 2 joueurs
-      A.Johnson (NOP) : Knee expected back 2026-12-21
-      D.Barlow (PHI) : Illness expected back 2026-12-21
   statut d | chances ce Gameday 25 | prochain 75 : 1 joueurs
       I.Jackson (LAC) : Illness expected back 2026-12-21
-  statut i | chances ce Gameday 0 | prochain 25 : 1 joueurs
-      A.Edwards (MIN) : Knee expected back 2026-12-28
   statut i | chances ce Gameday 100 | prochain 25 : 1 joueurs
       J.Brunson (NYK) : Wrist expected back 2026-12-23
   statut u | chances ce Gameday 25 | prochain 0 : 1 joueurs
       G.Bitadze (ORL) : Pectoral expected back 2027-10-01
+  statut d | chances ce Gameday 75 | prochain 75 : 1 joueurs
+      D.Barlow (PHI) : Illness expected back 2026-12-21
   statut u | chances ce Gameday 75 | prochain 0 : 1 joueurs
       K.McCullar Jr. (TOR) : Hamstring expected back 2027-01-01
 
