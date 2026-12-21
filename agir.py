@@ -250,7 +250,10 @@ def wildcard(code_execution=None, explicite=None):
         t = m.get("transfers") or {}
         print(f"  état du site : wildcard {c.get('status_for_entry')} (en attente : {c.get('is_pending')}) | transferts {t}")
         return bool(c.get("is_pending") or c.get("status_for_entry") in ("active", "played") or t.get("status") == "unlimited")
-    premier = dict(transferts, transfers=transferts["transfers"][:1])
+    # le 1er envoi doit passer seul dans le budget : on commence par la vente qui dégage le plus d'argent
+    tri = sorted(transferts["transfers"], key=lambda t: t["purchase_price"] - t["selling_price"])
+    transferts = dict(transferts, transfers=tri)
+    premier = dict(transferts, transfers=tri[:1])
     code, _, rep = appel("POST", "transfers/", premier)
     print(f"POST 1er transfert + wildcard : {code}" + ("" if code in (200, 201, 202) else f" | réponse : {str(rep)[:400]}"))
     if code not in (200, 201, 202):
