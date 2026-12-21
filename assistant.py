@@ -792,7 +792,7 @@ def mon_equipe(mt, cfg, joueurs, boot, gw):
 # ----------------------------------------------------------------------------- optimisation
 def optimiser(joueurs, equipe, banque, prix_vente, gratuits, cap_dispo, jours, joue, gw_suiv, cfg,
               transferts=True, libre=False, assurance=None, interdits=(), forcer=(), jours_transfert=None,
-              entree_jour0=False, joker=False, plein_suiv=False, joker_ev=None, max_entrees0=None):
+              entree_jour0=False, joker=False, plein_suiv=False, joker_ev=None, max_entrees0=None, posseder=()):
     """Plan jour par jour sur la Gameweek en cours + la suivante (pondérée par poids_futur).
 
     Variables : effectif de chaque jour (s), entrées (in), titulaires (y), capitaine (c).
@@ -819,7 +819,7 @@ def optimiser(joueurs, equipe, banque, prix_vente, gratuits, cap_dispo, jours, j
     ok = [p for p in joueurs.values() if p["dispo"] > 0 and p["proj"] >= cfg["projection_min"] and p["nom"].lower() not in exclus]
     garder = {p["id"] for p in sorted(ok, key=valeur, reverse=True)[:cfg["nb_candidats"]]}
     garder |= {p["id"] for p in sorted(ok, key=lambda p: valeur(p) / max(p["prix"], 1), reverse=True)[:40]}
-    forces_in = {e_ for _, e_, _ in forcer}
+    forces_in = {e_ for _, e_, _ in forcer} | {pid_ for pid_, _ in posseder}
     cand = [p for p in joueurs.values() if p["id"] in S0 or p["id"] in garder or p["id"] in forces_in
             or p["nom"].lower() in imposes]
     n = len(cand)
@@ -892,6 +892,9 @@ def optimiser(joueurs, equipe, banque, prix_vente, gratuits, cap_dispo, jours, j
                 row({v_in: 1, S[i]: -1, idx[("s", i, d - 1)]: 1}, 0, np.inf)        # in >= s(d) - s(d-1)
             if p["id"] in S0 and p["nom"].lower() in bloques:
                 lb[S[i]] = 1
+            for pid_, ev_ in posseder:   # joueur imposé dans l'effectif à partir de ce Gameday (ex. racheté)
+                if p["id"] == pid_ and tous[d]["id"] >= ev_:
+                    lb[S[i]] = 1
             if sem[d] == 0 and p["id"] in interdits and p["id"] not in S0:
                 ub[S[i]] = 0
             for so, en, ev in forcer:   # transfert imposé exactement ce jour-là (ni avant, ni après)

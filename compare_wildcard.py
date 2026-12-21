@@ -34,10 +34,13 @@ base = a.optimiser(*args, transferts=True)
 print(f"Horizon : {len(base['plan'])} + {len(base['plan2'])} + {len(base.get('plan3', []))} soirs")
 print(f"SANS wildcard : {tot(base):.0f} pts | joueurs par soir {soirs(base)} | écart d'optimalité {base['ecart']} (temps max atteint : {base['duree_max_atteinte']})")
 import os
-_liste = [x.strip() for x in os.environ.get('SEUL', '').split(',') if x.strip()]
+_seul, _, _rachat = os.environ.get('SEUL', '').partition('|')
+if _rachat:
+    os.environ["RACHAT"] = _rachat
+_liste = [x.strip() for x in _seul.split(',') if x.strip()]
 _tous = list(jours) + gw_suiv["events"] + a.SEMAINE3[0]
 cands = [e for e in _tous if e['name'] in _liste] if _liste else list(jours[:3]) + gw_suiv["events"][:1]
-for ev in cands:
+for ev in ([] if os.environ.get("RACHAT") else cands):
     f = a.optimiser(*args, transferts=True, joker_ev=ev["id"])
     if not f:
         continue
@@ -64,3 +67,13 @@ if os.environ.get("DETAIL"):
         f = a.optimiser(*args, transferts=True, joker_ev=ev["id"])
         if f:
             detail(f, f"AVEC wildcard {ev['name']}")
+
+if os.environ.get("RACHAT"):   # ex. "V.Wembanyama@Gameweek 10 - Day 3" : wildcard puis rachat imposé de ce joueur
+    nom_r, _, ev_r = os.environ["RACHAT"].partition("@")
+    q_r = next(q for q, p in joueurs.items() if p["nom"] == nom_r)
+    ev_id = next(e["id"] for e in _tous if e["name"] == ev_r)
+    for ev in cands:
+        f = a.optimiser(*args, transferts=True, joker_ev=ev["id"], posseder=[(q_r, ev_id)])
+        if f:
+            print(f"WILDCARD {ev['name']} + {nom_r} dans l'équipe dès {ev_r} : {tot(f):.0f} pts ({tot(f) - tot(base):+.0f}) | joueurs par soir {soirs(f)}")
+            detail(f, f"wildcard {ev['name']} + rachat {nom_r}")
