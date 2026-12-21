@@ -908,8 +908,8 @@ Projetés ≥ 20 pts mais 0 minute (absents / pas utilisés) : 1720 sur 7008
   - L.Doncic (LAL) (event 57) : projeté 65.5, statut actuel a, news : -
   - G.Antetokounmpo (MIA) (event 33) : projeté 60.2, statut actuel a, news : -
   - G.Antetokounmpo (MIA) (event 47) : projeté 60.2, statut actuel a, news : -
-  - V.Wembanyama (SAS) (event 34) : projeté 58.9, statut actuel i, news : Rest expected back 2026-12-21
-  - V.Wembanyama (SAS) (event 40) : projeté 58.9, statut actuel i, news : Rest expected back 2026-12-21
+  - V.Wembanyama (SAS) (event 34) : projeté 58.9, statut actuel i, news : Rest expected back 2026-12-23
+  - V.Wembanyama (SAS) (event 40) : projeté 58.9, statut actuel i, news : Rest expected back 2026-12-23
   - C.Cunningham (DET) (event 29) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-27
   - C.Cunningham (DET) (event 35) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-27
   - C.Cunningham (DET) (event 37) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-27
@@ -962,7 +962,7 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
-  statut i | chances ce Gameday 25 | prochain 25 : 36 joueurs
+  statut i | chances ce Gameday 25 | prochain 25 : 37 joueurs
       C.McCollum (ATL) : Calf expected back 2026-12-26
       K.Knueppel (CHA) : Hamstring expected back 2026-12-29
       J.Smith (CHI) : Calf expected back 2026-12-23
@@ -982,34 +982,30 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut i | chances ce Gameday 75 | prochain 75 : 8 joueurs
-      B.Smith (IND) : Shoulder expected back 2026-12-21
-      A.Gordon (LAC) : Not Injury Related expected back 2026-12-21
-      Y.Niederhäuser (LAC) : Toe expected back 2026-12-21
-      C.LeVert (MIL) : Knee expected back 2026-12-21
-  statut d | chances ce Gameday 100 | prochain 75 : 5 joueurs
+  statut i | chances ce Gameday 100 | prochain 25 : 10 joueurs
+      M.Brown Jr. (BKN) : Rest expected back 2026-12-23
+      T.Murphy III (BKN) : Rest expected back 2026-12-23
+      D.Garland (LAC) : Rest expected back 2026-12-23
+      T.Herro (MIL) : Back expected back 2026-12-23
+  statut d | chances ce Gameday 100 | prochain 75 : 8 joueurs
+      D.Sharpe (BKN) : Hip expected back 2026-12-23
+      E.Dëmin (BKN) : Hip expected back 2026-12-21
       N.Claxton (CHI) : Groin expected back 2026-12-21
       P.Watson (CLE) : Back expected back 2026-12-21
-      J.Smith Jr. (HOU) : Ankle expected back 2026-12-23
-      B.Hyland (MIN) : Ankle expected back 2026-12-21
-  statut i | chances ce Gameday 75 | prochain 25 : 3 joueurs
+  statut i | chances ce Gameday 75 | prochain 25 : 6 joueurs
       N.Queta (BOS) : Knee expected back 2026-12-23
+      C.LeVert (MIL) : Knee expected back 2026-12-23
+      J.Jaquez Jr. (MIL) : Ankle expected back 2026-12-23
       J.Williams (OKC) : Back expected back 2026-12-22
-      J.Embiid (PHI) : Ankle expected back 2026-12-29
   statut i | chances ce Gameday 0 | prochain 25 : 3 joueurs
       D.Lively II (DAL) : Foot expected back 2026-12-26
       A.Edwards (MIN) : Knee expected back 2026-12-28
       F.Wagner (ORL) : Ankle expected back 2026-12-29
-  statut i | chances ce Gameday 100 | prochain 75 : 3 joueurs
+  statut i | chances ce Gameday 75 | prochain 75 : 2 joueurs
+      B.Smith (IND) : Shoulder expected back 2026-12-21
+      T.Watford (NOP) : Ankle expected back 2026-12-21
+  statut i | chances ce Gameday 100 | prochain 75 : 1 joueurs
       A.Wiggins (MIA) : Back expected back 2026-12-21
-      T.Herro (MIL) : Back expected back 2026-12-21
-      V.Wembanyama (SAS) : Rest expected back 2026-12-21
-  statut i | chances ce Gameday 100 | prochain 25 : 3 joueurs
-      J.Brunson (NYK) : Wrist expected back 2026-12-23
-      R.Rupert (PHI) : Personal expected back 2026-12-23
-      D.Vassell (SAS) : Hip expected back 2026-12-23
-  statut d | chances ce Gameday 25 | prochain 75 : 1 joueurs
-      I.Jackson (LAC) : Illness expected back 2026-12-21
   statut u | chances ce Gameday 25 | prochain 0 : 1 joueurs
       G.Bitadze (ORL) : Pectoral expected back 2027-10-01
   statut d | chances ce Gameday 75 | prochain 75 : 1 joueurs
