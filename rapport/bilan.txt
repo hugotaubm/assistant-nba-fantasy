@@ -987,25 +987,26 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Murphy III (BKN) : Rest expected back 2026-12-23
       D.Garland (LAC) : Rest expected back 2026-12-23
       T.Herro (MIL) : Back expected back 2026-12-23
-  statut d | chances ce Gameday 100 | prochain 75 : 8 joueurs
+  statut d | chances ce Gameday 100 | prochain 75 : 9 joueurs
       D.Sharpe (BKN) : Hip expected back 2026-12-23
       E.Dëmin (BKN) : Hip expected back 2026-12-21
       N.Claxton (CHI) : Groin expected back 2026-12-21
       P.Watson (CLE) : Back expected back 2026-12-21
-  statut i | chances ce Gameday 75 | prochain 25 : 6 joueurs
+  statut i | chances ce Gameday 75 | prochain 25 : 7 joueurs
       N.Queta (BOS) : Knee expected back 2026-12-23
+      B.Smith (IND) : Illness expected back 2026-12-23
       C.LeVert (MIL) : Knee expected back 2026-12-23
       J.Jaquez Jr. (MIL) : Ankle expected back 2026-12-23
-      J.Williams (OKC) : Back expected back 2026-12-22
   statut i | chances ce Gameday 0 | prochain 25 : 3 joueurs
       D.Lively II (DAL) : Foot expected back 2026-12-26
       A.Edwards (MIN) : Knee expected back 2026-12-28
       F.Wagner (ORL) : Ankle expected back 2026-12-29
-  statut i | chances ce Gameday 75 | prochain 75 : 2 joueurs
-      B.Smith (IND) : Shoulder expected back 2026-12-21
-      T.Watford (NOP) : Ankle expected back 2026-12-21
+  statut d | chances ce Gameday 25 | prochain 75 : 1 joueurs
+      J.Furphy (IND) : Knee expected back 2026-12-21
   statut i | chances ce Gameday 100 | prochain 75 : 1 joueurs
       A.Wiggins (MIA) : Back expected back 2026-12-21
+  statut i | chances ce Gameday 75 | prochain 75 : 1 joueurs
+      T.Watford (NOP) : Ankle expected back 2026-12-21
   statut u | chances ce Gameday 25 | prochain 0 : 1 joueurs
       G.Bitadze (ORL) : Pectoral expected back 2027-10-01
   statut d | chances ce Gameday 75 | prochain 75 : 1 joueurs

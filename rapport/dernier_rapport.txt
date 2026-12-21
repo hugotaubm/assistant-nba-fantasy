@@ -1,10 +1,10 @@
-Calcul lancé le 21/12/2026 à 22:02:30
+Calcul lancé le 21/12/2026 à 22:26:31
 ----------------------------------------
 Récupération des données…
   ! my-team refusé (code 403, réponse de l'API : detail:authentication credentials were not provided.). Autre source utilisée.
     Cookie expiré ou insuffisant : refais l'étape « cookie » du LISEZMOI_launchd.md.
 Optimisation (jusqu'à deux minutes)…
-  (force des conseils : 281 s)
+  (force des conseils : 188 s)
 
 === Gameweek 10 — prochaine deadline : Gameweek 10 - Day 1 le mar. 22/12 00h30 (heure de Paris) ===
 Équipe lue depuis : API publique (picks du Gameweek 9 - Day 7 + 0 transfert(s) cette semaine) | Banque : 0.8 M$ | Transferts gratuits restants : 2 | Capitaine dispo : oui
@@ -14,7 +14,6 @@ Optimisation (jusqu'à deux minutes)…
   - V.Wembanyama : Rest expected back 2026-12-23 | ESPN (Out) : Wembanyama (rest) has been ruled out for Monday's game against the Bucks, Don Harris of News 4 San Antonio reports. (0 % de chances de jouer ce soir)
 
   (titulaires et capitaine non vérifiables avant la deadline sans cookie (équipe lue : Gameweek 9 - Day 7))
-Changements depuis le calcul de 19h23 : capitaine : C.Flagg. Raison probable : pas de nouvelle info : simple écart entre plans presque équivalents.
 (Conseil précédent conservé : le nouveau plan ne gagnait que +3 pts.)
 Option « transférer dès Day 1 » (seulement 4 titulaire(s) ce jour-là) : Day 1 : A.Mitchell (OKC) → B.Scheierman (BOS) ; Day 2 : C.Spencer (MEM) → A.Thompson (DET). Points projetés -0 par rapport au plan conseillé, mais avec moins de transferts en réserve pour remplacer un blessé : bilan +6 pts → les deux se valent, à toi de choisir.
 Wildcard (indicatif) : une équipe refaite avant la prochaine deadline rapporterait +196 pts sur cette semaine et la suivante, avec 7 joueur(s) changé(s) (G.Antetokounmpo (MIA), J.McDaniels (MIN), A.Thompson (DET), C.Murray-Boyles (TOR), K.Oubre Jr. (IND), J.Walter (TOR), B.Scheierman (BOS)) → garde-la (seuil conseillé : +328 pts). Seuil du moment : +328 pts (il baisse jusqu'à +150 à la fin de la fenêtre, le dim. 07/02 20h30, car la wildcard est perdue si elle n'est pas jouée ; au début, le garder vaut cher en cas de série de blessures).
@@ -25,6 +24,8 @@ Wildcard (indicatif) : une équipe refaite avant la prochaine deadline rapporter
 🛡️ Effet adversaire (points fantasy concédés par poste, déjà dans les prévisions) — face aux arrières, les plus perméables : MIA +11 %, NOP +7 %, LAL +6 % ; les plus dures : BOS -10 %, NYK -9 %, DET -8 % | face aux intérieurs, les plus perméables : CHI +9 %, MIL +7 %, ATL +7 % ; les plus dures : SAS -10 %, MIA -8 %, CHA -6 %
 📉 Vont perdre des minutes (retour d'un coéquipier blessé) : K.Williams (OKC) -38 % dès le 02/01 (retour : C.Holmgren, J.Williams) ; N.Essengue (CHI) -36 % dès le 23/12 (retour : C.Wilson, J.Smith) ; C.Martin (DAL) -31 % dès le 26/12 (retour : D.Lively II, P.Washington) ; C.Bassey (GSW) -29 % dès le 22/12 (retour : D.Green, K.Porzingis) ; T.Shannon Jr. (MIN) -26 % dès le 28/12 (retour : A.Edwards, B.Hyland, D.DiVincenzo) ; T.da Silva (ORL) -21 % dès le 29/12 (retour : F.Wagner, J.Isaac, P.Banchero) ; P.Reed (DET) -19 % dès le 27/12 (retour : J.Duren, T.Prince) ; B.Burries (MIL) -17 % dès le 23/12 (retour : C.LeVert, T.Herro)
 📈 Profitent d'une blessure (minutes libérées) : K.Ellis (BKN) +60 % sur 7 j. (absent : M.Brown Jr., N.Traore) ; Jal.Pickett (LAC) +60 % sur 5 j. (absent : B.Beal, D.Garland) ; J.Sims (MIL) +60 % sur 7 j. (absent : J.Jaquez Jr., K.Kuzma, M.Turner) ; J.Alvarado (NYK) +60 % sur 1 j. (absent : J.Brunson, J.Clarkson, L.Shamet, M.McBride) ; J.McLaughlin (SAS) +60 % sur 8 j. (absent : D.Fox, D.Vassell) ; L.Kornet (SAS) +60 % sur 6 j. (absent : K.Johnson, V.Wembanyama) ; S.Cissoko (POR) +58 % sur 6 j. (absent : D.Lillard, S.Sharpe, V.Krejci) ; T.McConnell (IND) +57 % sur 7 j. (absent : B.Sheppard, T.Haliburton)
+💭 Ton idée J.Smith (CHI) → J.LaRavia (LAL) (GW10 Day 1) + A.Mitchell (OKC) → A.Thompson (DET) (GW10 Day 2) : +4 pts projetés par rapport au plan conseillé (bilan +3). A.Thompson : 41.3 pts/match projetés, fiabilité 0.96 ; cette saison 27 match(s) joué(s), 39.1 pts/match en 30 min. Banque en fin de semaine : 0.7 M$. Semaine suivante : Day 1 : C.Spencer → J.Walter, Day 1 : D.Avdija → J.Tatum. Jours creux — semaine suivante : Day 1 1 vide(s), Day 3 1 vide(s), Day 4 1 vide(s) | semaine d'après (Gameweek 12, sans transfert) : 35 matchs pour ton effectif, 7 place(s) vide(s) ; joueurs dispo par jour : 3-5-3-9-7-3-5. Joueurs alignés par soir — avec ton idée : cette semaine 5-3-5-4-5-5, suivante 4-5-4-4-5-5-5 | plan conseillé : 4-4-5-4-5-5, suivante 3-5-3-5-5-5-5.
+💭 Ton idée J.Smith (CHI) → J.LaRavia (LAL) (GW10 Day 1) + A.Mitchell (OKC) → A.Thompson (DET) (GW10 Day 1) : +4 pts projetés par rapport au plan conseillé (bilan +2). A.Thompson : 41.3 pts/match projetés, fiabilité 0.96 ; cette saison 27 match(s) joué(s), 39.1 pts/match en 30 min. Banque en fin de semaine : 0.7 M$. Semaine suivante : Day 1 : C.Spencer → J.Walter, Day 1 : D.Avdija → J.Tatum. Jours creux — semaine suivante : Day 1 1 vide(s), Day 3 1 vide(s), Day 4 1 vide(s) | semaine d'après (Gameweek 12, sans transfert) : 35 matchs pour ton effectif, 7 place(s) vide(s) ; joueurs dispo par jour : 3-5-3-9-7-3-5. Joueurs alignés par soir — avec ton idée : cette semaine 5-3-5-4-5-5, suivante 4-5-4-4-5-5-5 | plan conseillé : 4-4-5-4-5-5, suivante 3-5-3-5-5-5-5.
 ⚠ ALERTES
   - J.Smith (CHI) : Calf expected back 2026-12-23 | ESPN (Out) : Smith (calf) has been ruled out for Monday's game at Miami. (chance de jouer 85 %)
   - V.Wembanyama (SAS) : Rest expected back 2026-12-23 | ESPN (Out) : Wembanyama (rest) has been ruled out for Monday's game against the Bucks, Don Harris of News 4 San Antonio reports. (chance de jouer 85 %)
@@ -81,4 +82,4 @@ Sources : joueurs = en ligne, calendrier (fantasy) = en ligne, calendrier (NBA) 
 
 Rapport enregistré : /home/runner/work/assistant-nba-fantasy/assistant-nba-fantasy/rapport.html
 ----------------------------------------
-Terminé le 21/12/2026 à 22:08:26 (code de sortie : 0)
+Terminé le 21/12/2026 à 22:30:12 (code de sortie : 0)

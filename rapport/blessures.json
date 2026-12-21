@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-21T21:02:46.073389+00:00",
+ "lu": "2026-12-21T21:26:35.459921+00:00",
  "joueurs": {
   "aaron wiggins": {
    "nom": "Aaron Wiggins",
@@ -325,13 +325,31 @@
    "commentaire": "Smith (ankle) won't return to Sunday's game versus Toronto, Adam Wexler of Sportstalk 790 Houston reports.",
    "date": "2026-12-20"
   },
-  "braden smith": {
-   "nom": "Braden Smith",
+  "johnny furphy": {
+   "nom": "Johnny Furphy",
    "statut": "Day-To-Day",
-   "blessure": "Right Arm Shoulder",
+   "blessure": "Left Leg Knee",
    "retour_espn": "2026-12-21",
    "retour_commentaire": null,
-   "commentaire": "Smith (shoulder) is listed as out for Sunday's game versus the Clippers.",
+   "commentaire": "Furphy (left knee injury management) is listed as questionable for Monday's game against the Lakers.",
+   "date": "2026-12-21"
+  },
+  "t j mcconnell": {
+   "nom": "T.J. McConnell",
+   "statut": "Day-To-Day",
+   "blessure": "Left Leg Hamstring",
+   "retour_espn": "2026-12-21",
+   "retour_commentaire": null,
+   "commentaire": "McConnell (hamstring) is questionable for Monday's game against the Lakers.",
+   "date": "2026-12-21"
+  },
+  "braden smith": {
+   "nom": "Braden Smith",
+   "statut": "Out",
+   "blessure": "Other Illness",
+   "retour_espn": "2026-12-23",
+   "retour_commentaire": null,
+   "commentaire": "Smith (illness) has been ruled out for Monday's game against the Lakers.",
    "date": "2026-12-21"
   },
   "tyrese haliburton": {
@@ -397,6 +415,15 @@
    "commentaire": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
    "date": "2026-08-26"
   },
+  "adou thiero": {
+   "nom": "Adou Thiero",
+   "statut": "Out",
+   "blessure": "Left Head Face",
+   "retour_espn": "2026-12-23",
+   "retour_commentaire": null,
+   "commentaire": "Thiero (face) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+   "date": "2026-12-21"
+  },
   "matisse thybulle": {
    "nom": "Matisse Thybulle",
    "statut": "Day-To-Day",
@@ -404,15 +431,6 @@
    "retour_espn": "2026-12-21",
    "retour_commentaire": null,
    "commentaire": "Thybulle (knee) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",
-   "date": "2026-12-21"
-  },
-  "adou thiero": {
-   "nom": "Adou Thiero",
-   "statut": "Day-To-Day",
-   "blessure": "Head Face",
-   "retour_espn": "2026-12-21",
-   "retour_commentaire": null,
-   "commentaire": "Thiero (face) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",
    "date": "2026-12-21"
   },
   "cameron boozer": {
