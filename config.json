@@ -37,7 +37,10 @@
     "V.Wembanyama"
   ],
   "malus_back_to_back": 0.92,
-  "idees": [],
+  "idees": [
+    "A.Mitchell>?@10.1+J.Smith>?@10.1",
+    "A.Mitchell>A.Thompson@10.1+J.Smith>A.Mara@10.1"
+  ],
   "transferts_payants": false,
   "seuil_joker": 300,
   "seuil_joker_debut": 400,
@@ -46,7 +49,9 @@
   "force_fort": 25,
   "force_leger": 8,
   "ntfy_recalcul": "nba-recalcul-da74154d082f",
-  "absents_prochain": [],
+  "absents_prochain": [
+    "V.Wembanyama"
+  ],
   "presents_prochain": [],
   "matchs_ajoutes": [
     [
@@ -59,5 +64,6 @@
       "BOS",
       "ATL"
     ]
-  ]
+  ],
+  "absents_prochain_event": 59
 }
