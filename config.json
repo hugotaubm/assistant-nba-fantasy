@@ -37,10 +37,7 @@
     "V.Wembanyama"
   ],
   "malus_back_to_back": 0.92,
-  "idees": [
-    "A.Mitchell>?@10.1+J.Smith>?@10.1",
-    "A.Mitchell>A.Thompson@10.1+J.Smith>A.Mara@10.1"
-  ],
+  "idees": [],
   "transferts_payants": false,
   "seuil_joker": 300,
   "seuil_joker_debut": 400,
