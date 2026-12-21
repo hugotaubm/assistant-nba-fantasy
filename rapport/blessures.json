@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-21T21:26:35.459921+00:00",
+ "lu": "2026-12-21T22:50:00.256414+00:00",
  "joueurs": {
   "aaron wiggins": {
    "nom": "Aaron Wiggins",
@@ -64,6 +64,15 @@
    "commentaire": "Queta (knee) is out for Sunday's game against the Pistons, Jack Simone of BostonSportsJournal.com reports.",
    "date": "2026-12-21"
   },
+  "day ron sharpe": {
+   "nom": "Day'Ron Sharpe",
+   "statut": "Out",
+   "blessure": "Right Torso Hip",
+   "retour_espn": "2026-12-23",
+   "retour_commentaire": null,
+   "commentaire": "Sharpe (hip) has been ruled out for Monday's game against the Trail Blazers.",
+   "date": "2026-12-21"
+  },
   "egor demin": {
    "nom": "Egor Demin",
    "statut": "Day-To-Day",
@@ -71,15 +80,6 @@
    "retour_espn": "2026-12-21",
    "retour_commentaire": null,
    "commentaire": "Demin is listed as probable for Monday's game against Portland due to a right hip contusion.",
-   "date": "2026-12-21"
-  },
-  "day ron sharpe": {
-   "nom": "Day'Ron Sharpe",
-   "statut": "Day-To-Day",
-   "blessure": "Right Torso Hip",
-   "retour_espn": "2026-12-23",
-   "retour_commentaire": null,
-   "commentaire": "Sharpe is listed as doubtful for Monday's game against Portland due to right hip impingement.",
    "date": "2026-12-21"
   },
   "mikel brown": {
@@ -421,7 +421,7 @@
    "blessure": "Left Head Face",
    "retour_espn": "2026-12-23",
    "retour_commentaire": null,
-   "commentaire": "Thiero (face) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+   "commentaire": "Thiero (face) has been ruled out for Monday's game against the Pacers.",
    "date": "2026-12-21"
   },
   "matisse thybulle": {
@@ -504,15 +504,6 @@
    "retour_commentaire": null,
    "commentaire": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
    "date": "2026-11-07"
-  },
-  "andrew wiggins": {
-   "nom": "Andrew Wiggins",
-   "statut": "Day-To-Day",
-   "blessure": "Torso Back",
-   "retour_espn": "2026-12-21",
-   "retour_commentaire": null,
-   "commentaire": "Wiggins (back) is listed as questionable for Monday's game against the Bulls.",
-   "date": "2026-12-21"
   },
   "caris levert": {
    "nom": "Caris LeVert",
@@ -874,15 +865,6 @@
    "commentaire": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
    "date": "2026-09-11"
   },
-  "jrue holiday": {
-   "nom": "Jrue Holiday",
-   "statut": "Day-To-Day",
-   "blessure": "Left Arm Shoulder",
-   "retour_espn": "2026-12-21",
-   "retour_commentaire": null,
-   "commentaire": "Holiday is questionable for Monday's game against the Nets due to left shoulder soreness.",
-   "date": "2026-12-21"
-  },
   "damian lillard": {
    "nom": "Damian Lillard",
    "statut": "Out",
@@ -973,13 +955,22 @@
    "commentaire": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
    "date": "2026-12-10"
   },
+  "trayce jackson davis": {
+   "nom": "Trayce Jackson-Davis",
+   "statut": "Out",
+   "blessure": "Left Leg Ankle",
+   "retour_espn": "2026-12-28",
+   "retour_commentaire": null,
+   "commentaire": "Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports.",
+   "date": "2026-12-21"
+  },
   "jakob poeltl": {
    "nom": "Jakob Poeltl",
    "statut": "Day-To-Day",
    "blessure": "Right Torso Oblique",
    "retour_espn": "2026-12-22",
    "retour_commentaire": null,
-   "commentaire": "Poeltl (oblique) is listed as out for Sunday's game versus the Rockets, Blake Murphy of Sportsnet.ca reports.",
+   "commentaire": "Poeltl (oblique) is questionable for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
    "date": "2026-12-21"
   },
   "scottie barnes": {
@@ -1000,15 +991,6 @@
    "commentaire": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",
    "date": "2026-12-17"
   },
-  "trayce jackson davis": {
-   "nom": "Trayce Jackson-Davis",
-   "statut": "Out",
-   "blessure": "Left Leg Ankle",
-   "retour_espn": "2026-12-22",
-   "retour_commentaire": "2026-12-21",
-   "commentaire": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
-   "date": "2026-12-07"
-  },
   "darryn peterson": {
    "nom": "Darryn Peterson",
    "statut": "Out",
@@ -1027,13 +1009,22 @@
    "commentaire": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
    "date": "2026-12-05"
   },
+  "will riley": {
+   "nom": "Will Riley",
+   "statut": "Day-To-Day",
+   "blessure": "Right Leg Toe",
+   "retour_espn": "2026-12-22",
+   "retour_commentaire": null,
+   "commentaire": "Riley (toe) is listed as questionable for Tuesday's game against the Raptors.",
+   "date": "2026-12-21"
+  },
   "tre johnson": {
    "nom": "Tre Johnson",
    "statut": "Day-To-Day",
    "blessure": "Right Leg Knee",
    "retour_espn": "2026-12-22",
    "retour_commentaire": null,
-   "commentaire": "Johnson (knee) has been ruled out for Sunday's game against the Nets.",
+   "commentaire": "Johnson (knee) is listed as questionable for Tuesday's game against the Raptors.",
    "date": "2026-12-21"
   },
   "tristan vukcevic": {
