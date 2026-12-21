@@ -176,12 +176,31 @@ def titulaires(ids):
     print("✅ Changement confirmé sur le site" if apres == ordre else "❌ Le site n'a pas pris le changement")
 
 
-def wildcard(code_execution=None):
-    plan = json.loads((ICI / "rapport" / "wildcard_plan.json").read_text(encoding="utf-8"))
+def wildcard(code_execution=None, explicite=None):
     boot = json.loads(urllib.request.urlopen(urllib.request.Request(API + "bootstrap-static/", headers=entetes()), timeout=60).read())
     el = {e["id"]: e for e in boot["elements"]}
     eid, mt = equipe_actuelle()
     actuels = [p["element"] for p in mt["picks"]]
+    if explicite:
+        # « Sortant>Entrant:EQUIPE,…;Titulaire,… » : wildcard choisie à la main (noms du jeu, équipe NBA si homonymes)
+        import datetime as dt
+        eqs = {t["id"]: t["short_name"] for t in boot["teams"]}
+        def trouve(n, parmi=None):
+            nom_, _, eq_ = n.strip().partition(":")
+            c = [e["id"] for e in boot["elements"] if e["web_name"].lower() == nom_.lower()
+                 and (not eq_ or eqs[e["team"]] == eq_.upper()) and (parmi is None or e["id"] in parmi)]
+            if len(c) != 1:
+                sys.exit(f"❌ ARRÊT : « {n} » introuvable ou ambigu ({len(c)} joueurs) : précise l'équipe, ex. A.Thompson:DET")
+            return c[0]
+        paires_txt, _, tit_txt = explicite.partition(";")
+        paires_ = [(trouve(a_, actuels), trouve(b_)) for a_, b_ in (x.split(">") for x in paires_txt.split(","))]
+        cible_ = [q for q in actuels if q not in [o for o, _ in paires_]] + [i for _, i in paires_]
+        maint = dt.datetime.now(dt.timezone.utc)
+        ev_ = min((e for e in boot["events"] if dt.datetime.fromisoformat(e["deadline_time"].replace("Z", "+00:00")) > maint), key=lambda e: e["id"])
+        plan = dict(event=ev_["id"], nom=ev_["name"], equipe=cible_, calcul="à la main",
+                    titulaires=[trouve(t, cible_) for t in tit_txt.split(",")] if tit_txt else [], banc=[])
+    else:
+        plan = json.loads((ICI / "rapport" / "wildcard_plan.json").read_text(encoding="utf-8"))
     vente = {p["element"]: p.get("selling_price", el[p["element"]]["now_cost"]) for p in mt["picks"]}
     banque = (mt.get("transfers") or {}).get("bank", 0)
     cible = plan["equipe"]
@@ -466,6 +485,11 @@ if __name__ == "__main__":
         explicites = explicites or (arg if ">" in arg and "#" not in arg else "")
         transferts_plan(code_ or None if ">" not in code_ else None, explicites or None)
     elif mode == "wildcard":
-        wildcard(sys.argv[3] if len(sys.argv) > 3 and sys.argv[2] == "--executer" else None)
+        arg = sys.argv[3] if len(sys.argv) > 3 and sys.argv[2] == "--executer" else ""
+        if ">" in arg:   # transferts choisis à la main, puis « #code »
+            explicite, _, code_ = arg.rpartition("#") if "#" in arg else (arg, "", "")
+            wildcard(code_ or None, explicite)
+        else:
+            wildcard(arg or None)
     else:
         sys.exit(f"mode inconnu : {mode}")
