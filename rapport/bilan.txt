@@ -923,9 +923,9 @@ Projetés ≥ 20 pts mais 0 minute (absents / pas utilisés) : 1766 sur 7172
   - L.Doncic (LAL) (event 57) : projeté 65.5, statut actuel a, news : -
   - G.Antetokounmpo (MIA) (event 33) : projeté 60.2, statut actuel a, news : -
   - G.Antetokounmpo (MIA) (event 47) : projeté 60.2, statut actuel a, news : -
-  - V.Wembanyama (SAS) (event 34) : projeté 58.9, statut actuel i, news : Rest expected back 2026-12-23
-  - V.Wembanyama (SAS) (event 40) : projeté 58.9, statut actuel i, news : Rest expected back 2026-12-23
-  - V.Wembanyama (SAS) (event 59) : projeté 58.9, statut actuel i, news : Rest expected back 2026-12-23
+  - V.Wembanyama (SAS) (event 34) : projeté 58.9, statut actuel a, news : -
+  - V.Wembanyama (SAS) (event 40) : projeté 58.9, statut actuel a, news : -
+  - V.Wembanyama (SAS) (event 59) : projeté 58.9, statut actuel a, news : -
   - C.Cunningham (DET) (event 29) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-27
   - C.Cunningham (DET) (event 35) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-27
 Plus grosses surestimations :
@@ -972,7 +972,7 @@ Vérification du barème (points du jeu vs formule des projections) :
 ======================================================================
 STATUTS DU JEU (joueurs non disponibles à 100 %)
 ======================================================================
-  statut i | chances ce Gameday 25 | prochain 25 : 53 joueurs
+  statut i | chances ce Gameday 25 | prochain 25 : 49 joueurs
       C.McCollum (ATL) : Calf expected back 2026-12-26
       N.Queta (BOS) : Knee expected back 2026-12-23
       M.Brown Jr. (BKN) : Rest expected back 2026-12-23
@@ -997,22 +997,26 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut d | chances ce Gameday 100 | prochain 75 : 6 joueurs
+  statut d | chances ce Gameday 100 | prochain 75 : 8 joueurs
+      N.Essengue (CHI) : Hip expected back 2026-12-23
       N.Marshall (DAL) : Shoulder expected back 2026-12-22
-      S.Curry (GSW) : Elbow expected back 2026-12-22
+      C.Bassey (GSW) : Illness expected back 2026-12-22
       G.Payton II (GSW) : Ankle expected back 2026-12-22
-      A.Horford (GSW) : Back expected back 2026-12-22
-  statut d | chances ce Gameday 75 | prochain 75 : 2 joueurs
-      D.Sharpe (BKN) : Hip expected back 2026-12-23
-      W.Riley (WAS) : Toe expected back 2026-12-22
+  statut i | chances ce Gameday 25 | prochain 75 : 3 joueurs
+      J.Howard (DAL) : Knee expected back 2026-12-23
+      T.Biberovic (DAL) : Heel expected back 2026-12-23
+      D.Green (GSW) : Abdomen expected back 2026-12-23
+  statut i | chances ce Gameday 100 | prochain 75 : 2 joueurs
+      S.Curry (GSW) : Elbow expected back 2026-12-23
+      A.Horford (GSW) : Back expected back 2026-12-23
   statut i | chances ce Gameday 75 | prochain 25 : 2 joueurs
       J.Smith Jr. (HOU) : Ankle expected back 2026-12-27
       T.McConnell (IND) : Hamstring expected back 2026-12-23
   statut i | chances ce Gameday 100 | prochain 25 : 2 joueurs
       J.Wells (MEM) : Neck expected back 2026-12-23
       J.Morant (POR) : Nose expected back 2026-12-23
-  statut i | chances ce Gameday 25 | prochain 75 : 1 joueurs
-      J.Howard (DAL) : Knee expected back 2026-12-23
+  statut d | chances ce Gameday 75 | prochain 75 : 1 joueurs
+      D.Sharpe (BKN) : Hip expected back 2026-12-23
   statut d | chances ce Gameday None | prochain 75 : 1 joueurs
       J.Collins (DET) : Hamstring expected back 2026-12-22
 
