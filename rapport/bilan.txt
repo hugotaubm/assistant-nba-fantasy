@@ -972,53 +972,60 @@ Vérification du barème (points du jeu vs formule des projections) :
 ======================================================================
 STATUTS DU JEU (joueurs non disponibles à 100 %)
 ======================================================================
-  statut i | chances ce Gameday 25 | prochain 25 : 49 joueurs
-      C.McCollum (ATL) : Calf expected back 2026-12-26
-      N.Queta (BOS) : Knee expected back 2026-12-23
-      M.Brown Jr. (BKN) : Rest expected back 2026-12-23
-      T.Murphy III (BKN) : Rest expected back 2026-12-23
   statut u | chances ce Gameday None | prochain None : 46 joueurs
       T.DeVries (BOS) : -
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
-  statut i | chances ce Gameday 0 | prochain 0 : 31 joueurs
-      J.Johnson (ATL) : Ankle expected back 2026-12-26
-      M.Gueye (ATL) : Foot expected back 2027-01-07
-      A.Wiggins (ATL) : Achilles expected back 2027-01-10
-      C.Wilson (CHI) : Hand expected back 2027-01-02
+  statut i | chances ce Gameday 25 | prochain 25 : 45 joueurs
+      C.McCollum (ATL) : Calf expected back 2026-12-26
+      N.Queta (BOS) : Knee expected back 2026-12-23
+      K.Knueppel (CHA) : Hamstring expected back 2026-12-29
+      J.Smith (CHI) : Calf expected back 2026-12-26
   statut u | chances ce Gameday 0 | prochain 0 : 31 joueurs
       A.Newell (ATL) : Toe expected back 2027-03-17
       K.Gilbert (ATL) : Knee expected back 2027-01-01
       H.Veesaar (ATL) : Knee expected back 2027-07-01
       N.Traore (BKN) : Hamstring expected back 2027-01-27
+  statut i | chances ce Gameday 0 | prochain 0 : 30 joueurs
+      J.Johnson (ATL) : Ankle expected back 2026-12-26
+      M.Gueye (ATL) : Foot expected back 2027-01-07
+      A.Wiggins (ATL) : Achilles expected back 2027-01-10
+      N.Tomlin (CLE) : Back expected back 2027-01-06
   statut u | chances ce Gameday 100 | prochain 100 : 14 joueurs
       I.McKneely (ATL) : -
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut d | chances ce Gameday 100 | prochain 75 : 8 joueurs
+  statut d | chances ce Gameday 100 | prochain 75 : 9 joueurs
       N.Essengue (CHI) : Hip expected back 2026-12-23
+      J.Tyson (CLE) : Ankle expected back 2026-12-23
       N.Marshall (DAL) : Shoulder expected back 2026-12-22
       C.Bassey (GSW) : Illness expected back 2026-12-22
-      G.Payton II (GSW) : Ankle expected back 2026-12-22
-  statut i | chances ce Gameday 25 | prochain 75 : 3 joueurs
+  statut i | chances ce Gameday 100 | prochain 25 : 4 joueurs
+      M.Diabate (CHA) : Concussion expected back 2026-12-26
+      J.Wells (MEM) : Neck expected back 2026-12-23
+      L.James (PHI) : Back expected back 2026-12-25
+      J.Morant (POR) : Nose expected back 2026-12-23
+  statut i | chances ce Gameday 25 | prochain 75 : 4 joueurs
       J.Howard (DAL) : Knee expected back 2026-12-23
       T.Biberovic (DAL) : Heel expected back 2026-12-23
       D.Green (GSW) : Abdomen expected back 2026-12-23
+      J.Poeltl (TOR) : Oblique expected back 2026-12-23
   statut i | chances ce Gameday 100 | prochain 75 : 2 joueurs
       S.Curry (GSW) : Elbow expected back 2026-12-23
       A.Horford (GSW) : Back expected back 2026-12-23
   statut i | chances ce Gameday 75 | prochain 25 : 2 joueurs
       J.Smith Jr. (HOU) : Ankle expected back 2026-12-27
       T.McConnell (IND) : Hamstring expected back 2026-12-23
-  statut i | chances ce Gameday 100 | prochain 25 : 2 joueurs
-      J.Wells (MEM) : Neck expected back 2026-12-23
-      J.Morant (POR) : Nose expected back 2026-12-23
   statut d | chances ce Gameday 75 | prochain 75 : 1 joueurs
       D.Sharpe (BKN) : Hip expected back 2026-12-23
+  statut d | chances ce Gameday 0 | prochain 75 : 1 joueurs
+      C.Wilson (CHI) : Hand expected back 2026-12-23
   statut d | chances ce Gameday None | prochain 75 : 1 joueurs
       J.Collins (DET) : Hamstring expected back 2026-12-22
+  statut d | chances ce Gameday 25 | prochain 75 : 1 joueurs
+      K.Matkovic (NOP) : Achilles expected back 2026-12-23
 
 ======================================================================
 LIGUE FIRST TEAM
