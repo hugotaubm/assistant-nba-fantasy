@@ -156,7 +156,7 @@
 "presence": 0.64,
 "age": 25,
 "min_proj": 18.0,
-"rang_poste": 6,
+"rang_poste": 5,
 "poste_espn": "SG",
 "devant": [
 "Nickeil Alexander-Walker",
@@ -218,12 +218,12 @@
 "b2b_presence": 1.0,
 "presence": 0.64,
 "age": 25,
-"rang_poste": 5,
+"rang_poste": 4,
 "poste_espn": "PG",
 "devant": [
 "Kingston Flemings",
-"Aaron Wiggins",
-"Nickeil Alexander-Walker"
+"Nickeil Alexander-Walker",
+"Dyson Daniels"
 ],
 "presaison_matchs": 5,
 "presaison_min": 15.0
@@ -289,10 +289,12 @@
 "presence": 0.92,
 "age": 27,
 "min_proj": 20.3,
-"rang_poste": 2,
+"rang_poste": 6,
 "poste_espn": "PG",
 "devant": [
-"Kingston Flemings"
+"Kingston Flemings",
+"Nickeil Alexander-Walker",
+"Dyson Daniels"
 ],
 "presaison_matchs": 4,
 "presaison_min": 19.2
@@ -380,12 +382,12 @@
 "presence": 1.0,
 "age": 35,
 "min_proj": 30.2,
-"rang_poste": 6,
+"rang_poste": 5,
 "poste_espn": "PG",
 "devant": [
 "Kingston Flemings",
-"Aaron Wiggins",
-"Nickeil Alexander-Walker"
+"Nickeil Alexander-Walker",
+"Dyson Daniels"
 ],
 "presaison_matchs": 3,
 "presaison_min": 20.0
@@ -4403,9 +4405,9 @@
 "rang_poste": 5,
 "poste_espn": "PG",
 "devant": [
-"Braden Smith",
+"Andrew Nembhard",
 "T.J. McConnell",
-"Andrew Nembhard"
+"Braden Smith"
 ],
 "presaison_matchs": 4,
 "presaison_min": 13.0
@@ -4450,9 +4452,9 @@
 "rang_poste": 7,
 "poste_espn": "PG",
 "devant": [
-"Braden Smith",
+"Andrew Nembhard",
 "T.J. McConnell",
-"Andrew Nembhard"
+"Braden Smith"
 ],
 "presaison_matchs": 3,
 "presaison_min": 18.0
@@ -4476,7 +4478,7 @@
 "rang_poste": 2,
 "poste_espn": "PG",
 "devant": [
-"Braden Smith"
+"Andrew Nembhard"
 ]
 },
 "220": {
@@ -4496,7 +4498,7 @@
 "age": 27,
 "min_proj": 28.2,
 "rang_poste": 1,
-"poste_espn": "SF",
+"poste_espn": "SG",
 "devant": [],
 "presaison_matchs": 2,
 "presaison_min": 18.0
@@ -4518,7 +4520,7 @@
 "age": 26,
 "min_proj": 30.7,
 "rang_poste": 1,
-"poste_espn": "SG",
+"poste_espn": "PG",
 "devant": [],
 "presaison_matchs": 3,
 "presaison_min": 19.3
@@ -4542,9 +4544,9 @@
 "rang_poste": 6,
 "poste_espn": "PG",
 "devant": [
-"Braden Smith",
+"Andrew Nembhard",
 "T.J. McConnell",
-"Andrew Nembhard"
+"Braden Smith"
 ],
 "presaison_matchs": 4,
 "presaison_min": 19.2
@@ -4565,10 +4567,11 @@
 "presence": 0.97,
 "age": 23,
 "min_proj": 18.6,
-"rang_poste": 3,
-"poste_espn": "SF",
+"rang_poste": 4,
+"poste_espn": "PF",
 "devant": [
-"Aaron Nesmith",
+"Pascal Siakam",
+"Obi Toppin",
 "Kelly Oubre Jr."
 ],
 "presaison_matchs": 2,
@@ -4612,10 +4615,10 @@
 "presence": 0.94,
 "age": 21,
 "min_proj": 16.1,
-"rang_poste": 6,
-"poste_espn": "SG",
+"rang_poste": 4,
+"poste_espn": "SF",
 "devant": [
-"Andrew Nembhard",
+"Jalen Slawson",
 "Kelly Oubre Jr.",
 "Aaron Nesmith"
 ]
@@ -4654,13 +4657,9 @@
 "b2b_presence": 0.67,
 "presence": 0.75,
 "age": 26,
-"rang_poste": 4,
+"rang_poste": 1,
 "poste_espn": "SF",
-"devant": [
-"Aaron Nesmith",
-"Kelly Oubre Jr.",
-"Jarace Walker"
-],
+"devant": [],
 "presaison_matchs": 4,
 "presaison_min": 20.8
 },
@@ -4702,12 +4701,12 @@
 "presence": 0.79,
 "age": 26,
 "min_proj": 10.8,
-"rang_poste": 5,
+"rang_poste": 6,
 "poste_espn": "SF",
 "devant": [
-"Aaron Nesmith",
+"Jalen Slawson",
 "Kelly Oubre Jr.",
-"Jarace Walker"
+"Aaron Nesmith"
 ],
 "presaison_matchs": 4,
 "presaison_min": 21.8
@@ -4729,9 +4728,9 @@
 "age": 30,
 "min_proj": 26.3,
 "rang_poste": 2,
-"poste_espn": "SG",
+"poste_espn": "SF",
 "devant": [
-"Andrew Nembhard"
+"Jalen Slawson"
 ],
 "presaison_matchs": 4,
 "presaison_min": 16.5
@@ -4745,9 +4744,11 @@
 "malus_b2b": 1.022,
 "age": 23,
 "b2b_n": 0,
-"rang_poste": 1,
-"poste_espn": "PG",
-"devant": [],
+"rang_poste": 2,
+"poste_espn": "SG",
+"devant": [
+"Aaron Nesmith"
+],
 "presaison_matchs": 4,
 "presaison_min": 15.8
 },
@@ -6683,7 +6684,7 @@
 "rang_poste": 2,
 "poste_espn": "SG",
 "devant": [
-"Anthony Black"
+"Desmond Bane"
 ]
 },
 "324": {
@@ -8493,11 +8494,9 @@
 "presence": 0.94,
 "age": 35,
 "min_proj": 25.1,
-"rang_poste": 2,
-"poste_espn": "PF",
-"devant": [
-"Tristan da Silva"
-],
+"rang_poste": 1,
+"poste_espn": "C",
+"devant": [],
 "presaison_matchs": 3,
 "presaison_min": 15.3
 },
@@ -8558,7 +8557,7 @@
 "age": 28,
 "min_proj": 33.7,
 "rang_poste": 1,
-"poste_espn": "SF",
+"poste_espn": "SG",
 "devant": [],
 "presaison_matchs": 3,
 "presaison_min": 21.0
@@ -8579,10 +8578,11 @@
 "presence": 0.72,
 "age": 27,
 "min_proj": 19.3,
-"rang_poste": 2,
+"rang_poste": 3,
 "poste_espn": "SF",
 "devant": [
-"Desmond Bane"
+"Tristan da Silva",
+"Anthony Black"
 ],
 "presaison_matchs": 4,
 "presaison_min": 17.5
@@ -8603,12 +8603,12 @@
 "presence": 0.88,
 "age": 25,
 "min_proj": 34.0,
-"rang_poste": 4,
+"rang_poste": 5,
 "poste_espn": "SF",
 "devant": [
-"Desmond Bane",
-"Jamal Cain",
-"Tristan da Silva"
+"Tristan da Silva",
+"Anthony Black",
+"Jamal Cain"
 ],
 "presaison_matchs": 4,
 "presaison_min": 17.5
@@ -8630,7 +8630,7 @@
 "age": 27,
 "min_proj": 25.4,
 "rang_poste": 1,
-"poste_espn": "C",
+"poste_espn": "PF",
 "devant": [],
 "presaison_matchs": 4,
 "presaison_min": 17.8
@@ -8654,9 +8654,9 @@
 "rang_poste": 10,
 "poste_espn": "PF",
 "devant": [
+"Wendell Carter Jr.",
 "Tristan da Silva",
-"Nikola Vucevic",
-"Jamal Cain"
+"Nikola Vucevic"
 ]
 },
 "419": {
@@ -8678,9 +8678,9 @@
 "rang_poste": 7,
 "poste_espn": "PF",
 "devant": [
+"Wendell Carter Jr.",
 "Tristan da Silva",
-"Nikola Vucevic",
-"Jamal Cain"
+"Nikola Vucevic"
 ],
 "presaison_matchs": 4,
 "presaison_min": 21.8
@@ -8726,9 +8726,9 @@
 "rang_poste": 5,
 "poste_espn": "C",
 "devant": [
-"Wendell Carter Jr.",
 "Nikola Vucevic",
-"Colin Castleton"
+"Colin Castleton",
+"Wendell Carter Jr."
 ],
 "presaison_matchs": 4,
 "presaison_min": 12.2
@@ -8749,9 +8749,11 @@
 "presence": 0.97,
 "age": 22,
 "min_proj": 28.9,
-"rang_poste": 1,
-"poste_espn": "SG",
-"devant": []
+"rang_poste": 2,
+"poste_espn": "SF",
+"devant": [
+"Tristan da Silva"
+]
 },
 "423": {
 "nom": "T.da Silva",
@@ -8770,7 +8772,7 @@
 "age": 25,
 "min_proj": 21.4,
 "rang_poste": 1,
-"poste_espn": "PF",
+"poste_espn": "SF",
 "devant": [],
 "presaison_matchs": 4,
 "presaison_min": 21.8
@@ -8795,12 +8797,12 @@
 "b2b_presence": 0.9,
 "presence": 0.82,
 "age": 21,
-"rang_poste": 5,
+"rang_poste": 6,
 "poste_espn": "SF",
 "devant": [
-"Desmond Bane",
-"Jamal Cain",
-"Tristan da Silva"
+"Tristan da Silva",
+"Anthony Black",
+"Jamal Cain"
 ],
 "presaison_matchs": 3,
 "presaison_min": 14.3
@@ -8840,10 +8842,9 @@
 "malus_b2b": 0.955,
 "age": 26,
 "b2b_n": 0,
-"rang_poste": 3,
+"rang_poste": 2,
 "poste_espn": "C",
 "devant": [
-"Wendell Carter Jr.",
 "Nikola Vucevic"
 ],
 "presaison_matchs": 4,
@@ -8874,11 +8875,11 @@
 "malus_b2b": 1.022,
 "age": 23,
 "b2b_n": 0,
-"rang_poste": 5,
+"rang_poste": 4,
 "poste_espn": "C",
 "devant": [
-"Goga Bitadze",
 "Nikola Vucevic",
+"Colin Castleton",
 "Wendell Carter Jr."
 ]
 },
@@ -9697,11 +9698,9 @@
 "presence": 0.74,
 "age": 27,
 "min_proj": 29.5,
-"rang_poste": 2,
+"rang_poste": 1,
 "poste_espn": "PG",
-"devant": [
-"Damian Lillard"
-],
+"devant": [],
 "presaison_matchs": 4,
 "presaison_min": 20.8
 },
@@ -9765,9 +9764,9 @@
 "rang_poste": 7,
 "poste_espn": "PG",
 "devant": [
-"Damian Lillard",
 "Ja Morant",
-"Jrue Holiday"
+"Jrue Holiday",
+"Scoot Henderson"
 ],
 "presaison_matchs": 4,
 "presaison_min": 16.0
@@ -9812,9 +9811,9 @@
 "age": 36,
 "min_proj": 28.2,
 "rang_poste": 2,
-"poste_espn": "SF",
+"poste_espn": "PG",
 "devant": [
-"Toumani Camara"
+"Ja Morant"
 ],
 "presaison_matchs": 3,
 "presaison_min": 18.3
@@ -9832,9 +9831,13 @@
 "age": 36,
 "b2b_n": 0,
 "min_proj": 31.4,
-"rang_poste": 1,
+"rang_poste": 5,
 "poste_espn": "PG",
-"devant": [],
+"devant": [
+"Ja Morant",
+"Jrue Holiday",
+"Scoot Henderson"
+],
 "presaison_matchs": 3,
 "presaison_min": 22.7
 },
@@ -9903,9 +9906,9 @@
 "rang_poste": 6,
 "poste_espn": "PG",
 "devant": [
-"Damian Lillard",
 "Ja Morant",
-"Jrue Holiday"
+"Jrue Holiday",
+"Scoot Henderson"
 ]
 },
 "479": {
@@ -11971,6 +11974,6 @@
 "_source": "saison régulière 2025-26 (ESPN), mis à jour le 20/10/2026"
 },
 "roles": {
-"_source": "ESPN (hiérarchie + présaison), mis à jour le 22/12/2026"
+"_source": "ESPN (hiérarchie + présaison), mis à jour le 23/12/2026"
 }
 }
