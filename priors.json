@@ -5896,7 +5896,7 @@
 "presence": 0.72,
 "age": 24,
 "min_proj": 15.4,
-"rang_poste": 5,
+"rang_poste": 6,
 "poste_espn": "SG",
 "devant": [
 "Norman Powell",
@@ -11974,6 +11974,6 @@
 "_source": "saison régulière 2025-26 (ESPN), mis à jour le 20/10/2026"
 },
 "roles": {
-"_source": "ESPN (hiérarchie + présaison), mis à jour le 23/12/2026"
+"_source": "ESPN (hiérarchie + présaison), mis à jour le 24/12/2026"
 }
 }
