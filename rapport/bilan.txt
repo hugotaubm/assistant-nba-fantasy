@@ -987,16 +987,16 @@ Vérification du barème (points du jeu vs formule des projections) :
 ======================================================================
 STATUTS DU JEU (joueurs non disponibles à 100 %)
 ======================================================================
-  statut i | chances ce Gameday 25 | prochain 25 : 46 joueurs
-      C.McCollum (ATL) : Calf expected back 2026-12-29
-      N.Queta (BOS) : Knee expected back 2026-12-23
-      M.Diabate (CHA) : Concussion expected back 2026-12-26
-      K.Knueppel (CHA) : Hamstring expected back 2026-12-29
   statut u | chances ce Gameday None | prochain None : 46 joueurs
       T.DeVries (BOS) : -
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
+  statut i | chances ce Gameday 25 | prochain 25 : 44 joueurs
+      C.McCollum (ATL) : Calf expected back 2026-12-29
+      N.Queta (BOS) : Knee expected back 2026-12-23
+      M.Diabate (CHA) : Concussion expected back 2026-12-26
+      K.Knueppel (CHA) : Hamstring expected back 2026-12-29
   statut u | chances ce Gameday 0 | prochain 0 : 31 joueurs
       A.Newell (ATL) : Toe expected back 2027-03-17
       K.Gilbert (ATL) : Knee expected back 2027-01-01

@@ -1,8 +1,8 @@
-Calcul lancé le 23/12/2026 à 23:43:01
+Calcul lancé le 24/12/2026 à 00:05:32
 ----------------------------------------
 Récupération des données…
 Optimisation (jusqu'à deux minutes)…
-  (force des conseils : 38 s)
+  (force des conseils : 28 s)
 
 === Gameweek 10 — prochaine deadline : Gameweek 10 - Day 3 le jeu. 24/12 00h30 (heure de Paris) ===
 Équipe lue depuis : my-team (connecté, à jour en direct) | Banque : 2.2 M$ | Transferts gratuits restants : 2 | Capitaine dispo : oui
@@ -10,7 +10,7 @@ Optimisation (jusqu'à deux minutes)…
 ⚠ À CORRIGER SUR LE SITE AVANT LA DEADLINE
   - Transfert à faire avant cette deadline : K.Huerter → B.Scheierman
   - Transfert à faire avant cette deadline : D.Avdija → V.Wembanyama
-  - Active le capitaine le Day 3 sur V.Wembanyama
+  - Active le capitaine ce soir sur V.Wembanyama
 
 ⭐ All-Star (si c'est bien « budget illimité pour un Gameday, puis retour à ton équipe ») : gain par soir GW10 Day 3 (30 équipes) -41 | GW10 Day 4 (10 équipes) +109 | GW10 Day 5 (16 équipes) +30 | GW10 Day 6 (24 équipes) +35. Meilleur soir : GW10 Day 4, 285 pts attendus au lieu de 176, avec V.Wembanyama, L.Doncic, G.Antetokounmpo, J.Tatum, S.Gilgeous-Alexander.
 🏆 Ligue First Team : 48e sur 649 (+4 depuis le 22/12), 9 pts du rang juste devant, 1021 pts du 1er · devant toi, 30 sur 47 ont déjà joué la wildcard de la période en cours (45 en ont joué au moins une depuis le début) et 32 leur All-Star · tes joueurs chez les 47 équipes devant toi : Y.Lendeborg 45, D.Acuff Jr. 42, C.Flagg 42, C.Spencer 29, D.Avdija 25, A.Thompson 15, C.Murray-Boyles 6, K.Oubre Jr. 1, J.McDaniels 1, K.Huerter 0
@@ -69,4 +69,4 @@ Sources : joueurs = en ligne, calendrier (fantasy) = en ligne, calendrier (NBA) 
 
 Rapport enregistré : /home/runner/work/assistant-nba-fantasy/assistant-nba-fantasy/rapport.html
 ----------------------------------------
-Terminé le 23/12/2026 à 23:43:53 (code de sortie : 0)
+Terminé le 24/12/2026 à 00:06:19 (code de sortie : 0)
