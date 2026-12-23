@@ -893,8 +893,8 @@ BILAN DES GAMEDAYS JOUÉS
   → Titulaires : 158.0 pts réels pour 202.2 projetés (-44.2) [projection du modèle].
   → Meilleur cinq possible après coup : 158.0 pts (hors capitaine), soit 0.0 pts laissés sur le banc.
 
---- Gameweek 10 - Day 2 : moyenne des joueurs 61.4 | meilleur 324.0
-  Ton score : 224.0 | banc : 0.0 | rang : 1075 | transferts : 0 (coût 0)
+--- Gameweek 10 - Day 2 : moyenne des joueurs 91.7 | meilleur 324.0
+  Ton score : 224.0 | banc : 0.0 | rang : 1262 | transferts : 0 (coût 0)
   TITULAIRE K.Huerter (DET)              25 min        réel  18.0 | projeté  31.2
   TITULAIRE A.Thompson (DET)             30 min        réel  52.0 | projeté  44.0
   TITULAIRE C.Murray-Boyles (TOR)        35 min        réel  59.0 | projeté  36.7
@@ -974,10 +974,10 @@ CALIBRATION DU MODÈLE (points réels / points attendus, par rang)
   rang 3+  : 4284 joueurs-matchs | réel   21626 / attendu   17906 = 1.21 → facteur appliqué 1.150
   rang ?   :  934 joueurs-matchs | réel    2901 / attendu    3633 = 0.80 → facteur appliqué 0.819
 Erreur restante du modèle par tranche de prix (après la calibration par rang) :
-  10-15 M$  : 2158 joueurs-matchs | réel   68111 / attendu   64599 = 1.05 → facteur appliqué 1.054
-  7-10 M$   : 3068 joueurs-matchs | réel   63386 / attendu   60598 = 1.05 → facteur appliqué 1.046
-  < 7 M$    : 6579 joueurs-matchs | réel   46848 / attendu   43885 = 1.07 → facteur appliqué 1.067
-  ≥ 15 M$   :  676 joueurs-matchs | réel   30804 / attendu   28812 = 1.07 → facteur appliqué 1.068
+  10-15 M$  : 2158 joueurs-matchs | réel   68111 / attendu   64610 = 1.05 → facteur appliqué 1.054
+  7-10 M$   : 3068 joueurs-matchs | réel   63386 / attendu   60607 = 1.05 → facteur appliqué 1.046
+  < 7 M$    : 6579 joueurs-matchs | réel   46848 / attendu   43890 = 1.07 → facteur appliqué 1.067
+  ≥ 15 M$   :  676 joueurs-matchs | réel   30804 / attendu   28818 = 1.07 → facteur appliqué 1.068
 
 Vérification du barème (points du jeu vs formule des projections) :
   Statistiques fournies par le jeu : ['assists', 'blocks', 'can_auto_sub_in', 'can_auto_sub_out', 'in_dreamteam', 'minutes', 'played', 'points_scored', 'rebounds', 'steals', 'total_points']
@@ -1012,25 +1012,33 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut d | chances ce Gameday 75 | prochain 75 : 12 joueurs
-      D.Sharpe (BKN) : Hip expected back 2026-12-23
+  statut d | chances ce Gameday 100 | prochain 75 : 9 joueurs
+      P.Williams (CHI) : Hamstring expected back 2026-12-23
+      J.Furphy (IND) : Knee expected back 2026-12-23
+      I.Zubac (IND) : Ankle expected back 2026-12-23
+      M.Bridges (PHX) : Foot expected back 2026-12-23
+  statut d | chances ce Gameday 75 | prochain 75 : 7 joueurs
       N.Essengue (CHI) : Hip expected back 2026-12-23
-      C.Wilson (CHI) : Hand expected back 2026-12-23
-      J.Tyson (CLE) : Ankle expected back 2026-12-23
+      T.Eason (HOU) : Toe expected back 2026-12-23
+      M.Smart (HOU) : Back expected back 2026-12-23
+      C.Coward (MEM) : Neck expected back 2026-12-23
   statut i | chances ce Gameday 75 | prochain 75 : 7 joueurs
       J.Howard (DAL) : Knee expected back 2026-12-23
       T.Biberovic (DAL) : Heel expected back 2026-12-23
       S.Curry (GSW) : Elbow expected back 2026-12-23
       D.Green (GSW) : Abdomen expected back 2026-12-23
-  statut d | chances ce Gameday 100 | prochain 75 : 5 joueurs
-      J.Furphy (IND) : Knee expected back 2026-12-23
-      I.Zubac (IND) : Ankle expected back 2026-12-23
-      D.Plowden (SAC) : Shoulder expected back 2026-12-23
-      D.Sabonis (SAC) : Thigh expected back 2026-12-23
+  statut i | chances ce Gameday 100 | prochain 25 : 4 joueurs
+      A.Williams (BOS) : Teeth expected back 2026-12-25
+      K.Wagler (LAC) : Groin expected back 2026-12-26
+      Z.Williamson (NOP) : Personal expected back 2026-12-26
+      J.Richardson (ORL) : Concussion expected back 2026-12-26
+  statut i | chances ce Gameday 75 | prochain 25 : 4 joueurs
+      C.Wilson (CHI) : Hand expected back 2026-12-26
+      J.Tyson (CLE) : Ankle expected back 2026-12-31
+      T.Shannon Jr. (MIN) : Wrist expected back 2026-12-25
+      K.Matkovic (NOP) : Achilles expected back 2026-12-26
   statut i | chances ce Gameday 25 | prochain 75 : 1 joueurs
       D.Melton (GSW) : Knee expected back 2026-12-23
-  statut i | chances ce Gameday 100 | prochain 25 : 1 joueurs
-      K.Wagler (LAC) : Groin expected back 2026-12-26
 
 ======================================================================
 LIGUE FIRST TEAM
