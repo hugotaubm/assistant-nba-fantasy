@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-23T19:08:13.711309+00:00",
+ "lu": "2026-12-23T21:00:11.550953+00:00",
  "joueurs": {
   "aaron wiggins": {
    "nom": "Aaron Wiggins",
@@ -23,7 +23,7 @@
    "nom": "CJ McCollum",
    "statut": "Out",
    "blessure": "Left Leg Calf",
-   "retour_espn": "2026-12-26",
+   "retour_espn": "2026-12-29",
    "retour_commentaire": "2026-12-29",
    "commentaire": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 days.",
    "date": "2026-12-15"
@@ -32,7 +32,7 @@
    "nom": "Jalen Johnson",
    "statut": "Out",
    "blessure": "Left Leg Ankle",
-   "retour_espn": "2026-12-26",
+   "retour_espn": "2026-12-29",
    "retour_commentaire": "2026-12-26",
    "commentaire": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",
    "date": "2026-12-14"
@@ -266,7 +266,7 @@
    "nom": "De'Anthony Melton",
    "statut": "Out",
    "blessure": "Left Leg Knee",
-   "retour_espn": "2026-12-23",
+   "retour_espn": "2026-12-25",
    "retour_commentaire": null,
    "commentaire": "Melton (knee) has been ruled out for Tuesday's game against the Mavericks.",
    "date": "2026-12-23"
@@ -333,6 +333,15 @@
    "retour_commentaire": null,
    "commentaire": "Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports.",
    "date": "2026-12-22"
+  },
+  "kelly oubre": {
+   "nom": "Kelly Oubre Jr.",
+   "statut": "Day-To-Day",
+   "blessure": "Other Illness",
+   "retour_espn": "2026-12-23",
+   "retour_commentaire": null,
+   "commentaire": "Oubre (illness) is questionable for Wednesday's game against the Suns.",
+   "date": "2026-12-23"
   },
   "t j mcconnell": {
    "nom": "T.J. McConnell",
@@ -448,8 +457,8 @@
    "blessure": "Head Neck",
    "retour_espn": "2026-12-23",
    "retour_commentaire": null,
-   "commentaire": "Wells (neck) is doubtful for Wednesday's game against the Raptors.",
-   "date": "2026-12-22"
+   "commentaire": "Wells (neck) is now questionable for Wednesday's game against Toronto.",
+   "date": "2026-12-23"
   },
   "quinten post": {
    "nom": "Quinten Post",
@@ -518,10 +527,10 @@
    "nom": "Tyler Herro",
    "statut": "Out",
    "blessure": "Torso Back",
-   "retour_espn": "2026-12-23",
+   "retour_espn": "2026-12-27",
    "retour_commentaire": null,
-   "commentaire": "Herro (back) is listed as questionable for Wednesday's game against the Timberwolves.",
-   "date": "2026-12-22"
+   "commentaire": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves.",
+   "date": "2026-12-23"
   },
   "caris levert": {
    "nom": "Caris LeVert",
@@ -599,7 +608,7 @@
    "nom": "Joan Beringer",
    "statut": "Out",
    "blessure": "Left Leg Knee",
-   "retour_espn": "2026-12-25",
+   "retour_espn": "2026-12-27",
    "retour_commentaire": "2026-12-24",
    "commentaire": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
    "date": "2026-12-16"
@@ -626,7 +635,7 @@
    "nom": "Bennedict Mathurin",
    "statut": "Out",
    "blessure": "Left Leg Foot",
-   "retour_espn": "2026-12-26",
+   "retour_espn": "2026-12-28",
    "retour_commentaire": null,
    "commentaire": "Mathurin (foot) won't play in Sunday's game versus San Antonio.",
    "date": "2026-12-19"
@@ -662,7 +671,7 @@
    "nom": "Mohamed Diawara",
    "statut": "Out",
    "blessure": "Left Leg Calf",
-   "retour_espn": "2026-12-25",
+   "retour_espn": "2026-12-27",
    "retour_commentaire": "2026-12-25",
    "commentaire": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",
    "date": "2026-12-18"
@@ -678,21 +687,21 @@
   },
   "jaylin williams": {
    "nom": "Jaylin Williams",
-   "statut": "Day-To-Day",
-   "blessure": "Torso Back",
-   "retour_espn": "2026-12-23",
+   "statut": "Out",
+   "blessure": "Other Illness",
+   "retour_espn": "2026-12-25",
    "retour_commentaire": null,
-   "commentaire": "Williams (back) is out for Tuesday's game against the Pistons.",
+   "commentaire": "Williams (illness) is out for Wednesday's game against the Pelicans, per Rylan Stiles of SI.com.",
    "date": "2026-12-23"
   },
   "alex caruso": {
    "nom": "Alex Caruso",
    "statut": "Out",
    "blessure": "Left Leg Ankle",
-   "retour_espn": "2026-12-23",
+   "retour_espn": "2026-12-25",
    "retour_commentaire": null,
-   "commentaire": "Caruso (ankle) has been ruled out for Tuesday's game against Detroit.",
-   "date": "2026-12-21"
+   "commentaire": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",
+   "date": "2026-12-23"
   },
   "ajay mitchell": {
    "nom": "Ajay Mitchell",
@@ -1009,13 +1018,22 @@
    "commentaire": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
    "date": "2026-12-10"
   },
+  "jamison battle": {
+   "nom": "Jamison Battle",
+   "statut": "Day-To-Day",
+   "blessure": "Leg Ankle",
+   "retour_espn": "2026-12-23",
+   "retour_commentaire": null,
+   "commentaire": "Battle (ankle) is questionable to play Wednesday against the Grizzlies, Vivek Jacob of the Raptors' official site reports.",
+   "date": "2026-12-23"
+  },
   "jakob poeltl": {
    "nom": "Jakob Poeltl",
    "statut": "Day-To-Day",
    "blessure": "Right Torso Oblique",
    "retour_espn": "2026-12-23",
    "retour_commentaire": null,
-   "commentaire": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
+   "commentaire": "Poeltl (oblique) is questionable for Wednesday's game versus the Grizzlies, per Vivek Jacob of the Raptors' official site.",
    "date": "2026-12-23"
   },
   "trayce jackson davis": {
@@ -1049,7 +1067,7 @@
    "nom": "Josh Green",
    "statut": "Out",
    "blessure": "Right Leg Ankle",
-   "retour_espn": "2026-12-26",
+   "retour_espn": "2026-12-30",
    "retour_commentaire": null,
    "commentaire": "Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune.",
    "date": "2026-12-22"
@@ -1058,7 +1076,7 @@
    "nom": "Darryn Peterson",
    "statut": "Out",
    "blessure": "Right Groin Groin",
-   "retour_espn": "2026-12-26",
+   "retour_espn": "2026-12-30",
    "retour_commentaire": "2026-12-29",
    "commentaire": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
    "date": "2026-12-15"

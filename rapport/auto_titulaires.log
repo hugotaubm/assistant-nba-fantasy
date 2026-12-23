@@ -526,3 +526,8 @@ Lecture de ton équipe impossible (403) : rien n'est envoyé.
 23/12 00:00 Gameweek 10 - Day 2 : cinq déjà en place
 23/12 00:11 Gameweek 10 - Day 2 : cinq déjà en place
 23/12 00:21 Gameweek 10 - Day 2 : cinq déjà en place
+23/12 22:01 Gameweek 10 - Day 3 : nouveau cinq C.Flagg, A.Thompson, Y.Lendeborg, D.Acuff Jr., K.Huerter
+Avant : titulaires K.Huerter, A.Thompson, C.Murray-Boyles, Y.Lendeborg, C.Flagg | banc K.Oubre Jr., C.Spencer, D.Acuff Jr., J.McDaniels, D.Avdija
+POST my-team : 200
+Après (relu sur le site) : titulaires A.Thompson, D.Acuff Jr., K.Huerter, C.Flagg, Y.Lendeborg | banc C.Murray-Boyles, K.Oubre Jr., C.Spencer, J.McDaniels, D.Avdija
+✅ Changement confirmé sur le site
