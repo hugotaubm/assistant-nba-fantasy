@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-23T21:00:11.550953+00:00",
+ "lu": "2026-12-23T22:43:10.233828+00:00",
  "joueurs": {
   "aaron wiggins": {
    "nom": "Aaron Wiggins",
@@ -169,17 +169,26 @@
    "blessure": "Right Leg Heel",
    "retour_espn": "2026-12-23",
    "retour_commentaire": null,
-   "commentaire": "Biberovic (heel) is listed as out for Tuesday's game against the Warriors.",
-   "date": "2026-12-22"
+   "commentaire": "Biberovic (heel) is listed as questionable for Wednesday's game against the Kings.",
+   "date": "2026-12-23"
   },
   "jett howard": {
    "nom": "Jett Howard",
    "statut": "Out",
    "blessure": "Right Leg Knee",
+   "retour_espn": "2026-12-29",
+   "retour_commentaire": null,
+   "commentaire": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
+   "date": "2026-12-23"
+  },
+  "naji marshall": {
+   "nom": "Naji Marshall",
+   "statut": "Day-To-Day",
+   "blessure": "Arm Shoulder",
    "retour_espn": "2026-12-23",
    "retour_commentaire": null,
-   "commentaire": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors.",
-   "date": "2026-12-22"
+   "commentaire": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings.",
+   "date": "2026-12-23"
   },
   "kyrie irving": {
    "nom": "Kyrie Irving",
@@ -194,7 +203,7 @@
    "nom": "Dereck Lively II",
    "statut": "Out",
    "blessure": "Right Leg Foot",
-   "retour_espn": "2026-12-26",
+   "retour_espn": "2026-12-29",
    "retour_commentaire": null,
    "commentaire": "Lively (foot) has been cleared for full-contact practices and scrimmages.",
    "date": "2026-12-21"
@@ -203,7 +212,7 @@
    "nom": "P.J. Washington",
    "statut": "Out",
    "blessure": "Left Arm Finger",
-   "retour_espn": "2026-12-26",
+   "retour_espn": "2026-12-29",
    "retour_commentaire": "2026-12-23",
    "commentaire": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
    "date": "2026-12-16"
@@ -244,22 +253,13 @@
    "commentaire": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
    "date": "2026-11-24"
   },
-  "al horford": {
-   "nom": "Al Horford",
+  "charles bassey": {
+   "nom": "Charles Bassey",
    "statut": "Day-To-Day",
-   "blessure": "Torso Back",
+   "blessure": "Other Illness",
    "retour_espn": "2026-12-23",
    "retour_commentaire": null,
-   "commentaire": "Horford (back) is out for Tuesday's game against the Mavericks.",
-   "date": "2026-12-23"
-  },
-  "stephen curry": {
-   "nom": "Stephen Curry",
-   "statut": "Day-To-Day",
-   "blessure": "Right Arm Elbow",
-   "retour_espn": "2026-12-23",
-   "retour_commentaire": null,
-   "commentaire": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
+   "commentaire": "Bassey (illness) is probable for Wednesday's game against the Clippers.",
    "date": "2026-12-23"
   },
   "de anthony melton": {
@@ -268,7 +268,7 @@
    "blessure": "Left Leg Knee",
    "retour_espn": "2026-12-25",
    "retour_commentaire": null,
-   "commentaire": "Melton (knee) has been ruled out for Tuesday's game against the Mavericks.",
+   "commentaire": "Melton (left knee injury management) is out for Wednesday's game against the Clippers.",
    "date": "2026-12-23"
   },
   "draymond green": {
@@ -277,8 +277,17 @@
    "blessure": "Torso Abdomen",
    "retour_espn": "2026-12-23",
    "retour_commentaire": null,
-   "commentaire": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks.",
-   "date": "2026-12-22"
+   "commentaire": "Green (left abdominal injury management) is questionable for Wednesday's game against the Clippers",
+   "date": "2026-12-23"
+  },
+  "stephen curry": {
+   "nom": "Stephen Curry",
+   "statut": "Day-To-Day",
+   "blessure": "Right Arm Elbow",
+   "retour_espn": "2026-12-23",
+   "retour_commentaire": null,
+   "commentaire": "Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers.",
+   "date": "2026-12-23"
   },
   "moses moody": {
    "nom": "Moses Moody",
@@ -658,15 +667,6 @@
    "commentaire": "Shamet (calf) has been ruled out for Wednesday's game against the Jazz.",
    "date": "2026-12-22"
   },
-  "jalen brunson": {
-   "nom": "Jalen Brunson",
-   "statut": "Day-To-Day",
-   "blessure": "Left Arm Wrist",
-   "retour_espn": "2026-12-23",
-   "retour_commentaire": null,
-   "commentaire": "Brunson (wrist) is Ian Begley of SportsNet New York for Wednesday's game against the Jazz.",
-   "date": "2026-12-22"
-  },
   "mohamed diawara": {
    "nom": "Mohamed Diawara",
    "statut": "Out",
@@ -814,8 +814,8 @@
   "rayan rupert": {
    "nom": "Rayan Rupert",
    "statut": "Day-To-Day",
-   "blessure": "Other Personal",
-   "retour_espn": "2026-12-23",
+   "blessure": "",
+   "retour_espn": null,
    "retour_commentaire": null,
    "commentaire": "Rupert (personal) has been upgraded to probable for Wednesday's game against Houston.",
    "date": "2026-12-23"
@@ -939,20 +939,11 @@
   },
   "leaky black": {
    "nom": "Leaky Black",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Left Leg Ankle",
-   "retour_espn": "2026-12-23",
+   "retour_espn": "2026-12-27",
    "retour_commentaire": null,
-   "commentaire": "Black (ankle) is listed as doubtful for Wednesday's game against Dallas.",
-   "date": "2026-12-23"
-  },
-  "domantas sabonis": {
-   "nom": "Domantas Sabonis",
-   "statut": "Day-To-Day",
-   "blessure": "Left Leg Thigh",
-   "retour_espn": "2026-12-23",
-   "retour_commentaire": null,
-   "commentaire": "Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas.",
+   "commentaire": "Black (ankle) is listed as out for Wednesday's game against Dallas.",
    "date": "2026-12-23"
   },
   "keegan murray": {
@@ -962,15 +953,6 @@
    "retour_espn": "2026-12-27",
    "retour_commentaire": null,
    "commentaire": "Murray (ankle) has been ruled out for Wednesday's game against the Mavericks.",
-   "date": "2026-12-23"
-  },
-  "daeqwon plowden": {
-   "nom": "Daeqwon Plowden",
-   "statut": "Day-To-Day",
-   "blessure": "Left Arm Shoulder",
-   "retour_espn": "2026-12-23",
-   "retour_commentaire": null,
-   "commentaire": "Plowden is questionable to play Wednesday against the Mavs due to left shoulder soreness.",
    "date": "2026-12-23"
   },
   "ben simmons": {

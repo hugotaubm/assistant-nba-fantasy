@@ -332,8 +332,13 @@
   "a": "2026-12-22T21:06:41.965295+00:00"
  },
  "61": {
-  "resume": "✅ C.Flagg (B2B), A.Thompson (B2B), Y.Lendeborg (B2B), D.Acuff Jr., V.Wembanyama\n🔁 K.Huerter→B.Scheierman, D.Avdija→V.Wembanyama\n⭐ Capitaine : activer sur V.Wembanyama\n⚠️ Transfert à faire avant cette deadline : K.Huerter → B.Scheierman\n⚠️ Transfert à faire avant cette deadline : D.Avdija → V.Wembanyama\n⚠️ D.Acuff Jr. joue le Day 3 mais est sur ton banc (conseillé titulaire)\n⚠️ Active le capitaine le Day 3 sur V.Wembanyama",
-  "resume_envoye": "✅ C.Flagg (B2B), A.Thompson (B2B), Y.Lendeborg (B2B), D.Acuff Jr., V.Wembanyama\n🔁 K.Huerter→B.Scheierman, D.Avdija→V.Wembanyama\n⭐ Capitaine : activer sur V.Wembanyama\n⚠️ Transfert à faire avant cette deadline : K.Huerter → B.Scheierman\n⚠️ Transfert à faire avant cette deadline : D.Avdija → V.Wembanyama\n⚠️ D.Acuff Jr. joue le Day 3 mais est sur ton banc (conseillé titulaire)\n⚠️ Active le capitaine le Day 3 sur V.Wembanyama",
-  "a": "2026-12-23T21:00:09.314156+00:00"
+  "resume": "✅ C.Flagg (B2B), A.Thompson (B2B), Y.Lendeborg (B2B), D.Acuff Jr., V.Wembanyama\n🔁 K.Huerter→B.Scheierman, D.Avdija→V.Wembanyama\n⭐ Capitaine : activer sur V.Wembanyama\n⚠️ Transfert à faire avant cette deadline : K.Huerter → B.Scheierman\n⚠️ Transfert à faire avant cette deadline : D.Avdija → V.Wembanyama\n⚠️ Active le capitaine le Day 3 sur V.Wembanyama",
+  "resume_envoye": "✅ C.Flagg (B2B), A.Thompson (B2B), Y.Lendeborg (B2B), D.Acuff Jr., V.Wembanyama\n🔁 K.Huerter→B.Scheierman, D.Avdija→V.Wembanyama\n⭐ Capitaine : activer sur V.Wembanyama\n⚠️ Transfert à faire avant cette deadline : K.Huerter → B.Scheierman\n⚠️ Transfert à faire avant cette deadline : D.Avdija → V.Wembanyama\n⚠️ Active le capitaine le Day 3 sur V.Wembanyama",
+  "a": "2026-12-23T21:00:09.314156+00:00",
+  "c": [
+   "Transfert à faire avant cette deadline : K.Huerter → B.Scheierman",
+   "Transfert à faire avant cette deadline : D.Avdija → V.Wembanyama",
+   "Active le capitaine le Day 3 sur V.Wembanyama"
+  ]
  }
 }

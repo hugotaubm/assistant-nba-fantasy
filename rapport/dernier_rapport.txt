@@ -1,8 +1,8 @@
-Calcul lancé le 23/12/2026 à 22:00:09
+Calcul lancé le 23/12/2026 à 23:43:01
 ----------------------------------------
 Récupération des données…
 Optimisation (jusqu'à deux minutes)…
-  (force des conseils : 34 s)
+  (force des conseils : 38 s)
 
 === Gameweek 10 — prochaine deadline : Gameweek 10 - Day 3 le jeu. 24/12 00h30 (heure de Paris) ===
 Équipe lue depuis : my-team (connecté, à jour en direct) | Banque : 2.2 M$ | Transferts gratuits restants : 2 | Capitaine dispo : oui
@@ -10,7 +10,6 @@ Optimisation (jusqu'à deux minutes)…
 ⚠ À CORRIGER SUR LE SITE AVANT LA DEADLINE
   - Transfert à faire avant cette deadline : K.Huerter → B.Scheierman
   - Transfert à faire avant cette deadline : D.Avdija → V.Wembanyama
-  - D.Acuff Jr. joue le Day 3 mais est sur ton banc (conseillé titulaire)
   - Active le capitaine le Day 3 sur V.Wembanyama
 
 ⭐ All-Star (si c'est bien « budget illimité pour un Gameday, puis retour à ton équipe ») : gain par soir GW10 Day 3 (30 équipes) -41 | GW10 Day 4 (10 équipes) +109 | GW10 Day 5 (16 équipes) +30 | GW10 Day 6 (24 équipes) +35. Meilleur soir : GW10 Day 4, 285 pts attendus au lieu de 176, avec V.Wembanyama, L.Doncic, G.Antetokounmpo, J.Tatum, S.Gilgeous-Alexander.
@@ -18,8 +17,8 @@ Optimisation (jusqu'à deux minutes)…
 📅 Jours creux du plan conseillé — semaine suivante : Day 1 1 vide(s) | semaine d'après (Gameweek 12, sans transfert) : 36 matchs pour ton effectif, 6 place(s) vide(s) ; joueurs dispo par jour : 3-5-3-9-7-3-6
 🧩 Combler les 1 place(s) vide(s) de la semaine suivante est possible : Day 3 : K.Huerter → B.Scheierman, D.Avdija → V.Wembanyama ; Day 1 : A.Thompson → J.Fears ; Day 3 : C.Spencer → D.Jenkins. Semaine suivante -72 pts, au total -71 pts par rapport au plan conseillé (cette semaine + suivante pondérée).
 🛡️ Effet adversaire (points fantasy concédés par poste, déjà dans les prévisions) — face aux arrières, les plus perméables : MIA +12 %, NOP +6 %, LAL +6 % ; les plus dures : BOS -10 %, NYK -8 %, DET -7 % | face aux intérieurs, les plus perméables : CHI +9 %, MIL +7 %, ATL +7 % ; les plus dures : SAS -10 %, MIA -8 %, CHA -7 %
-📉 Vont perdre des minutes (retour d'un coéquipier blessé) : K.Williams (OKC) -37 % dès le 02/01 (retour : C.Holmgren, J.Williams) ; N.Essengue (CHI) -36 % dès le 26/12 (retour : C.Wilson, J.Smith) ; B.Hyland (MIN) -31 % dès le 28/12 (retour : A.Edwards, D.DiVincenzo, T.Shannon Jr.) ; C.Martin (DAL) -29 % dès le 26/12 (retour : D.Lively II, P.Washington) ; T.da Silva (ORL) -21 % dès le 29/12 (retour : F.Wagner, J.Isaac, P.Banchero) ; B.Burries (MIL) -20 % dès le 27/12 (retour : C.LeVert, T.Herro) ; J.Fears (NOP) -20 % dès le 28/12 (retour : B.Mathurin) ; P.Achiuwa (SAC) -19 % dès le 27/12 (retour : K.Murray)
-📈 Profitent d'une blessure (minutes libérées) : A.Bona (PHI) +60 % sur 3 j. (absent : J.Embiid, L.James) ; S.Cissoko (POR) +58 % sur 5 j. (absent : D.Lillard, J.Morant, S.Sharpe, V.Krejci) ; T.McConnell (IND) +55 % sur 6 j. (absent : B.Sheppard, T.Haliburton) ; J.Alvarado (NYK) +52 % sur 1 j. (absent : J.Clarkson, L.Shamet, M.McBride) ; D.Wade (PHI) +46 % sur 3 j. (absent : J.Embiid, L.James) ; Jal.Pickett (LAC) +46 % sur 4 j. (absent : B.Beal, K.Wagler) ; I.Collier (UTA) +45 % sur 3 j. (absent : D.Peterson, J.Green) ; J.Howard (DAL) +44 % sur 1 j. (absent : K.Irving)
+📉 Vont perdre des minutes (retour d'un coéquipier blessé) : K.Williams (OKC) -37 % dès le 02/01 (retour : C.Holmgren, J.Williams) ; N.Essengue (CHI) -36 % dès le 26/12 (retour : C.Wilson, J.Smith) ; B.Hyland (MIN) -31 % dès le 28/12 (retour : A.Edwards, D.DiVincenzo, T.Shannon Jr.) ; C.Martin (DAL) -29 % dès le 29/12 (retour : D.Lively II, P.Washington) ; T.da Silva (ORL) -21 % dès le 29/12 (retour : F.Wagner, J.Isaac, P.Banchero) ; B.Burries (MIL) -20 % dès le 27/12 (retour : C.LeVert, T.Herro) ; J.Fears (NOP) -20 % dès le 28/12 (retour : B.Mathurin) ; P.Achiuwa (SAC) -19 % dès le 27/12 (retour : K.Murray)
+📈 Profitent d'une blessure (minutes libérées) : M.Sasser (DAL) +60 % sur 1 j. (absent : J.Howard, K.Irving) ; A.Bona (PHI) +60 % sur 3 j. (absent : J.Embiid, L.James) ; S.Cissoko (POR) +58 % sur 5 j. (absent : D.Lillard, J.Morant, S.Sharpe, V.Krejci) ; T.McConnell (IND) +55 % sur 6 j. (absent : B.Sheppard, T.Haliburton) ; J.Alvarado (NYK) +52 % sur 1 j. (absent : J.Clarkson, L.Shamet, M.McBride) ; D.Wade (PHI) +46 % sur 3 j. (absent : J.Embiid, L.James) ; Jal.Pickett (LAC) +46 % sur 4 j. (absent : B.Beal, K.Wagler) ; I.Collier (UTA) +45 % sur 3 j. (absent : D.Peterson, J.Green)
 ⚠ ALERTES
   - K.Oubre Jr. (IND) : Illness expected back 2026-12-23 | ESPN (Day-To-Day) : Oubre (illness) is questionable for Wednesday's game against the Suns. (chance de jouer 85 %)
 
@@ -41,7 +40,7 @@ Optimisation (jusqu'à deux minutes)…
 ▶ TES JOUEURS, DU MOINS UTILE AU PLUS UTILE (points attendus ; semaine suivante pondérée × 0.8)
   D.Avdija (POR)               14.8 M$ | 50.6 pts/match, fiabilité 0.93 | cette semaine 3 m.  143 pts | suivante 2 m.   96 pts | 14.9 pts/M$
   K.Huerter (DET)               7.9 M$ | 26.3 pts/match, fiabilité 0.96 | cette semaine 3 m.   84 pts | suivante 3 m.   72 pts | 17.9 pts/M$
-  C.Flagg (DAL)                15.0 M$ | 67.5 pts/match, fiabilité 0.96 | cette semaine 2 m.  125 pts | suivante 3 m.  182 pts | 18.0 pts/M$
+  C.Flagg (DAL)                15.0 M$ | 67.5 pts/match, fiabilité 0.96 | cette semaine 2 m.  125 pts | suivante 3 m.  182 pts | 18.1 pts/M$
   K.Oubre Jr. (IND)             7.9 M$ | 26.6 pts/match, fiabilité 0.92 | cette semaine 3 m.   80 pts | suivante 3 m.   80 pts | 18.3 pts/M$
   C.Murray-Boyles (TOR)         8.9 M$ | 42.1 pts/match, fiabilité 0.79 | cette semaine 2 m.   78 pts | suivante 4 m.  125 pts | 19.9 pts/M$
   J.McDaniels (MIN)            10.8 M$ | 39.9 pts/match, fiabilité 0.96 | cette semaine 3 m.  118 pts | suivante 4 m.  157 pts | 22.5 pts/M$
@@ -53,7 +52,7 @@ Optimisation (jusqu'à deux minutes)…
 ▶ PLAN JOUR PAR JOUR (cette Gameweek)
   Day 3  deadline jeu. 24/12 00h30 : C.Flagg (B2B), A.Thompson (B2B), Y.Lendeborg (B2B), D.Acuff Jr., V.Wembanyama (C)  [~344 pts] ← après K.Huerter→B.Scheierman, D.Avdija→V.Wembanyama
   Day 4  deadline ven. 25/12 17h30 : B.Scheierman, Y.Lendeborg, J.McDaniels, V.Wembanyama  (1 place(s) vide(s))  [~176 pts]
-  Day 5  deadline sam. 26/12 18h30 : C.Flagg, A.Thompson, K.Oubre Jr., C.Spencer, C.Murray-Boyles  [~219 pts]
+  Day 5  deadline sam. 26/12 18h30 : C.Flagg, A.Thompson, K.Oubre Jr., C.Spencer, C.Murray-Boyles  [~220 pts]
   Day 6  deadline dim. 27/12 21h00 : A.Thompson (B2B), Y.Lendeborg, J.McDaniels, D.Acuff Jr., V.Wembanyama  [~247 pts]
 
 ▶ SEMAINE SUIVANTE, JOUR PAR JOUR (indicatif, avec les transferts prévus) : 1 place(s) vide(s) au total
@@ -65,9 +64,9 @@ Optimisation (jusqu'à deux minutes)…
   Day 6  deadline sam. 02/01 18h30 : C.Flagg (B2B), Y.Lendeborg, K.Oubre Jr., J.McDaniels, D.Acuff Jr.  [~216 pts]
   Day 7  deadline dim. 03/01 22h30 : A.Thompson, C.Spencer, J.McDaniels (B2B), D.Acuff Jr. (B2B), V.Wembanyama  [~228 pts]
 
-Projection Gameweek (jours restants) : ~987 pts  |  sans transfert : ~849 pts
+Projection Gameweek (jours restants) : ~987 pts  |  sans transfert : ~850 pts
 Sources : joueurs = en ligne, calendrier (fantasy) = en ligne, calendrier (NBA) = non utilisé, mon équipe = my-team (connecté, à jour en direct)
 
 Rapport enregistré : /home/runner/work/assistant-nba-fantasy/assistant-nba-fantasy/rapport.html
 ----------------------------------------
-Terminé le 23/12/2026 à 22:00:50 (code de sortie : 0)
+Terminé le 23/12/2026 à 23:43:53 (code de sortie : 0)
