@@ -5896,7 +5896,7 @@
 "presence": 0.72,
 "age": 24,
 "min_proj": 15.4,
-"rang_poste": 6,
+"rang_poste": 5,
 "poste_espn": "SG",
 "devant": [
 "Norman Powell",
@@ -6959,10 +6959,11 @@
 "fppg": 10.44,
 "fiabilite": 0.92,
 "source": "selon le prix",
-"rang_poste": 2,
+"rang_poste": 3,
 "poste_espn": "SF",
 "devant": [
-"Jonathan Kuminga"
+"Jonathan Kuminga",
+"Donte DiVincenzo"
 ],
 "presaison_matchs": 6,
 "presaison_min": 19.2
@@ -7048,7 +7049,7 @@
 "presence": 0.87,
 "age": 25,
 "min_proj": 35.8,
-"rang_poste": 8,
+"rang_poste": 9,
 "poste_espn": "SG",
 "devant": [
 "Ayo Dosunmu",
@@ -7096,7 +7097,7 @@
 "presence": 0.85,
 "age": 25,
 "min_proj": 13.1,
-"rang_poste": 4,
+"rang_poste": 5,
 "poste_espn": "SG",
 "devant": [
 "Ayo Dosunmu",
@@ -7146,12 +7147,10 @@
 "presence": 0.99,
 "age": 29,
 "min_proj": 24.1,
-"rang_poste": 7,
-"poste_espn": "PG",
+"rang_poste": 2,
+"poste_espn": "SF",
 "devant": [
-"LaMelo Ball",
-"Terrence Shannon Jr.",
-"Bones Hyland"
+"Jonathan Kuminga"
 ]
 },
 "347": {
@@ -7210,7 +7209,7 @@
 "presence": 0.85,
 "age": 21,
 "min_proj": 22.8,
-"rang_poste": 5,
+"rang_poste": 6,
 "poste_espn": "SG",
 "devant": [
 "Ayo Dosunmu",
@@ -7229,7 +7228,7 @@
 "malus_b2b": 1.022,
 "age": 20,
 "b2b_n": 0,
-"rang_poste": 6,
+"rang_poste": 7,
 "poste_espn": "PG",
 "devant": [
 "LaMelo Ball",
@@ -8782,7 +8781,16 @@
 "equipe": "ORL",
 "fppg": 12.08,
 "fiabilite": 0.92,
-"source": "selon le prix"
+"source": "selon le prix",
+"rang_poste": 6,
+"poste_espn": "PG",
+"devant": [
+"Jalen Suggs",
+"Jevon Carter",
+"Kevin Porter Jr."
+],
+"presaison_matchs": 4,
+"presaison_min": 16.0
 },
 "425": {
 "nom": "N.Penda",
@@ -11062,7 +11070,14 @@
 "age": 23,
 "b2b_n": 0,
 "presaison_matchs": 2,
-"presaison_min": 13.0
+"presaison_min": 13.0,
+"rang_poste": 4,
+"poste_espn": "PG",
+"devant": [
+"Keyonte George",
+"Cam Thomas",
+"Isaiah Collier"
+]
 },
 "536": {
 "nom": "A.Martin",
@@ -11974,6 +11989,6 @@
 "_source": "saison régulière 2025-26 (ESPN), mis à jour le 20/10/2026"
 },
 "roles": {
-"_source": "ESPN (hiérarchie + présaison), mis à jour le 24/12/2026"
+"_source": "ESPN (hiérarchie + présaison), mis à jour le 25/12/2026"
 }
 }
