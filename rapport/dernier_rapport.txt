@@ -1,8 +1,8 @@
-Calcul lancé le 25/12/2026 à 10:23:47
+Calcul lancé le 25/12/2026 à 15:04:57
 ----------------------------------------
 Récupération des données…
 Optimisation (jusqu'à deux minutes)…
-  (force des conseils : 1 s)
+  (force des conseils : 2 s)
 
 === Gameweek 10 — prochaine deadline : Gameweek 10 - Day 4 le ven. 25/12 17h30 (heure de Paris) ===
 Équipe lue depuis : my-team (connecté, à jour en direct) | Banque : 0.1 M$ | Transferts gratuits restants : 0 | Capitaine dispo : oui
@@ -11,7 +11,7 @@ Optimisation (jusqu'à deux minutes)…
   - Active le capitaine ce soir sur V.Wembanyama
 
 ⭐ All-Star (si c'est bien « budget illimité pour un Gameday, puis retour à ton équipe ») : gain par soir GW10 Day 4 (10 équipes) +28 | GW10 Day 5 (16 équipes) +26 | GW10 Day 6 (24 équipes) +23. Meilleur soir : GW10 Day 4, 264 pts attendus au lieu de 236, avec V.Wembanyama, G.Antetokounmpo, J.Tatum, S.Gilgeous-Alexander, T.Maxey.
-🏆 Ligue First Team : 50e sur 649 (-2 depuis le 23/12), 9 pts du rang juste devant, 1078 pts du 1er · devant toi, 30 sur 47 ont déjà joué la wildcard de la période en cours (45 en ont joué au moins une depuis le début) et 32 leur All-Star · tes joueurs chez les 49 équipes devant toi : Y.Lendeborg 47, D.Acuff Jr. 43, C.Flagg 43, V.Wembanyama 36, C.Spencer 31, A.Thompson 15, C.Murray-Boyles 6, K.Oubre Jr. 1, J.McDaniels 1, B.Scheierman 1
+🏆 Ligue First Team : 50e sur 649, 9 pts du rang juste devant, 1078 pts du 1er · devant toi, 32 sur 49 ont déjà joué la wildcard de la période en cours (47 en ont joué au moins une depuis le début) et 34 leur All-Star · tes joueurs chez les 49 équipes devant toi : Y.Lendeborg 47, D.Acuff Jr. 43, C.Flagg 43, V.Wembanyama 36, C.Spencer 31, A.Thompson 15, C.Murray-Boyles 6, K.Oubre Jr. 1, J.McDaniels 1, B.Scheierman 1
 📅 Jours creux du plan conseillé — semaine suivante : Day 1 1 vide(s), Day 3 1 vide(s) | semaine d'après (Gameweek 12, sans transfert) : 36 matchs pour ton effectif, 4 place(s) vide(s) ; joueurs dispo par jour : 3-5-3-9-5-5-6
 🧩 Combler les 2 place(s) vide(s) de la semaine suivante est possible : Day 1 : A.Thompson → J.Fears ; Day 3 : C.Spencer → D.Jenkins. Semaine suivante -44 pts, au total -82 pts par rapport au plan conseillé (cette semaine + suivante pondérée).
 🛡️ Effet adversaire (points fantasy concédés par poste, déjà dans les prévisions) — face aux arrières, les plus perméables : MIA +12 %, NOP +6 %, LAL +6 % ; les plus dures : BOS -11 %, NYK -8 %, DET -7 % | face aux intérieurs, les plus perméables : CHI +9 %, MIL +7 %, ATL +5 % ; les plus dures : SAS -10 %, MIA -8 %, CHA -7 %
@@ -59,4 +59,4 @@ Sources : joueurs = en ligne, calendrier (fantasy) = en ligne, calendrier (NBA) 
 
 Rapport enregistré : /home/runner/work/assistant-nba-fantasy/assistant-nba-fantasy/rapport.html
 ----------------------------------------
-Terminé le 25/12/2026 à 10:24:09 (code de sortie : 0)
+Terminé le 25/12/2026 à 15:05:14 (code de sortie : 0)
