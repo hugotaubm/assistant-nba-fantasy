@@ -1,8 +1,8 @@
-Calcul lancé le 25/12/2026 à 15:04:57
+Calcul lancé le 25/12/2026 à 15:30:59
 ----------------------------------------
 Récupération des données…
 Optimisation (jusqu'à deux minutes)…
-  (force des conseils : 2 s)
+  (force des conseils : 1 s)
 
 === Gameweek 10 — prochaine deadline : Gameweek 10 - Day 4 le ven. 25/12 17h30 (heure de Paris) ===
 Équipe lue depuis : my-team (connecté, à jour en direct) | Banque : 0.1 M$ | Transferts gratuits restants : 0 | Capitaine dispo : oui
@@ -59,4 +59,4 @@ Sources : joueurs = en ligne, calendrier (fantasy) = en ligne, calendrier (NBA) 
 
 Rapport enregistré : /home/runner/work/assistant-nba-fantasy/assistant-nba-fantasy/rapport.html
 ----------------------------------------
-Terminé le 25/12/2026 à 15:05:14 (code de sortie : 0)
+Terminé le 25/12/2026 à 15:31:11 (code de sortie : 0)
