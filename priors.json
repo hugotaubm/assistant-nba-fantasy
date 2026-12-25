@@ -2944,12 +2944,12 @@
 "b2b_presence": 1.0,
 "presence": 0.87,
 "age": 25,
-"rang_poste": 5,
+"rang_poste": 4,
 "poste_espn": "SG",
 "devant": [
 "Christian Braun",
 "Julian Strawther",
-"DeMar DeRozan"
+"Cameron Johnson"
 ]
 },
 "144": {
@@ -2968,9 +2968,11 @@
 "presence": 0.97,
 "age": 37,
 "min_proj": 28.9,
-"rang_poste": 2,
-"poste_espn": "SF",
+"rang_poste": 5,
+"poste_espn": "SG",
 "devant": [
+"Christian Braun",
+"Julian Strawther",
 "Cameron Johnson"
 ],
 "presaison_matchs": 4,
@@ -3031,8 +3033,8 @@
 "poste_espn": "SF",
 "devant": [
 "Cameron Johnson",
-"DeMar DeRozan",
-"Christian Braun"
+"Christian Braun",
+"Julian Strawther"
 ],
 "presaison_matchs": 5,
 "presaison_min": 16.6
@@ -3050,8 +3052,8 @@
 "poste_espn": "SF",
 "devant": [
 "Cameron Johnson",
-"DeMar DeRozan",
-"Christian Braun"
+"Christian Braun",
+"Julian Strawther"
 ],
 "presaison_matchs": 5,
 "presaison_min": 12.8
@@ -3112,8 +3114,8 @@
 "poste_espn": "SF",
 "devant": [
 "Cameron Johnson",
-"DeMar DeRozan",
-"Christian Braun"
+"Christian Braun",
+"Julian Strawther"
 ]
 },
 "152": {
@@ -6749,12 +6751,12 @@
 "presence": 0.88,
 "age": 27,
 "min_proj": 22.3,
-"rang_poste": 6,
+"rang_poste": 7,
 "poste_espn": "SG",
 "devant": [
-"Tyler Herro",
-"AJ Green",
-"Kasparas Jakucionis"
+"Jayson Kent",
+"Scoot Henderson",
+"Sidy Cissoko"
 ],
 "presaison_matchs": 2,
 "presaison_min": 16.0
@@ -11989,6 +11991,6 @@
 "_source": "saison régulière 2025-26 (ESPN), mis à jour le 20/10/2026"
 },
 "roles": {
-"_source": "ESPN (hiérarchie + présaison), mis à jour le 25/12/2026"
+"_source": "ESPN (hiérarchie + présaison), mis à jour le 26/12/2026"
 }
 }
