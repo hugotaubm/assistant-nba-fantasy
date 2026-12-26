@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-26T15:07:29.782507+00:00",
+ "lu": "2026-12-26T16:49:18.645495+00:00",
  "joueurs": {
   "aaron wiggins": {
    "nom": "Aaron Wiggins",
@@ -57,12 +57,12 @@
   },
   "amari williams": {
    "nom": "Amari Williams",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Head Teeth",
    "retour_espn": "2026-12-28",
    "retour_commentaire": null,
    "commentaire": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports.",
-   "date": "2026-12-24"
+   "date": "2026-12-26"
   },
   "nolan traore": {
    "nom": "Nolan Traore",
@@ -228,12 +228,12 @@
   },
   "rui hachimura": {
    "nom": "Rui Hachimura",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Other Illness",
    "retour_espn": "2026-12-27",
    "retour_commentaire": null,
    "commentaire": "Hachimura (illness) has been ruled out for Friday's game against the Warriors.",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   "spencer jones": {
    "nom": "Spencer Jones",
@@ -327,12 +327,12 @@
   },
   "jabari smith": {
    "nom": "Jabari Smith Jr.",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Right Leg Ankle",
    "retour_espn": "2026-12-27",
    "retour_commentaire": null,
    "commentaire": "Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports.",
-   "date": "2026-12-22"
+   "date": "2026-12-26"
   },
   "tyrese haliburton": {
    "nom": "Tyrese Haliburton",
@@ -399,12 +399,12 @@
   },
   "luka doncic": {
    "nom": "Luka Doncic",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Right Leg Quadriceps",
    "retour_espn": "2026-12-27",
    "retour_commentaire": null,
    "commentaire": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.",
-   "date": "2026-12-25"
+   "date": "2026-12-26"
   },
   "quinten post": {
    "nom": "Quinten Post",
@@ -462,12 +462,12 @@
   },
   "nate ament": {
    "nom": "Nate Ament",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Torso Back",
    "retour_espn": "2026-12-27",
-   "retour_commentaire": "2027-01-01",
+   "retour_commentaire": "2027-01-03",
    "commentaire": "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports.",
-   "date": "2026-12-24"
+   "date": "2026-12-26"
   },
   "tyler herro": {
    "nom": "Tyler Herro",
@@ -802,6 +802,15 @@
    "commentaire": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",
    "date": "2026-08-24"
   },
+  "leaky black": {
+   "nom": "Leaky Black",
+   "statut": "Day-To-Day",
+   "blessure": "Left Leg Ankle",
+   "retour_espn": "2026-12-27",
+   "retour_commentaire": null,
+   "commentaire": "Black (ankle) is listed as out for Wednesday's game against Dallas.",
+   "date": "2026-12-26"
+  },
   "keegan murray": {
    "nom": "Keegan Murray",
    "statut": "Out",
@@ -810,15 +819,6 @@
    "retour_commentaire": "2026-12-31",
    "commentaire": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports.",
    "date": "2026-12-24"
-  },
-  "leaky black": {
-   "nom": "Leaky Black",
-   "statut": "Out",
-   "blessure": "Left Leg Ankle",
-   "retour_espn": "2026-12-27",
-   "retour_commentaire": null,
-   "commentaire": "Black (ankle) is listed as out for Wednesday's game against Dallas.",
-   "date": "2026-12-23"
   },
   "ben simmons": {
    "nom": "Ben Simmons",
