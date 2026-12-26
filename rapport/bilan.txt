@@ -1005,8 +1005,8 @@ CALIBRATION DU MODÈLE (points réels / points attendus, par rang)
   rang ?   :  970 joueurs-matchs | réel    3011 / attendu    3724 = 0.81 → facteur appliqué 0.827
 Erreur restante du modèle par tranche de prix (après la calibration par rang) :
   10-15 M$  : 2249 joueurs-matchs | réel   70848 / attendu   67223 = 1.05 → facteur appliqué 1.054
-  7-10 M$   : 3208 joueurs-matchs | réel   66370 / attendu   63170 = 1.05 → facteur appliqué 1.050
-  < 7 M$    : 6894 joueurs-matchs | réel   49363 / attendu   45923 = 1.07 → facteur appliqué 1.074
+  7-10 M$   : 3208 joueurs-matchs | réel   66370 / attendu   63175 = 1.05 → facteur appliqué 1.050
+  < 7 M$    : 6894 joueurs-matchs | réel   49363 / attendu   45924 = 1.07 → facteur appliqué 1.074
   ≥ 15 M$   :  709 joueurs-matchs | réel   32344 / attendu   30209 = 1.07 → facteur appliqué 1.070
 
 Vérification du barème (points du jeu vs formule des projections) :
