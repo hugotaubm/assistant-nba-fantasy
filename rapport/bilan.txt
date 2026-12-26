@@ -923,41 +923,56 @@ BILAN DES GAMEDAYS JOUÉS
   → Titulaires : 254.0 pts réels pour 256.2 projetés (-2.2) [projection du modèle].
   → Meilleur cinq possible après coup : 282.0 pts (hors capitaine), soit 28.0 pts laissés sur le banc.
 
+--- Gameweek 10 - Day 4 : moyenne des joueurs 135.8 | meilleur 360.0
+  Ton score : 228.0 | banc : 0.0 | rang : 2612 | transferts : 0 (coût 0)
+  TITULAIRE B.Scheierman (BOS)           15 min        réel  19.0 | projeté  23.4
+  TITULAIRE D.Acuff Jr. (SAC)            pas de match  réel   0.0 | projeté   0.0
+  TITULAIRE J.McDaniels (MIN)            36 min        réel  36.0 | projeté  34.6
+  TITULAIRE Y.Lendeborg (GSW)            35 min        réel  41.0 | projeté  40.0
+  TITULAIRE V.Wembanyama (SAS)           34 min        réel  66.0 | projeté  61.8 (CAPITAINE x2)
+  banc      A.Thompson (DET)             pas de match  réel   0.0 | projeté   0.0
+  banc      C.Murray-Boyles (TOR)        pas de match  réel   0.0 | projeté   0.0
+  banc      K.Oubre Jr. (IND)            pas de match  réel   0.0 | projeté   0.0
+  banc      C.Spencer (MEM)              pas de match  réel   0.0 | projeté   0.0
+  banc      C.Flagg (DAL)                pas de match  réel   0.0 | projeté   0.0
+  → Titulaires : 228.0 pts réels pour 221.6 projetés (+6.4) [projection du modèle].
+  → Meilleur cinq possible après coup : 162.0 pts (hors capitaine), soit 0.0 pts laissés sur le banc.
+
 ======================================================================
 QUALITÉ DES PROJECTIONS (toute la ligue, joueurs projetés ≥ 20 pts)
 ======================================================================
-Matchs joués : 5621 | biais moyen (réel − projeté) : -2.7 pts | erreur moyenne : 9.6 pts
+Matchs joués : 5682 | biais moyen (réel − projeté) : -2.7 pts | erreur moyenne : 9.6 pts
 Corrélation projeté/réel : 0.63
 Minutes moyennes : 26.5
 Par prix :
-  10-15 M$               2831 matchs | 0 min : 756 | biais  -2.3 | réel/projeté 0.94 | minutes 29.8
-  7-10 M$                3261 matchs | 0 min : 735 | biais  -2.6 | réel/projeté 0.90 | minutes 23.1
-  < 7 M$                 510 matchs | 0 min : 184 | biais  -5.5 | réel/projeté 0.75 | minutes 17.8
-  ≥ 15 M$                872 matchs | 0 min : 178 | biais  -2.4 | réel/projeté 0.95 | minutes 33.0
+  10-15 M$               2859 matchs | 0 min : 762 | biais  -2.4 | réel/projeté 0.93 | minutes 29.8
+  7-10 M$                3292 matchs | 0 min : 743 | biais  -2.6 | réel/projeté 0.90 | minutes 23.1
+  < 7 M$                 517 matchs | 0 min : 187 | biais  -5.6 | réel/projeté 0.75 | minutes 17.8
+  ≥ 15 M$                887 matchs | 0 min : 181 | biais  -2.4 | réel/projeté 0.95 | minutes 33.0
 Par rang dans la hiérarchie ESPN (1 = titulaire) :
-  rang 1                 4070 matchs | 0 min : 618 | biais  -1.1 | réel/projeté 0.97 | minutes 29.7
-  rang 2                 1980 matchs | 0 min : 388 | biais  -4.6 | réel/projeté 0.82 | minutes 21.2
-  rang 3                 276 matchs | 0 min : 90 | biais -11.3 | réel/projeté 0.54 | minutes 13.6
+  rang 1                 4115 matchs | 0 min : 622 | biais  -1.2 | réel/projeté 0.97 | minutes 29.8
+  rang 2                 1973 matchs | 0 min : 389 | biais  -4.5 | réel/projeté 0.82 | minutes 21.2
+  rang 3                 278 matchs | 0 min : 91 | biais -11.3 | réel/projeté 0.54 | minutes 13.6
   rang 4                  91 matchs | 0 min : 63 | biais -11.2 | réel/projeté 0.74 | minutes 25.0
-  rang 5                 300 matchs | 0 min : 141 | biais  -1.2 | réel/projeté 0.97 | minutes 29.0
-  rang 6                 272 matchs | 0 min : 174 | biais  -1.4 | réel/projeté 0.94 | minutes 23.0
-  rang 7                 179 matchs | 0 min : 160 | biais  -4.3 | réel/projeté 0.88 | minutes 20.7
-  rang 8                 119 matchs | 0 min : 103 | biais  -5.1 | réel/projeté 0.87 | minutes 28.5
-  rang 9                  63 matchs | 0 min : 47 | biais  -6.8 | réel/projeté 0.78 | minutes 19.2
-  rang inconnu           124 matchs | 0 min : 69 | biais -11.5 | réel/projeté 0.62 | minutes 20.4
-Projetés ≥ 20 pts mais 0 minute (absents / pas utilisés) : 1853 sur 7474
+  rang 5                 332 matchs | 0 min : 147 | biais  -2.9 | réel/projeté 0.92 | minutes 27.8
+  rang 6                 276 matchs | 0 min : 177 | biais  -1.5 | réel/projeté 0.94 | minutes 22.9
+  rang 7                 180 matchs | 0 min : 161 | biais  -4.3 | réel/projeté 0.88 | minutes 20.7
+  rang 8                 121 matchs | 0 min : 105 | biais  -5.1 | réel/projeté 0.87 | minutes 28.5
+  rang 9                  64 matchs | 0 min : 48 | biais  -6.8 | réel/projeté 0.78 | minutes 19.2
+  rang inconnu           125 matchs | 0 min : 70 | biais -11.5 | réel/projeté 0.62 | minutes 20.4
+Projetés ≥ 20 pts mais 0 minute (absents / pas utilisés) : 1873 sur 7555
   - L.Doncic (LAL) (event 9) : projeté 65.5, statut actuel i, news : Quadriceps expected back 2026-12-27
   - L.Doncic (LAL) (event 19) : projeté 65.5, statut actuel i, news : Quadriceps expected back 2026-12-27
   - L.Doncic (LAL) (event 49) : projeté 65.5, statut actuel i, news : Quadriceps expected back 2026-12-27
   - L.Doncic (LAL) (event 52) : projeté 65.5, statut actuel i, news : Quadriceps expected back 2026-12-27
   - L.Doncic (LAL) (event 57) : projeté 65.5, statut actuel i, news : Quadriceps expected back 2026-12-27
+  - L.Doncic (LAL) (event 62) : projeté 65.5, statut actuel i, news : Quadriceps expected back 2026-12-27
   - G.Antetokounmpo (MIA) (event 33) : projeté 60.2, statut actuel a, news : -
   - G.Antetokounmpo (MIA) (event 47) : projeté 60.2, statut actuel a, news : -
   - V.Wembanyama (SAS) (event 34) : projeté 58.9, statut actuel a, news : -
   - V.Wembanyama (SAS) (event 40) : projeté 58.9, statut actuel a, news : -
   - V.Wembanyama (SAS) (event 59) : projeté 58.9, statut actuel a, news : -
   - C.Cunningham (DET) (event 29) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-27
-  - C.Cunningham (DET) (event 35) : projeté 56.5, statut actuel i, news : Knee expected back 2026-12-27
 Plus grosses surestimations :
   - J.Johnson (ATL) (event 50) : projeté 53.4, réel 8.0 en 9 min
   - S.Curry (GSW) (event 22) : projeté 44.0, réel 3.0 en 5 min
@@ -984,19 +999,19 @@ Plus grosses sous-estimations :
 ======================================================================
 CALIBRATION DU MODÈLE (points réels / points attendus, par rang)
 ======================================================================
-  rang 1   : 3952 joueurs-matchs | réel  129474 / attendu  120608 = 1.07 → facteur appliqué 1.073
-  rang 2   : 3572 joueurs-matchs | réel   61572 / attendu   58584 = 1.05 → facteur appliqué 1.051
-  rang 3+  : 4427 joueurs-matchs | réel   22424 / attendu   18404 = 1.22 → facteur appliqué 1.150
-  rang ?   :  963 joueurs-matchs | réel    3011 / attendu    3709 = 0.81 → facteur appliqué 0.830
+  rang 1   : 4000 joueurs-matchs | réel  131042 / attendu  122053 = 1.07 → facteur appliqué 1.073
+  rang 2   : 3613 joueurs-matchs | réel   62227 / attendu   59122 = 1.05 → facteur appliqué 1.052
+  rang 3+  : 4477 joueurs-matchs | réel   22645 / attendu   18572 = 1.22 → facteur appliqué 1.150
+  rang ?   :  970 joueurs-matchs | réel    3011 / attendu    3724 = 0.81 → facteur appliqué 0.827
 Erreur restante du modèle par tranche de prix (après la calibration par rang) :
-  10-15 M$  : 2227 joueurs-matchs | réel   70203 / attendu   66576 = 1.05 → facteur appliqué 1.054
-  7-10 M$   : 3178 joueurs-matchs | réel   65809 / attendu   62667 = 1.05 → facteur appliqué 1.050
-  < 7 M$    : 6812 joueurs-matchs | réel   48745 / attendu   45374 = 1.07 → facteur appliqué 1.074
-  ≥ 15 M$   :  697 joueurs-matchs | réel   31724 / attendu   29730 = 1.07 → facteur appliqué 1.066
+  10-15 M$  : 2249 joueurs-matchs | réel   70848 / attendu   67223 = 1.05 → facteur appliqué 1.054
+  7-10 M$   : 3208 joueurs-matchs | réel   66370 / attendu   63170 = 1.05 → facteur appliqué 1.050
+  < 7 M$    : 6894 joueurs-matchs | réel   49363 / attendu   45923 = 1.07 → facteur appliqué 1.074
+  ≥ 15 M$   :  709 joueurs-matchs | réel   32344 / attendu   30209 = 1.07 → facteur appliqué 1.070
 
 Vérification du barème (points du jeu vs formule des projections) :
   Statistiques fournies par le jeu : ['assists', 'blocks', 'can_auto_sub_in', 'can_auto_sub_out', 'in_dreamteam', 'minutes', 'played', 'points_scored', 'rebounds', 'steals', 'total_points']
-  Écart moyen jeu − formule : +0.41 pts (sur 9826 matchs) ; écart absolu moyen 0.90
+  Écart moyen jeu − formule : +0.41 pts (sur 9939 matchs) ; écart absolu moyen 0.90
   Rapport points du jeu / formule (médiane) : 10.12
 
 ======================================================================
@@ -1006,7 +1021,7 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       J.Johnson (ATL) : Ankle expected back 2026-12-29
       C.McCollum (ATL) : Calf expected back 2026-12-29
       A.Williams (BOS) : Teeth expected back 2026-12-28
-      M.Diabate (CHA) : Concussion expected back 2026-12-26
+      M.Diabate (CHA) : Concussion expected back 2026-12-27
   statut u | chances ce Gameday None | prochain None : 47 joueurs
       T.DeVries (BOS) : -
       M.Uzan (BOS) : -
@@ -1027,38 +1042,38 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut d | chances ce Gameday 100 | prochain 75 : 5 joueurs
-      C.White (CHA) : Groin expected back 2026-12-26
+  statut i | chances ce Gameday 25 | prochain 75 : 3 joueurs
+      J.Duren (DET) : Hamstring expected back 2026-12-27
+      I.Jackson (LAC) : Illness expected back 2026-12-27
+      Q.Post (MEM) : Ankle expected back 2026-12-27
+  statut d | chances ce Gameday 100 | prochain 75 : 3 joueurs
+      J.Nurkic (UTA) : Foot expected back 2026-12-26
+      L.Markkanen (UTA) : Calf expected back 2026-12-26
+      K.George (WAS) : Groin expected back 2026-12-26
+  statut i | chances ce Gameday 75 | prochain 25 : 2 joueurs
+      C.White (CHA) : Groin expected back 2026-12-27
+      J.Kuminga (MIN) : Foot expected back 2026-12-27
+  statut d | chances ce Gameday 75 | prochain 75 : 2 joueurs
       G.Allen (CHA) : Knee expected back 2026-12-26
-      D.Garland (LAC) : Ankle expected back 2026-12-26
-      J.Kuminga (MIN) : Foot expected back 2026-12-25
-  statut i | chances ce Gameday 75 | prochain 25 : 5 joueurs
-      N.Marshall (DAL) : Shoulder expected back 2026-12-26
-      T.Biberovic (DAL) : Heel expected back 2026-12-26
-      N.Ament (MIL) : Back expected back 2026-12-27
-      J.Poeltl (TOR) : Oblique expected back 2026-12-26
-  statut i | chances ce Gameday 100 | prochain 25 : 4 joueurs
-      T.Lawal (DAL) : Ankle expected back 2026-12-26
-      S.Jones (DEN) : Thumb expected back 2026-12-27
-      D.DeRozan (DEN) : Personal expected back 2027-01-02
-      L.Doncic (LAL) : Quadriceps expected back 2026-12-27
-  statut d | chances ce Gameday 75 | prochain 75 : 3 joueurs
-      S.Curry (GSW) : Elbow expected back 2026-12-25
-      D.Green (GSW) : Abdomen expected back 2026-12-25
       M.Brown (SAS) : Lower Leg expected back 2026-12-27
-  statut i | chances ce Gameday 25 | prochain 0 : 1 joueurs
-      A.Edwards (MIN) : Knee expected back 2027-01-18
-  statut d | chances ce Gameday 0 | prochain 75 : 1 joueurs
-      D.DiVincenzo (MIN) : Achilles expected back 2026-12-25
+  statut i | chances ce Gameday 100 | prochain 25 : 2 joueurs
+      R.Hachimura (DEN) : Illness expected back 2026-12-27
+      J.Clark (MIN) : Hamstring expected back 2026-12-27
+  statut i | chances ce Gameday 75 | prochain 75 : 1 joueurs
+      D.Garland (LAC) : Ankle expected back 2026-12-27
+  statut d | chances ce Gameday 25 | prochain 75 : 1 joueurs
+      B.Mathurin (NOP) : Foot expected back 2026-12-26
+  statut i | chances ce Gameday 0 | prochain 25 : 1 joueurs
+      T.Vukcevic (WAS) : Hip expected back 2026-12-27
 
 ======================================================================
 LIGUE FIRST TEAM
 ======================================================================
-  Rang : 50 / 649 (-2 depuis la dernière journée) | total 10401 pts | dernière journée 254 pts
-  Écart avec le 1er : 1078 pts
-  Écart avec le rang juste devant (49e) : 9 pts
-  Avance sur le rang juste derrière (51e) : 16 pts
-  Joueurs les plus présents chez les 49 équipes devant toi (Gameday 61) : Y.Lendeborg (GSW) 47, D.Acuff Jr. (SAC) 43, C.Flagg (DAL) 43, V.Wembanyama (SAS) 36, C.Spencer (MEM) 31, D.Mitchell (MIA) 31, D.Avdija (POR) 26, A.Mara (OKC) 23, S.Cissoko (POR) 17, D.Jenkins (DET) 15, A.Thompson (DET) 15, K.George (WAS) 15, B.Hyland (MIN) 12, C.Bassey (GSW) 8, J.Walter (TOR) 8
-  All-Star : déjà joué par 34 des 49 équipes devant toi (69 %) ; par Gameday : event 2 : 3, event 3 : 2, event 5 : 1, event 8 : 1, event 13 : 3, event 14 : 1, event 15 : 1, event 21 : 1, event 23 : 2, event 25 : 1, event 28 : 1, event 35 : 3, event 38 : 4, event 44 : 3, event 46 : 3, event 47 : 1, event 48 : 2, event 53 : 1
-  Wildcard : déjà joué par 47 des 49 équipes devant toi (96 %) ; par Gameday : event 13 : 3, event 16 : 1, event 20 : 1, event 21 : 1, event 22 : 1, event 23 : 4, event 24 : 1, event 27 : 1, event 30 : 1, event 35 : 1, event 40 : 7, event 42 : 2, event 43 : 4, event 45 : 2, event 46 : 1, event 47 : 3, event 50 : 1, event 52 : 3, event 53 : 3, event 55 : 1, event 56 : 1, event 57 : 4
-  wildcard_fenetre : déjà joué par 32 des 49 équipes devant toi (65 %) ; par Gameday : 
+  Rang : 42 / 649 (+8 depuis la dernière journée) | total 10629 pts | dernière journée 228 pts
+  Écart avec le 1er : 1034 pts
+  Écart avec le rang juste devant (41e) : 4 pts
+  Avance sur le rang juste derrière (44e) : 1 pts
+  Joueurs les plus présents chez les 41 équipes devant toi (Gameday 62) : Y.Lendeborg (GSW) 36, V.Wembanyama (SAS) 33, C.Flagg (DAL) 32, D.Acuff Jr. (SAC) 32, D.Mitchell (MIA) 26, C.Spencer (MEM) 24, A.Mara (OKC) 22, D.Avdija (POR) 20, S.Cissoko (POR) 14, D.Jenkins (DET) 12, K.George (WAS) 9, G.Antetokounmpo (MIA) 7, J.Murray (DEN) 7, B.Hyland (MIN) 7, C.Bassey (GSW) 6
+  All-Star : déjà joué par 33 des 41 équipes devant toi (80 %) ; par Gameday : event 2 : 2, event 3 : 2, event 8 : 1, event 13 : 3, event 14 : 1, event 15 : 1, event 21 : 1, event 23 : 2, event 25 : 1, event 28 : 1, event 35 : 2, event 38 : 4, event 44 : 2, event 46 : 3, event 47 : 1, event 48 : 1, event 53 : 1, event 62 : 4
+  Wildcard : déjà joué par 40 des 41 équipes devant toi (98 %) ; par Gameday : event 13 : 3, event 16 : 1, event 20 : 1, event 21 : 1, event 22 : 1, event 23 : 4, event 24 : 1, event 27 : 1, event 30 : 1, event 35 : 1, event 40 : 5, event 42 : 2, event 43 : 3, event 45 : 2, event 47 : 3, event 52 : 2, event 53 : 2, event 55 : 1, event 56 : 1, event 57 : 4
+  wildcard_fenetre : déjà joué par 25 des 41 équipes devant toi (61 %) ; par Gameday : 
