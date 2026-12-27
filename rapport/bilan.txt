@@ -984,9 +984,9 @@ Projetés ≥ 20 pts mais 0 minute (absents / pas utilisés) : 1910 sur 7691
   - L.Doncic (LAL) (event 62) : projeté 65.5, statut actuel i, news : Quadriceps expected back 2026-12-27
   - G.Antetokounmpo (MIA) (event 33) : projeté 60.2, statut actuel a, news : -
   - G.Antetokounmpo (MIA) (event 47) : projeté 60.2, statut actuel a, news : -
-  - V.Wembanyama (SAS) (event 34) : projeté 58.9, statut actuel d, news : Ankle expected back 2026-12-27
-  - V.Wembanyama (SAS) (event 40) : projeté 58.9, statut actuel d, news : Ankle expected back 2026-12-27
-  - V.Wembanyama (SAS) (event 59) : projeté 58.9, statut actuel d, news : Ankle expected back 2026-12-27
+  - V.Wembanyama (SAS) (event 34) : projeté 58.9, statut actuel i, news : Ankle expected back 2026-12-29
+  - V.Wembanyama (SAS) (event 40) : projeté 58.9, statut actuel i, news : Ankle expected back 2026-12-29
+  - V.Wembanyama (SAS) (event 59) : projeté 58.9, statut actuel i, news : Ankle expected back 2026-12-29
   - C.Cunningham (DET) (event 29) : projeté 56.5, statut actuel i, news : Knee expected back 2027-01-10
 Plus grosses surestimations :
   - J.Johnson (ATL) (event 50) : projeté 53.4, réel 8.0 en 9 min
@@ -1037,17 +1037,17 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
-  statut i | chances ce Gameday 25 | prochain 25 : 39 joueurs
+  statut i | chances ce Gameday 25 | prochain 25 : 37 joueurs
       J.Johnson (ATL) : Ankle expected back 2026-12-29
       C.McCollum (ATL) : Calf expected back 2026-12-29
       A.Williams (BOS) : Teeth expected back 2026-12-28
-      M.Diabate (CHA) : Concussion expected back 2026-12-27
+      M.Diabate (CHA) : Concussion expected back 2026-12-29
   statut u | chances ce Gameday 0 | prochain 0 : 30 joueurs
       A.Newell (ATL) : Toe expected back 2027-03-17
       K.Gilbert (ATL) : Knee expected back 2027-01-01
       H.Veesaar (ATL) : Knee expected back 2027-07-01
       N.Traore (BKN) : Hamstring expected back 2027-01-27
-  statut i | chances ce Gameday 0 | prochain 0 : 27 joueurs
+  statut i | chances ce Gameday 0 | prochain 0 : 26 joueurs
       M.Gueye (ATL) : Foot expected back 2027-01-07
       A.Wiggins (ATL) : Achilles expected back 2027-01-10
       N.Tomlin (CLE) : Back expected back 2027-01-06
@@ -1057,31 +1057,36 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
+  statut i | chances ce Gameday 100 | prochain 25 : 9 joueurs
+      N.Reid (CHA) : Knee expected back 2026-12-29
+      J.Collins (DET) : Ankle expected back 2026-12-30
+      K.Kuzma (MIL) : Abdomen expected back 2026-12-29
+      O.Dieng (MIL) : Finger expected back 2026-12-29
   statut i | chances ce Gameday 25 | prochain 75 : 7 joueurs
       S.Jones (DEN) : Thumb expected back 2026-12-28
       T.Brazile (DEN) : Thumb expected back 2026-12-28
       D.Melton (GSW) : Knee expected back 2026-12-28
       B.Hyland (MIN) : Ankle expected back 2026-12-28
-  statut i | chances ce Gameday 75 | prochain 75 : 6 joueurs
-      G.Allen (CHA) : Knee expected back 2026-12-27
-      J.Duren (DET) : Hamstring expected back 2026-12-27
-      D.Garland (LAC) : Ankle expected back 2026-12-27
-      I.Jackson (LAC) : Illness expected back 2026-12-27
-  statut i | chances ce Gameday 100 | prochain 25 : 5 joueurs
-      K.Kuzma (MIL) : Abdomen expected back 2026-12-29
-      O.Dieng (MIL) : Finger expected back 2026-12-29
-      A.Caruso (OKC) : Ankle expected back 2026-12-29
-      I.Hartenstein (OKC) : Back expected back 2026-12-29
-  statut i | chances ce Gameday 100 | prochain 75 : 3 joueurs
-      J.Collins (DET) : Ankle expected back 2026-12-27
-      D.DiVincenzo (MIN) : Achilles expected back 2026-12-28
-      K.Porter Jr. (ORL) : Hip expected back 2026-12-27
-  statut d | chances ce Gameday 100 | prochain 75 : 3 joueurs
+  statut d | chances ce Gameday 100 | prochain 75 : 4 joueurs
       S.Curry (GSW) : Elbow expected back 2026-12-27
       C.Carr (LAL) : Hip expected back 2026-12-27
-      V.Wembanyama (SAS) : Ankle expected back 2026-12-27
-  statut i | chances ce Gameday 75 | prochain 25 : 1 joueurs
+      J.McLaughlin (SAS) : Illness expected back 2026-12-27
+      W.Riley (WAS) : Head expected back 2026-12-27
+  statut i | chances ce Gameday 75 | prochain 25 : 3 joueurs
+      J.Duren (DET) : Hamstring expected back 2026-12-30
       J.Richardson (ORL) : Concussion expected back 2026-12-29
+      J.Nurkic (UTA) : Foot expected back 2026-12-30
+  statut i | chances ce Gameday 75 | prochain 75 : 3 joueurs
+      D.Garland (LAC) : Ankle expected back 2026-12-27
+      I.Jackson (LAC) : Illness expected back 2026-12-27
+      Q.Post (MEM) : Ankle expected back 2026-12-27
+  statut i | chances ce Gameday 100 | prochain 75 : 2 joueurs
+      D.DiVincenzo (MIN) : Achilles expected back 2026-12-28
+      K.Porter Jr. (ORL) : Hip expected back 2026-12-27
+  statut d | chances ce Gameday None | prochain 75 : 1 joueurs
+      T.Smith (DET) : Knee expected back 2026-12-27
+  statut i | chances ce Gameday 0 | prochain 25 : 1 joueurs
+      T.Prince (DET) : Knee expected back 2027-01-05
   statut d | chances ce Gameday 75 | prochain 75 : 1 joueurs
       M.Brown (SAS) : Lower Leg expected back 2026-12-27
   statut i | chances ce Gameday 25 | prochain 0 : 1 joueurs
