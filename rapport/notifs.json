@@ -352,8 +352,11 @@
   "a": "2026-12-26T15:07:16.113009+00:00"
  },
  "64": {
-  "resume": "✅ A.Thompson (B2B), Y.Lendeborg, C.Spencer (B2B), J.McDaniels, D.Acuff Jr.\n🔁 Aucun transfert\n⭐ Capitaine : non\n⚠️ V.Wembanyama : Ankle expected back 2026-12-29 | ESPN (Out) : Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports. (0 % de chances de jouer ce soir)\n⚠️ J.McDaniels joue ce soir mais est sur ton banc (conseillé titulaire)\n⚠️ Ordre du banc : mets K.Oubre Jr. en 1er remplaçant (C.Murray-Boyles ne joue pas ce soir) pour le remplacement automatique",
-  "resume_envoye": "V.Wembanyama : Ankle expected back 2026-12-29 | ESPN (Out) : Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports. (0 % de chances de jouer ce soir)\nJ.McDaniels joue ce soir mais est sur ton banc (conseillé titulaire)\nOrdre du banc : mets K.Oubre Jr. en 1er remplaçant (C.Murray-Boyles ne joue pas ce soir) pour le remplacement automatique\n✅ A.Thompson (B2B), Y.Lendeborg, C.Spencer (B2B), J.McDaniels, D.Acuff Jr.\n🔁 Aucun transfert\n⭐ Capitaine : non\n⚠️ V.Wembanyama : Ankle expected back 2026-12-29 | ESPN (Out) : Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports. (0 % de chances de jouer ce soir)\n⚠️ J.McDaniels joue ce soir mais est sur ton banc (conseillé titulaire)\n⚠️ Ordre du banc : mets K.Oubre Jr. en 1er remplaçant (C.Murray-Boyles ne joue pas ce soir) pour le remplacement automatique",
-  "a": "2026-12-27T17:31:28.968507+00:00"
+  "resume": "✅ A.Thompson (B2B), Y.Lendeborg, C.Spencer (B2B), J.McDaniels, D.Acuff Jr.\n🔁 Aucun transfert\n⭐ Capitaine : non\n⚠️ Ordre du banc : mets K.Oubre Jr. en 1er remplaçant (V.Wembanyama ne joue pas ce soir) pour le remplacement automatique",
+  "resume_envoye": "✅ A.Thompson (B2B), Y.Lendeborg, C.Spencer (B2B), J.McDaniels, D.Acuff Jr.\n🔁 Aucun transfert\n⭐ Capitaine : non\n⚠️ Ordre du banc : mets K.Oubre Jr. en 1er remplaçant (V.Wembanyama ne joue pas ce soir) pour le remplacement automatique",
+  "a": "2026-12-27T17:31:28.968507+00:00",
+  "c": [
+   "Ordre du banc : mets K.Oubre Jr. en 1er remplaçant (V.Wembanyama ne joue pas ce soir) pour le remplacement automatique"
+  ]
  }
 }

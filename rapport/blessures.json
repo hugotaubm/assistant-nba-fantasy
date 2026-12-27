@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-27T19:03:45.476021+00:00",
+ "lu": "2026-12-27T19:14:32.465868+00:00",
  "joueurs": {
   "corey kispert": {
    "nom": "Corey Kispert",
@@ -154,6 +154,15 @@
    "commentaire": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
    "date": "2026-12-14"
   },
+  "dereck lively": {
+   "nom": "Dereck Lively II",
+   "statut": "Out",
+   "blessure": "Right Leg Foot",
+   "retour_espn": "2026-12-29",
+   "retour_commentaire": null,
+   "commentaire": "Lively (foot) was assigned to the G League's Texas Legends on Sunday.",
+   "date": "2026-12-27"
+  },
   "tobi lawal": {
    "nom": "Tobi Lawal",
    "statut": "Day-To-Day",
@@ -180,15 +189,6 @@
    "retour_commentaire": null,
    "commentaire": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
    "date": "2026-12-23"
-  },
-  "dereck lively": {
-   "nom": "Dereck Lively II",
-   "statut": "Out",
-   "blessure": "Right Leg Foot",
-   "retour_espn": "2026-12-29",
-   "retour_commentaire": null,
-   "commentaire": "Lively (foot) has been cleared for full-contact practices and scrimmages.",
-   "date": "2026-12-21"
   },
   "p j washington": {
    "nom": "P.J. Washington",
@@ -324,15 +324,6 @@
    "retour_commentaire": null,
    "commentaire": "Porzingis announced on his social media that he's stepping away from basketball.",
    "date": "2026-11-06"
-  },
-  "jabari smith": {
-   "nom": "Jabari Smith Jr.",
-   "statut": "Day-To-Day",
-   "blessure": "",
-   "retour_espn": null,
-   "retour_commentaire": null,
-   "commentaire": "Smith (ankle) is listed as probable for Sunday's game against the Thunder.",
-   "date": "2026-12-26"
   },
   "tyrese haliburton": {
    "nom": "Tyrese Haliburton",

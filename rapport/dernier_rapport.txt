@@ -1,18 +1,15 @@
-Calcul lancé le 27/12/2026 à 20:03:43
+Calcul lancé le 27/12/2026 à 20:14:30
 ----------------------------------------
 Récupération des données…
 Optimisation (jusqu'à deux minutes)…
-  (force des conseils : 2 s)
+  (force des conseils : 1 s)
 
 === Gameweek 10 — prochaine deadline : Gameweek 10 - Day 6 le dim. 27/12 21h00 (heure de Paris) ===
 Équipe lue depuis : my-team (connecté, à jour en direct) | Banque : 0.1 M$ | Transferts gratuits restants : 0 | Capitaine dispo : non
 
 ⚠ À CORRIGER SUR LE SITE AVANT LA DEADLINE
-  - V.Wembanyama : Ankle expected back 2026-12-29 | ESPN (Out) : Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports. (0 % de chances de jouer ce soir)
-  - J.McDaniels joue ce soir mais est sur ton banc (conseillé titulaire)
-  - Ordre du banc : mets K.Oubre Jr. en 1er remplaçant (C.Murray-Boyles ne joue pas ce soir) pour le remplacement automatique
+  - Ordre du banc : mets K.Oubre Jr. en 1er remplaçant (V.Wembanyama ne joue pas ce soir) pour le remplacement automatique
 
-Changements depuis le calcul de 18h31 : titulaires modifiés. Raison probable : V.Wembanyama : Ankle expected back 2026-12-29.
 ⭐ All-Star (si c'est bien « budget illimité pour un Gameday, puis retour à ton équipe ») : gain par soir GW10 Day 6 (24 équipes) +29. Meilleur soir : GW10 Day 6, 243 pts attendus au lieu de 214, avec D.Acuff Jr., C.Coward, K.Towns, D.Mitchell, G.Antetokounmpo.
 🏆 Ligue First Team : 42e sur 649, 16 pts du rang juste devant, 1067 pts du 1er · devant toi, 25 sur 41 ont déjà joué la wildcard de la période en cours (40 en ont joué au moins une depuis le début) et 34 leur All-Star · tes joueurs chez les 41 équipes devant toi : Y.Lendeborg 39, D.Acuff Jr. 36, C.Flagg 36, V.Wembanyama 31, C.Spencer 28, A.Thompson 10, C.Murray-Boyles 6, J.McDaniels 1, B.Scheierman 1, K.Oubre Jr. 0
 📅 Jours creux du plan conseillé — semaine suivante : Day 1 1 vide(s) | semaine d'après (Gameweek 12, sans transfert) : 36 matchs pour ton effectif, 6 place(s) vide(s) ; joueurs dispo par jour : 3-5-3-9-7-3-6
@@ -63,4 +60,4 @@ Sources : joueurs = en ligne, calendrier (fantasy) = en ligne, calendrier (NBA) 
 
 Rapport enregistré : /home/runner/work/assistant-nba-fantasy/assistant-nba-fantasy/rapport.html
 ----------------------------------------
-Terminé le 27/12/2026 à 20:03:55 (code de sortie : 0)
+Terminé le 27/12/2026 à 20:14:42 (code de sortie : 0)
