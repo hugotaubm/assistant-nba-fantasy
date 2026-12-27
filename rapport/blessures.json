@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-27T11:06:33.715209+00:00",
+ "lu": "2026-12-27T17:31:33.822525+00:00",
  "joueurs": {
   "aaron wiggins": {
    "nom": "Aaron Wiggins",
@@ -73,6 +73,15 @@
    "commentaire": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
    "date": "2026-11-23"
   },
+  "coby white": {
+   "nom": "Coby White",
+   "statut": "Out",
+   "blessure": "Left Groin Groin",
+   "retour_espn": "2026-12-29",
+   "retour_commentaire": null,
+   "commentaire": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
+   "date": "2026-12-27"
+  },
   "moussa diabate": {
    "nom": "Moussa Diabate",
    "statut": "Day-To-Day",
@@ -89,15 +98,6 @@
    "retour_espn": "2026-12-27",
    "retour_commentaire": null,
    "commentaire": "Allen (knee) has been ruled out for Saturday's game at Atlanta.",
-   "date": "2026-12-26"
-  },
-  "coby white": {
-   "nom": "Coby White",
-   "statut": "Day-To-Day",
-   "blessure": "Left Groin Groin",
-   "retour_espn": "2026-12-29",
-   "retour_commentaire": null,
-   "commentaire": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
    "date": "2026-12-26"
   },
   "kon knueppel": {
@@ -190,6 +190,15 @@
    "commentaire": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
    "date": "2026-12-16"
   },
+  "spencer jones": {
+   "nom": "Spencer Jones",
+   "statut": "Out",
+   "blessure": "Left Arm Thumb",
+   "retour_espn": "2026-12-28",
+   "retour_commentaire": null,
+   "commentaire": "Jones (thumb) has been ruled out for Sunday's game against Indiana.",
+   "date": "2026-12-27"
+  },
   "trevon brazile": {
    "nom": "Trevon Brazile",
    "statut": "Out",
@@ -207,15 +216,6 @@
    "retour_commentaire": null,
    "commentaire": "Hachimura (illness) is listed as doubtful for Sunday's game against the Pacers.",
    "date": "2026-12-27"
-  },
-  "spencer jones": {
-   "nom": "Spencer Jones",
-   "statut": "Out",
-   "blessure": "Left Arm Thumb",
-   "retour_espn": "2026-12-27",
-   "retour_commentaire": null,
-   "commentaire": "Jones (thumb) has been ruled out for Friday's game against Golden State.",
-   "date": "2026-12-25"
   },
   "demar derozan": {
    "nom": "DeMar DeRozan",
@@ -460,15 +460,6 @@
    "commentaire": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic.",
    "date": "2026-12-26"
   },
-  "caris levert": {
-   "nom": "Caris LeVert",
-   "statut": "Out",
-   "blessure": "Left Leg Knee",
-   "retour_espn": "2026-12-27",
-   "retour_commentaire": null,
-   "commentaire": "LeVert (knee) is probable for Sunday's game against Orlando.",
-   "date": "2026-12-26"
-  },
   "ousmane dieng": {
    "nom": "Ousmane Dieng",
    "statut": "Out",
@@ -476,15 +467,6 @@
    "retour_espn": "2026-12-29",
    "retour_commentaire": null,
    "commentaire": "Dieng (finger) won't play in Sunday's game against the Magic.",
-   "date": "2026-12-26"
-  },
-  "kel el ware": {
-   "nom": "Kel'el Ware",
-   "statut": "Day-To-Day",
-   "blessure": "Left Leg Hamstring",
-   "retour_espn": "2026-12-27",
-   "retour_commentaire": null,
-   "commentaire": "Ware (hamstring) is listed as questionable for Sunday's game against the Magic.",
    "date": "2026-12-26"
   },
   "jaime jaquez": {
@@ -678,20 +660,20 @@
   },
   "jase richardson": {
    "nom": "Jase Richardson",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Head Concussion",
-   "retour_espn": "2026-12-27",
+   "retour_espn": "2026-12-29",
    "retour_commentaire": null,
-   "commentaire": "Richardson (concussion) has been ruled out for Saturday's game against Toronto.",
+   "commentaire": "Richardson (concussion) has been ruled out for Sunday's game against the Bucks.",
    "date": "2026-12-27"
   },
   "kevin porter": {
    "nom": "Kevin Porter Jr.",
    "statut": "Day-To-Day",
-   "blessure": "Right Torso Hip",
+   "blessure": "Left Torso Hip",
    "retour_espn": "2026-12-27",
    "retour_commentaire": null,
-   "commentaire": "Porter (hip) won't return to Saturday's game against Toronto.",
+   "commentaire": "Porter (hip) is listed as questionable for Sunday's game against the Bucks.",
    "date": "2026-12-27"
   },
   "franz wagner": {
@@ -930,12 +912,12 @@
   },
   "jusuf nurkic": {
    "nom": "Jusuf Nurkic",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Right Leg Foot",
    "retour_espn": "2026-12-27",
    "retour_commentaire": null,
    "commentaire": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers.",
-   "date": "2026-12-26"
+   "date": "2026-12-27"
   },
   "josh green": {
    "nom": "Josh Green",
