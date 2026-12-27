@@ -6813,7 +6813,16 @@
 "equipe": "MIL",
 "fppg": 10.44,
 "fiabilite": 0.92,
-"source": "selon le prix"
+"source": "selon le prix",
+"rang_poste": 5,
+"poste_espn": "PG",
+"devant": [
+"Ryan Rollins",
+"Brayden Burries",
+"Caris LeVert"
+],
+"presaison_matchs": 3,
+"presaison_min": 15.7
 },
 "330": {
 "nom": "N.Ament",
@@ -11991,6 +12000,6 @@
 "_source": "saison régulière 2025-26 (ESPN), mis à jour le 20/10/2026"
 },
 "roles": {
-"_source": "ESPN (hiérarchie + présaison), mis à jour le 27/12/2026"
+"_source": "ESPN (hiérarchie + présaison), mis à jour le 28/12/2026"
 }
 }
