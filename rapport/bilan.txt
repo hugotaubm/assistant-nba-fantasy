@@ -980,14 +980,14 @@ Par prix :
   < 7 M$                 541 matchs | 0 min : 201 | biais  -5.6 | réel/projeté 0.75 | minutes 17.8
   ≥ 15 M$                920 matchs | 0 min : 195 | biais  -2.3 | réel/projeté 0.96 | minutes 33.1
 Par rang dans la hiérarchie ESPN (1 = titulaire) :
-  rang 1                 4296 matchs | 0 min : 658 | biais  -1.1 | réel/projeté 0.97 | minutes 29.8
-  rang 2                 2059 matchs | 0 min : 399 | biais  -4.5 | réel/projeté 0.82 | minutes 21.3
-  rang 3                 292 matchs | 0 min : 96 | biais -11.2 | réel/projeté 0.55 | minutes 13.7
-  rang 4                  96 matchs | 0 min : 68 | biais -11.2 | réel/projeté 0.74 | minutes 25.0
-  rang 5                 348 matchs | 0 min : 161 | biais  -3.0 | réel/projeté 0.92 | minutes 27.6
-  rang 6                 287 matchs | 0 min : 188 | biais  -1.5 | réel/projeté 0.94 | minutes 22.9
+  rang 1                 4294 matchs | 0 min : 656 | biais  -1.1 | réel/projeté 0.97 | minutes 29.7
+  rang 2                 1964 matchs | 0 min : 374 | biais  -4.8 | réel/projeté 0.81 | minutes 21.3
+  rang 3                 192 matchs | 0 min : 50 | biais  -8.3 | réel/projeté 0.66 | minutes 15.4
+  rang 4                 289 matchs | 0 min : 153 | biais  -9.2 | réel/projeté 0.65 | minutes 16.2
+  rang 5                 350 matchs | 0 min : 154 | biais  -4.2 | réel/projeté 0.88 | minutes 26.1
+  rang 6                 320 matchs | 0 min : 204 | biais  +0.2 | réel/projeté 1.01 | minutes 26.5
   rang 7                 189 matchs | 0 min : 170 | biais  -4.3 | réel/projeté 0.88 | minutes 20.7
-  rang 8                 126 matchs | 0 min : 109 | biais  -5.7 | réel/projeté 0.85 | minutes 28.1
+  rang 8                  95 matchs | 0 min : 88 | biais -10.3 | réel/projeté 0.73 | minutes 26.6
   rang 9                  67 matchs | 0 min : 51 | biais  -6.8 | réel/projeté 0.78 | minutes 19.2
   rang inconnu           132 matchs | 0 min : 73 | biais -10.6 | réel/projeté 0.65 | minutes 20.8
 Projetés ≥ 20 pts mais 0 minute (absents / pas utilisés) : 1973 sur 7892
@@ -1052,19 +1052,19 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
-  statut i | chances ce Gameday 25 | prochain 25 : 44 joueurs
-      J.Johnson (ATL) : Ankle expected back 2026-12-29
+  statut i | chances ce Gameday 25 | prochain 25 : 42 joueurs
       C.Kispert (ATL) : Personal expected back 2026-12-29
       C.McCollum (ATL) : Calf expected back 2026-12-29
       M.Diabate (CHA) : Concussion expected back 2026-12-29
+      K.Knueppel (CHA) : Hamstring expected back 2026-12-31
   statut u | chances ce Gameday 0 | prochain 0 : 29 joueurs
       A.Newell (ATL) : Toe expected back 2027-03-17
       K.Gilbert (ATL) : Knee expected back 2027-01-01
       H.Veesaar (ATL) : Knee expected back 2027-07-01
       N.Traore (BKN) : Hamstring expected back 2027-01-27
-  statut i | chances ce Gameday 0 | prochain 0 : 25 joueurs
-      M.Gueye (ATL) : Foot expected back 2027-01-07
-      A.Wiggins (ATL) : Achilles expected back 2027-01-10
+  statut i | chances ce Gameday 0 | prochain 0 : 24 joueurs
+      M.Gueye (ATL) : Foot expected back 2027-01-11
+      A.Wiggins (ATL) : Achilles expected back 2027-01-07
       N.Tomlin (CLE) : Back expected back 2027-01-06
       C.Cunningham (DET) : Knee expected back 2027-01-10
   statut u | chances ce Gameday 100 | prochain 100 : 15 joueurs
@@ -1073,35 +1073,40 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
   statut i | chances ce Gameday 75 | prochain 25 : 14 joueurs
-      S.Jones (DEN) : Thumb expected back 2026-12-31
+      S.Jones (DEN) : Thumb expected back 2027-01-05
       T.Brazile (DEN) : Thumb expected back 2027-01-05
       T.Smith (DET) : Knee expected back 2026-12-30
       S.Curry (GSW) : Knee expected back 2026-12-30
-  statut i | chances ce Gameday 100 | prochain 25 : 8 joueurs
+  statut i | chances ce Gameday 100 | prochain 25 : 5 joueurs
       D.Green (GSW) : Rest expected back 2026-12-30
       A.Horford (GSW) : Rest expected back 2026-12-30
-      A.Nesmith (IND) : Ankle expected back 2026-12-29
       P.Siakam (IND) : Personal expected back 2026-12-29
-  statut d | chances ce Gameday 100 | prochain 75 : 3 joueurs
+      B.Miller (LAC) : Foot expected back 2026-12-29
+  statut d | chances ce Gameday 100 | prochain 75 : 4 joueurs
       N.Claxton (CHI) : Foot expected back 2026-12-29
+      J.Walker (IND) : Illness expected back 2026-12-29
       T.Nickel (NYK) : Hamstring expected back 2026-12-29
       N.Bittle (TOR) : Lower Leg expected back 2026-12-28
-  statut i | chances ce Gameday 0 | prochain 25 : 3 joueurs
+  statut i | chances ce Gameday 0 | prochain 25 : 4 joueurs
       K.Porzingis (GSW) : Illness expected back 2027-01-06
       B.Sheppard (IND) : Knee expected back 2027-01-04
       T.Jerome (MEM) : Hamstring expected back 2027-01-05
+      J.Isaac (ORL) : Knee expected back 2027-01-05
+  statut i | chances ce Gameday 25 | prochain 0 : 2 joueurs
+      J.Johnson (ATL) : Ankle expected back 2027-01-07
+      J.Kuminga (MIN) : Shoulder expected back 2027-01-27
   statut d | chances ce Gameday None | prochain 75 : 2 joueurs
       D.Clingan (POR) : Ankle expected back 2026-12-29
       J.Okogie (UTA) : Back expected back 2026-12-30
   statut d | chances ce Gameday 75 | prochain 75 : 2 joueurs
       M.Brown (SAS) : Lower Leg expected back 2026-12-29
       W.Riley (WAS) : Head expected back 2026-12-30
+  statut u | chances ce Gameday 25 | prochain 25 : 1 joueurs
+      D.DeRozan (DEN) : Personal expected back 2027-01-02
   statut i | chances ce Gameday 25 | prochain 75 : 1 joueurs
       R.Hachimura (DEN) : Illness expected back 2026-12-28
   statut i | chances ce Gameday None | prochain 25 : 1 joueurs
       K.Murray (MEM) : Back expected back 2026-12-29
-  statut i | chances ce Gameday 25 | prochain 0 : 1 joueurs
-      J.Kuminga (MIN) : Shoulder expected back 2027-01-27
 
 ======================================================================
 LIGUE FIRST TEAM
@@ -1110,7 +1115,7 @@ LIGUE FIRST TEAM
   Écart avec le 1er : 1067 pts
   Écart avec le rang juste devant (38e) : 7 pts
   Avance sur le rang juste derrière (40e) : 4 pts
-  Joueurs les plus présents chez les 36 équipes devant toi (Gameday 64) : Y.Lendeborg (GSW) 34, C.Flagg (DAL) 32, D.Acuff Jr. (SAC) 31, C.Spencer (MEM) 26, V.Wembanyama (SAS) 26, A.Mara (OKC) 22, D.Mitchell (MIA) 22, D.Avdija (POR) 19, D.Jenkins (DET) 13, S.Cissoko (POR) 10, A.Thompson (DET) 9, K.George (WAS) 8, J.Walter (TOR) 7, B.Hyland (MIN) 6, J.Strawther (DEN) 6
-  All-Star : déjà joué par 30 des 36 équipes devant toi (83 %) ; par Gameday : event 2 : 2, event 3 : 2, event 8 : 1, event 13 : 3, event 15 : 1, event 21 : 1, event 23 : 2, event 25 : 1, event 28 : 1, event 35 : 1, event 38 : 4, event 44 : 2, event 46 : 2, event 48 : 1, event 53 : 1, event 62 : 5
-  Wildcard : déjà joué par 36 des 36 équipes devant toi (100 %) ; par Gameday : event 13 : 3, event 20 : 2, event 21 : 1, event 22 : 1, event 23 : 3, event 27 : 1, event 30 : 1, event 40 : 5, event 42 : 2, event 43 : 3, event 45 : 2, event 47 : 3, event 52 : 2, event 53 : 1, event 55 : 1, event 56 : 1, event 57 : 3, event 64 : 1
-  wildcard_fenetre : déjà joué par 24 des 36 équipes devant toi (67 %) ; par Gameday : 
+  Joueurs les plus présents chez les 38 équipes devant toi (Gameday 64) : Y.Lendeborg (GSW) 36, D.Acuff Jr. (SAC) 33, C.Flagg (DAL) 33, V.Wembanyama (SAS) 28, C.Spencer (MEM) 27, A.Mara (OKC) 23, D.Mitchell (MIA) 22, D.Avdija (POR) 19, D.Jenkins (DET) 13, S.Cissoko (POR) 11, A.Thompson (DET) 10, K.George (WAS) 8, J.Walter (TOR) 7, B.Hyland (MIN) 6, J.Strawther (DEN) 6
+  All-Star : déjà joué par 32 des 38 équipes devant toi (84 %) ; par Gameday : event 2 : 2, event 3 : 2, event 8 : 1, event 13 : 3, event 15 : 1, event 21 : 1, event 23 : 2, event 25 : 1, event 28 : 1, event 35 : 2, event 38 : 4, event 44 : 2, event 46 : 2, event 47 : 1, event 48 : 1, event 53 : 1, event 62 : 5
+  Wildcard : déjà joué par 37 des 38 équipes devant toi (97 %) ; par Gameday : event 13 : 3, event 20 : 2, event 21 : 1, event 22 : 1, event 23 : 3, event 24 : 1, event 27 : 1, event 30 : 1, event 40 : 5, event 42 : 2, event 43 : 3, event 45 : 2, event 47 : 3, event 52 : 2, event 53 : 1, event 55 : 1, event 56 : 1, event 57 : 3, event 64 : 1
+  wildcard_fenetre : déjà joué par 24 des 38 équipes devant toi (63 %) ; par Gameday : 
