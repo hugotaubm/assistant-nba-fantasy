@@ -12,6 +12,10 @@ a.PROCHAIN[0] = jours[0]["id"]
 gw_suiv = dict(gw_suiv, events=[e for e in boot["events"] if gw_suiv["start_event"] <= e["id"] <= gw_suiv["stop_event"]])
 gw3 = next((p for p in boot["phases"] if p["name"].lower().startswith("gameweek") and p["start_event"] == gw_suiv["stop_event"] + 1), None)
 a.SEMAINE3[0] = [e for e in boot["events"] if gw3 and gw3["start_event"] <= e["id"] <= gw3["stop_event"]]
+# PRESENTS=Nom1,Nom2 : joueurs comptés rétablis (plus de décote blessure sur l'horizon)
+_pres = [x.strip() for x in os.environ.get("PRESENTS", "").split(",") if x.strip()]
+if _pres:
+    cfg0 = dict(cfg0, presents_prochain=list(cfg0.get("presents_prochain", [])) + _pres, absents_prochain_event=jours[0]["id"])
 joue, matchs = a.construire_calendrier(boot, fixtures, sched)
 a.JOUE[0] = joue
 a.MALUS_B2B[0] = cfg0["malus_back_to_back"]
