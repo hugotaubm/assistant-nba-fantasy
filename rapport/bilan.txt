@@ -1052,7 +1052,7 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
       P.Connaughton (CHA) : -
-  statut i | chances ce Gameday 25 | prochain 25 : 46 joueurs
+  statut i | chances ce Gameday 25 | prochain 25 : 44 joueurs
       J.Johnson (ATL) : Ankle expected back 2026-12-29
       C.Kispert (ATL) : Personal expected back 2026-12-29
       C.McCollum (ATL) : Calf expected back 2026-12-29
@@ -1062,7 +1062,7 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       K.Gilbert (ATL) : Knee expected back 2027-01-01
       H.Veesaar (ATL) : Knee expected back 2027-07-01
       N.Traore (BKN) : Hamstring expected back 2027-01-27
-  statut i | chances ce Gameday 0 | prochain 0 : 28 joueurs
+  statut i | chances ce Gameday 0 | prochain 0 : 25 joueurs
       M.Gueye (ATL) : Foot expected back 2027-01-07
       A.Wiggins (ATL) : Achilles expected back 2027-01-10
       N.Tomlin (CLE) : Back expected back 2027-01-06
@@ -1072,21 +1072,24 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut i | chances ce Gameday 75 | prochain 25 : 8 joueurs
+  statut i | chances ce Gameday 75 | prochain 25 : 14 joueurs
+      S.Jones (DEN) : Thumb expected back 2026-12-31
+      T.Brazile (DEN) : Thumb expected back 2027-01-05
       T.Smith (DET) : Knee expected back 2026-12-30
       S.Curry (GSW) : Knee expected back 2026-12-30
-      D.Melton (GSW) : Knee expected back 2026-12-30
-      D.Garland (LAC) : Ankle expected back 2026-12-29
   statut i | chances ce Gameday 100 | prochain 25 : 8 joueurs
       D.Green (GSW) : Rest expected back 2026-12-30
       A.Horford (GSW) : Rest expected back 2026-12-30
       A.Nesmith (IND) : Ankle expected back 2026-12-29
       P.Siakam (IND) : Personal expected back 2026-12-29
-  statut i | chances ce Gameday 75 | prochain 75 : 7 joueurs
-      S.Jones (DEN) : Thumb expected back 2026-12-28
-      T.Brazile (DEN) : Thumb expected back 2026-12-28
-      B.Hyland (MIN) : Ankle expected back 2026-12-28
-      J.Clark (MIN) : Hamstring expected back 2026-12-28
+  statut d | chances ce Gameday 100 | prochain 75 : 3 joueurs
+      N.Claxton (CHI) : Foot expected back 2026-12-29
+      T.Nickel (NYK) : Hamstring expected back 2026-12-29
+      N.Bittle (TOR) : Lower Leg expected back 2026-12-28
+  statut i | chances ce Gameday 0 | prochain 25 : 3 joueurs
+      K.Porzingis (GSW) : Illness expected back 2027-01-06
+      B.Sheppard (IND) : Knee expected back 2027-01-04
+      T.Jerome (MEM) : Hamstring expected back 2027-01-05
   statut d | chances ce Gameday None | prochain 75 : 2 joueurs
       D.Clingan (POR) : Ankle expected back 2026-12-29
       J.Okogie (UTA) : Back expected back 2026-12-30
@@ -1097,8 +1100,8 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       R.Hachimura (DEN) : Illness expected back 2026-12-28
   statut i | chances ce Gameday None | prochain 25 : 1 joueurs
       K.Murray (MEM) : Back expected back 2026-12-29
-  statut d | chances ce Gameday 25 | prochain 75 : 1 joueurs
-      J.Kuminga (MIN) : Shoulder expected back 2026-12-28
+  statut i | chances ce Gameday 25 | prochain 0 : 1 joueurs
+      J.Kuminga (MIN) : Shoulder expected back 2027-01-27
 
 ======================================================================
 LIGUE FIRST TEAM
