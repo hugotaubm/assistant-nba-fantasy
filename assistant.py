@@ -34,10 +34,12 @@ except Exception:  # pragma: no cover
     PARIS = dt.timezone(dt.timedelta(hours=1))
 B2B = set()          # (équipe, event) = 2e match d'un back-to-back, rempli par construire_calendrier
 MALUS_B2B = [0.92]   # remplacé par config.json « malus_back_to_back »
+MATCHS_DECOTE = [2]  # nombre de matchs après un retour de blessure où la décote s'applique (config matchs_decote_retour)
 PROCHAIN = [None]    # id du prochain Gameday : ses chances de jouer viennent du rapport de blessures du jeu
 JOUE = [{}]          # calendrier (équipe -> events), pour les fonctions d'affichage
 CFG_CAL = [None]     # config, pour les matchs ajoutés à la main au calendrier
 SEMAINE3 = [[]]      # Gamedays de la semaine d'après la suivante (horizon long, sans transfert ; voir optimiser)
+DATE_EV = {}         # id event -> date du soir (pour compter les matchs depuis un retour de blessure)
 BOOST = {}           # (joueur, event) -> facteur : minutes libérées par un coéquipier blessé (voir opportunites)
 ADVERSAIRE = {}      # (équipe, event) -> équipe adverse
 DEFENSE = {}         # (équipe, poste) -> facteur : points fantasy concédés à ce poste (voir defenses)
@@ -70,6 +72,8 @@ def lire_config():
     cfg.setdefault("fiabilite_rang", {"3": 0.9, "4+": 0.75})   # 3e ou au-delà dans la hiérarchie de son poste
     cfg.setdefault("seuil_joker", 300)          # gain (pts, semaine + suivante pondérée) à partir duquel le joker vaut le coup (alerte)
     cfg.setdefault("idees", [])                 # tes idées à tester, ex. "D.Wolf>J.Hayes@6" (vendre>acheter@jour)
+    cfg.setdefault("matchs_decote_retour", 2)
+    MATCHS_DECOTE[0] = cfg["matchs_decote_retour"]
     cfg.setdefault("dispo_apres_retour", 0.85)  # blessé avec date de retour : chance de jouer une fois revenu (après le prochain Gameday)
     cfg.setdefault("transferts_payants", False)  # False : jamais plus de transferts que les gratuits (pas de -100)
     cfg.setdefault("joker_jours_testes", 8)
@@ -210,6 +214,7 @@ def construire_calendrier(boot, fixtures, sched):
     """Renvoie {id_equipe_fantasy: set(id_event)} et la liste des matchs."""
     events = sorted(boot["events"], key=lambda e: e["id"])
     deadlines = [(e["id"], z(e["deadline_time"])) for e in events]
+    DATE_EV.update({e["id"]: (z(e["deadline_time"]) - dt.timedelta(hours=4)).date() for e in events})
 
     def event_de(t):
         ev = None
@@ -633,6 +638,13 @@ def ev_jour(p, ev_id, joue, date_event):
     if p["retour"] and p["retour"] > date_event:
         return 0.0
     dispo = p["dispo_prochain"] if ev_id == PROCHAIN[0] and p.get("dispo_prochain") is not None else p["dispo"]
+    if 0 < dispo < 1 and DATE_EV:
+        # décote blessure (retour incertain, minutes limitées) : seulement sur les premiers matchs après le
+        # retour (ou à partir d'aujourd'hui sans date de retour), puis le joueur compte à 100 %
+        debut = p["retour"] or dt.date.today()
+        deja = sum(1 for e in joue.get(p["equipe_id"], ()) if e in DATE_EV and debut <= DATE_EV[e] < date_event)
+        if deja >= MATCHS_DECOTE[0]:
+            dispo = 1.0
     v = p["proj"] * dispo * p["fiabilite"] * BOOST.get((p["id"], ev_id), 1.0)
     adv = ADVERSAIRE.get((p["equipe_id"], ev_id))
     if adv is not None:
