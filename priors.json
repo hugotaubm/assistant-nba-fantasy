@@ -3192,7 +3192,7 @@
 "rang_poste": 2,
 "poste_espn": "C",
 "devant": [
-"John Collins"
+"Jalen Duren"
 ],
 "presaison_matchs": 4,
 "presaison_min": 18.5
@@ -3239,13 +3239,9 @@
 "presence": 0.91,
 "age": 22,
 "min_proj": 31.0,
-"rang_poste": 6,
+"rang_poste": 1,
 "poste_espn": "C",
-"devant": [
-"John Collins",
-"Paul Reed",
-"Tolu Smith"
-],
+"devant": [],
 "presaison_matchs": 2,
 "presaison_min": 17.5
 },
@@ -3329,7 +3325,7 @@
 "rang_poste": 3,
 "poste_espn": "C",
 "devant": [
-"John Collins",
+"Jalen Duren",
 "Paul Reed"
 ],
 "presaison_matchs": 4,
@@ -3396,9 +3392,13 @@
 "presence": 0.93,
 "age": 29,
 "min_proj": 30.6,
-"rang_poste": 1,
-"poste_espn": "C",
-"devant": [],
+"rang_poste": 5,
+"poste_espn": "PF",
+"devant": [
+"Ausar Thompson",
+"Ronald Holland II",
+"Javonte Green"
+],
 "presaison_matchs": 4,
 "presaison_min": 19.0
 },
@@ -3423,7 +3423,7 @@
 "devant": [
 "Ausar Thompson",
 "Ronald Holland II",
-"John Collins"
+"Javonte Green"
 ],
 "presaison_matchs": 3,
 "presaison_min": 9.3
@@ -3498,12 +3498,12 @@
 "malus_b2b": 0.955,
 "age": 26,
 "b2b_n": 0,
-"rang_poste": 5,
+"rang_poste": 4,
 "poste_espn": "PF",
 "devant": [
 "Ausar Thompson",
 "Ronald Holland II",
-"John Collins"
+"Javonte Green"
 ],
 "presaison_matchs": 4,
 "presaison_min": 9.0
@@ -3537,7 +3537,7 @@
 "rang_poste": 4,
 "poste_espn": "C",
 "devant": [
-"John Collins",
+"Jalen Duren",
 "Paul Reed",
 "Tolu Smith"
 ],
@@ -3567,12 +3567,12 @@
 "presence": 0.57,
 "age": 31,
 "min_proj": 27.7,
-"rang_poste": 5,
+"rang_poste": 8,
 "poste_espn": "C",
 "devant": [
-"Draymond Green",
-"Al Horford",
-"Charles Bassey"
+"Alex Sarr",
+"Deandre Ayton",
+"Draymond Green"
 ]
 },
 "175": {
@@ -3594,7 +3594,7 @@
 "rang_poste": 3,
 "poste_espn": "C",
 "devant": [
-"Draymond Green",
+"Anthony Davis",
 "Al Horford"
 ],
 "presaison_matchs": 6,
@@ -3660,7 +3660,7 @@
 "age": 36,
 "min_proj": 27.9,
 "rang_poste": 1,
-"poste_espn": "C",
+"poste_espn": "PF",
 "devant": [],
 "presaison_matchs": 4,
 "presaison_min": 19.0
@@ -3681,12 +3681,12 @@
 "presence": 0.97,
 "age": 24,
 "min_proj": 24.7,
-"rang_poste": 6,
-"poste_espn": "SG",
+"rang_poste": 9,
+"poste_espn": "SF",
 "devant": [
-"Brandin Podziemski",
-"De'Anthony Melton",
-"Gary Payton II"
+"AJ Dybantsa",
+"Bilal Coulibaly",
+"Will Riley"
 ]
 },
 "180": {
@@ -3847,7 +3847,7 @@
 "rang_poste": 2,
 "poste_espn": "C",
 "devant": [
-"Draymond Green"
+"Anthony Davis"
 ],
 "presaison_matchs": 3,
 "presaison_min": 17.3
@@ -3974,7 +3974,7 @@
 "rang_poste": 4,
 "poste_espn": "C",
 "devant": [
-"Draymond Green",
+"Anthony Davis",
 "Al Horford",
 "Charles Bassey"
 ],
@@ -5099,8 +5099,8 @@
 "rang_poste": 4,
 "poste_espn": "PF",
 "devant": [
-"Trey Lyles",
 "Jaden McDaniels",
+"Trey Lyles",
 "Terrence Shannon Jr."
 ]
 },
@@ -7092,7 +7092,7 @@
 "age": 26,
 "min_proj": 31.7,
 "rang_poste": 1,
-"poste_espn": "SF",
+"poste_espn": "PF",
 "devant": [],
 "presaison_matchs": 4,
 "presaison_min": 20.8
@@ -7113,11 +7113,9 @@
 "presence": 0.85,
 "age": 25,
 "min_proj": 13.1,
-"rang_poste": 2,
+"rang_poste": 1,
 "poste_espn": "SF",
-"devant": [
-"Jaden McDaniels"
-],
+"devant": [],
 "presaison_matchs": 6,
 "presaison_min": 14.5
 },
@@ -7137,11 +7135,10 @@
 "presence": 0.88,
 "age": 26,
 "min_proj": 20.7,
-"rang_poste": 3,
-"poste_espn": "PF",
+"rang_poste": 2,
+"poste_espn": "SF",
 "devant": [
-"Trey Lyles",
-"Jaden McDaniels"
+"Jaylen Clark"
 ],
 "presaison_matchs": 5,
 "presaison_min": 17.8
@@ -7224,11 +7221,10 @@
 "presence": 0.85,
 "age": 21,
 "min_proj": 22.8,
-"rang_poste": 5,
-"poste_espn": "PF",
+"rang_poste": 3,
+"poste_espn": "SF",
 "devant": [
-"Trey Lyles",
-"Jaden McDaniels",
+"Jaylen Clark",
 "Terrence Shannon Jr."
 ],
 "presaison_matchs": 6,
@@ -7243,12 +7239,12 @@
 "malus_b2b": 1.022,
 "age": 20,
 "b2b_n": 0,
-"rang_poste": 7,
-"poste_espn": "PG",
+"rang_poste": 6,
+"poste_espn": "SF",
 "devant": [
-"LaMelo Ball",
-"Bones Hyland",
-"Donte DiVincenzo"
+"Jaylen Clark",
+"Terrence Shannon Jr.",
+"Cody Williams"
 ],
 "presaison_matchs": 5,
 "presaison_min": 15.8
@@ -7272,8 +7268,8 @@
 "rang_poste": 6,
 "poste_espn": "PF",
 "devant": [
-"Trey Lyles",
 "Jaden McDaniels",
+"Trey Lyles",
 "Terrence Shannon Jr."
 ],
 "presaison_matchs": 3,
@@ -7292,9 +7288,11 @@
 "age": 30,
 "b2b_n": 0,
 "min_proj": 19.7,
-"rang_poste": 1,
+"rang_poste": 2,
 "poste_espn": "PF",
-"devant": [],
+"devant": [
+"Jaden McDaniels"
+],
 "presaison_matchs": 5,
 "presaison_min": 15.4
 },
@@ -9813,11 +9811,11 @@
 "presence": 0.6,
 "age": 24,
 "rang_poste": 6,
-"poste_espn": "SF",
+"poste_espn": "SG",
 "devant": [
-"Toumani Camara",
-"Gary Trent Jr.",
-"Jrue Holiday"
+"Damian Lillard",
+"Scoot Henderson",
+"Jayson Kent"
 ],
 "presaison_matchs": 1,
 "presaison_min": 12.0
@@ -9859,13 +9857,9 @@
 "age": 36,
 "b2b_n": 0,
 "min_proj": 31.4,
-"rang_poste": 5,
-"poste_espn": "PG",
-"devant": [
-"Ja Morant",
-"Jrue Holiday",
-"Scoot Henderson"
-],
+"rang_poste": 1,
+"poste_espn": "SG",
+"devant": [],
 "presaison_matchs": 3,
 "presaison_min": 22.7
 },
@@ -9958,7 +9952,7 @@
 "rang_poste": 2,
 "poste_espn": "SG",
 "devant": [
-"Jayson Kent"
+"Damian Lillard"
 ],
 "presaison_matchs": 4,
 "presaison_min": 17.5
@@ -10063,9 +10057,12 @@
 "fppg": 11.79,
 "fiabilite": 0.92,
 "source": "selon le prix",
-"rang_poste": 1,
+"rang_poste": 3,
 "poste_espn": "SG",
-"devant": [],
+"devant": [
+"Damian Lillard",
+"Scoot Henderson"
+],
 "presaison_matchs": 4,
 "presaison_min": 11.2
 },
@@ -10100,12 +10097,12 @@
 "malus_b2b": 0.955,
 "age": 25,
 "b2b_n": 0,
-"rang_poste": 8,
+"rang_poste": 6,
 "poste_espn": "SF",
 "devant": [
 "Toumani Camara",
 "Gary Trent Jr.",
-"Jrue Holiday"
+"Sidy Cissoko"
 ],
 "presaison_matchs": 3,
 "presaison_min": 11.3
@@ -11680,11 +11677,10 @@
 "presence": 0.89,
 "age": 28,
 "min_proj": 23.8,
-"rang_poste": 3,
+"rang_poste": 2,
 "poste_espn": "C",
 "devant": [
-"Alex Sarr",
-"Anthony Davis"
+"Alex Sarr"
 ],
 "presaison_matchs": 4,
 "presaison_min": 17.8
@@ -11706,7 +11702,7 @@
 "age": 33,
 "min_proj": 32.2,
 "rang_poste": 1,
-"poste_espn": "PF",
+"poste_espn": "C",
 "devant": [],
 "presaison_matchs": 3,
 "presaison_min": 22.0
@@ -11751,8 +11747,8 @@
 "poste_espn": "C",
 "devant": [
 "Alex Sarr",
-"Anthony Davis",
-"Deandre Ayton"
+"Deandre Ayton",
+"Draymond Green"
 ],
 "presaison_matchs": 1,
 "presaison_min": 4.0
@@ -11801,8 +11797,8 @@
 "poste_espn": "C",
 "devant": [
 "Alex Sarr",
-"Anthony Davis",
-"Deandre Ayton"
+"Deandre Ayton",
+"Draymond Green"
 ]
 },
 "569": {
@@ -11885,7 +11881,7 @@
 "rang_poste": 2,
 "poste_espn": "PF",
 "devant": [
-"Anthony Davis"
+"Draymond Green"
 ],
 "presaison_matchs": 4,
 "presaison_min": 15.2
@@ -11949,7 +11945,7 @@
 "rang_poste": 5,
 "poste_espn": "PF",
 "devant": [
-"Anthony Davis",
+"Draymond Green",
 "Will Riley",
 "AJ Dybantsa"
 ],
@@ -11969,8 +11965,8 @@
 "poste_espn": "C",
 "devant": [
 "Alex Sarr",
-"Anthony Davis",
-"Deandre Ayton"
+"Deandre Ayton",
+"Draymond Green"
 ],
 "presaison_matchs": 4,
 "presaison_min": 14.2
@@ -12011,6 +12007,6 @@
 "_source": "saison régulière 2025-26 (ESPN), mis à jour le 20/10/2026"
 },
 "roles": {
-"_source": "ESPN (hiérarchie + présaison), mis à jour le 29/12/2026"
+"_source": "ESPN (hiérarchie + présaison), mis à jour le 30/12/2026"
 }
 }
