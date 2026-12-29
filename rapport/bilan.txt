@@ -1049,9 +1049,9 @@ CALIBRATION DU MODÈLE (points réels / points attendus, par rang)
   rang 3+  : 4713 joueurs-matchs | réel   24064 / attendu   19416 = 1.24 → facteur appliqué 1.150
   rang ?   : 1014 joueurs-matchs | réel    3309 / attendu    3860 = 0.86 → facteur appliqué 0.871
 Erreur restante du modèle par tranche de prix (après la calibration par rang) :
-  10-15 M$  : 2362 joueurs-matchs | réel   74606 / attendu   70443 = 1.06 → facteur appliqué 1.059
-  7-10 M$   : 3384 joueurs-matchs | réel   70113 / attendu   66549 = 1.05 → facteur appliqué 1.053
-  < 7 M$    : 7263 joueurs-matchs | réel   52328 / attendu   48181 = 1.09 → facteur appliqué 1.085
+  10-15 M$  : 2362 joueurs-matchs | réel   74606 / attendu   70444 = 1.06 → facteur appliqué 1.059
+  7-10 M$   : 3384 joueurs-matchs | réel   70113 / attendu   66560 = 1.05 → facteur appliqué 1.053
+  < 7 M$    : 7263 joueurs-matchs | réel   52328 / attendu   48185 = 1.09 → facteur appliqué 1.085
   ≥ 15 M$   :  737 joueurs-matchs | réel   33599 / attendu   31267 = 1.07 → facteur appliqué 1.074
 
 Vérification du barème (points du jeu vs formule des projections) :
@@ -1062,12 +1062,12 @@ Vérification du barème (points du jeu vs formule des projections) :
 ======================================================================
 STATUTS DU JEU (joueurs non disponibles à 100 %)
 ======================================================================
-  statut i | chances ce Gameday 25 | prochain 25 : 61 joueurs
+  statut i | chances ce Gameday 25 | prochain 25 : 55 joueurs
       C.Kispert (ATL) : Personal expected back 2026-12-29
       C.McCollum (ATL) : Calf expected back 2026-12-29
       M.Diabate (CHA) : Concussion expected back 2026-12-29
-      K.Knueppel (CHA) : Hamstring expected back 2026-12-31
-  statut u | chances ce Gameday None | prochain None : 47 joueurs
+      N.Reid (CHA) : Knee expected back 2026-12-29
+  statut u | chances ce Gameday None | prochain None : 46 joueurs
       T.DeVries (BOS) : -
       M.Uzan (BOS) : -
       N.Pringle (BKN) : -
@@ -1092,15 +1092,27 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       J.Walker (IND) : Illness expected back 2026-12-29
       T.Nickel (NYK) : Hamstring expected back 2026-12-29
       D.Clingan (POR) : Ankle expected back 2026-12-29
-  statut d | chances ce Gameday 100 | prochain 75 : 2 joueurs
+  statut d | chances ce Gameday 100 | prochain 75 : 5 joueurs
+      Z.Collins (CHI) : Illness expected back 2026-12-29
       D.Jones Jr. (DEN) : Groin expected back 2026-12-31
+      J.Brown (PHI) : Hamstring expected back 2026-12-30
       J.Embiid (PHI) : Ankle expected back 2026-12-29
+  statut i | chances ce Gameday 25 | prochain 0 : 3 joueurs
+      K.Knueppel (CHA) : Hamstring expected back 2027-01-07
+      C.White (CHA) : Groin expected back 2027-01-07
+      K.Porzingis (GSW) : Illness expected back 2027-01-15
+  statut d | chances ce Gameday 25 | prochain 75 : 2 joueurs
+      D.Green (GSW) : Not Injury Related expected back 2026-12-30
+      D.Garland (LAC) : Ankle expected back 2026-12-29
+  statut i | chances ce Gameday 100 | prochain 25 : 2 joueurs
+      W.Richard (GSW) : Back expected back 2026-12-30
+      R.Rollins (MIL) : Back expected back 2026-12-31
+  statut u | chances ce Gameday None | prochain 0 : 1 joueurs
+      O.Robinson (CHI) : Shoulder expected back 2026-12-30
   statut u | chances ce Gameday 25 | prochain 25 : 1 joueurs
       D.DeRozan (DEN) : Personal expected back 2027-01-02
   statut i | chances ce Gameday 75 | prochain 25 : 1 joueurs
       R.Hachimura (DEN) : Illness expected back 2026-12-31
-  statut i | chances ce Gameday 100 | prochain 25 : 1 joueurs
-      W.Richard (GSW) : Back expected back 2026-12-30
   statut d | chances ce Gameday 0 | prochain 75 : 1 joueurs
       D.Lillard (POR) : Calf expected back 2026-12-29
 
