@@ -1062,11 +1062,11 @@ Vérification du barème (points du jeu vs formule des projections) :
 ======================================================================
 STATUTS DU JEU (joueurs non disponibles à 100 %)
 ======================================================================
-  statut i | chances ce Gameday 25 | prochain 25 : 55 joueurs
-      C.Kispert (ATL) : Personal expected back 2026-12-29
-      C.McCollum (ATL) : Calf expected back 2026-12-29
+  statut i | chances ce Gameday 25 | prochain 25 : 52 joueurs
       M.Diabate (CHA) : Concussion expected back 2026-12-29
       N.Reid (CHA) : Knee expected back 2026-12-29
+      J.Smith (CHI) : Calf expected back 2027-01-04
+      J.Tyson (CLE) : Ankle expected back 2027-01-02
   statut u | chances ce Gameday None | prochain None : 46 joueurs
       T.DeVries (BOS) : -
       M.Uzan (BOS) : -
@@ -1087,16 +1087,16 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut d | chances ce Gameday 75 | prochain 75 : 7 joueurs
-      N.Claxton (CHI) : Foot expected back 2026-12-29
-      J.Walker (IND) : Illness expected back 2026-12-29
-      T.Nickel (NYK) : Hamstring expected back 2026-12-29
-      D.Clingan (POR) : Ankle expected back 2026-12-29
-  statut d | chances ce Gameday 100 | prochain 75 : 6 joueurs
-      Z.Collins (CHI) : Illness expected back 2026-12-29
+  statut d | chances ce Gameday 100 | prochain 75 : 10 joueurs
+      D.Carter (BOS) : Wrist expected back 2026-12-30
       D.Jones Jr. (DEN) : Groin expected back 2026-12-31
       T.Eason (HOU) : Thigh expected back 2026-12-29
-      J.Brown (PHI) : Hamstring expected back 2026-12-30
+      S.Bey (NOP) : Illness expected back 2026-12-30
+  statut d | chances ce Gameday 75 | prochain 75 : 5 joueurs
+      T.Nickel (NYK) : Hamstring expected back 2026-12-29
+      D.Clingan (POR) : Ankle expected back 2026-12-29
+      M.Brown (SAS) : Lower Leg expected back 2026-12-29
+      J.Okogie (UTA) : Back expected back 2026-12-30
   statut i | chances ce Gameday 25 | prochain 0 : 3 joueurs
       K.Knueppel (CHA) : Hamstring expected back 2027-01-07
       C.White (CHA) : Groin expected back 2027-01-07
@@ -1113,8 +1113,6 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       D.DeRozan (DEN) : Personal expected back 2027-01-02
   statut i | chances ce Gameday 75 | prochain 25 : 1 joueurs
       R.Hachimura (DEN) : Illness expected back 2026-12-31
-  statut d | chances ce Gameday 0 | prochain 75 : 1 joueurs
-      D.Lillard (POR) : Calf expected back 2026-12-29
 
 ======================================================================
 LIGUE FIRST TEAM
