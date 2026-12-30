@@ -1102,7 +1102,7 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut d | chances ce Gameday 100 | prochain 75 : 11 joueurs
+  statut d | chances ce Gameday 100 | prochain 75 : 12 joueurs
       N.Claxton (CHI) : Foot expected back 2026-12-30
       Z.Collins (CHI) : Illness expected back 2026-12-30
       C.Flagg (DAL) : Arm expected back 2027-01-01
@@ -1125,6 +1125,9 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
   statut i | chances ce Gameday 75 | prochain 75 : 2 joueurs
       T.Eason (HOU) : Thigh expected back 2026-12-30
       S.Bey (NOP) : Illness expected back 2026-12-31
+  statut i | chances ce Gameday 100 | prochain 25 : 2 joueurs
+      F.VanVleet (HOU) : Knee expected back 2027-01-01
+      K.Durant (HOU) : Rest expected back 2027-01-01
   statut u | chances ce Gameday 25 | prochain 25 : 1 joueurs
       D.DeRozan (DEN) : Personal expected back 2027-01-02
   statut u | chances ce Gameday 100 | prochain 0 : 1 joueurs
