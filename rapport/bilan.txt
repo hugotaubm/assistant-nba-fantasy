@@ -1064,10 +1064,10 @@ CALIBRATION DU MODÈLE (points réels / points attendus, par rang)
   rang 3+  : 4803 joueurs-matchs | réel   24495 / attendu   19744 = 1.24 → facteur appliqué 1.150
   rang ?   : 1024 joueurs-matchs | réel    3343 / attendu    3875 = 0.86 → facteur appliqué 0.876
 Erreur restante du modèle par tranche de prix (après la calibration par rang) :
-  10-15 M$  : 2406 joueurs-matchs | réel   75960 / attendu   71653 = 1.06 → facteur appliqué 1.060
-  7-10 M$   : 3447 joueurs-matchs | réel   71484 / attendu   67772 = 1.05 → facteur appliqué 1.054
-  < 7 M$    : 7409 joueurs-matchs | réel   53441 / attendu   49192 = 1.09 → facteur appliqué 1.086
-  ≥ 15 M$   :  749 joueurs-matchs | réel   34238 / attendu   31712 = 1.08 → facteur appliqué 1.079
+  10-15 M$  : 2406 joueurs-matchs | réel   75960 / attendu   71665 = 1.06 → facteur appliqué 1.060
+  7-10 M$   : 3447 joueurs-matchs | réel   71484 / attendu   67787 = 1.05 → facteur appliqué 1.054
+  < 7 M$    : 7409 joueurs-matchs | réel   53441 / attendu   49203 = 1.09 → facteur appliqué 1.085
+  ≥ 15 M$   :  749 joueurs-matchs | réel   34238 / attendu   31717 = 1.08 → facteur appliqué 1.078
 
 Vérification du barème (points du jeu vs formule des projections) :
   Statistiques fournies par le jeu : ['assists', 'blocks', 'can_auto_sub_in', 'can_auto_sub_out', 'in_dreamteam', 'minutes', 'played', 'points_scored', 'rebounds', 'steals', 'total_points']
@@ -1077,7 +1077,7 @@ Vérification du barème (points du jeu vs formule des projections) :
 ======================================================================
 STATUTS DU JEU (joueurs non disponibles à 100 %)
 ======================================================================
-  statut i | chances ce Gameday 25 | prochain 25 : 48 joueurs
+  statut i | chances ce Gameday 25 | prochain 25 : 49 joueurs
       J.Smith (CHI) : Calf expected back 2027-01-04
       J.Tyson (CLE) : Ankle expected back 2027-01-02
       K.Irving (DAL) : Knee expected back 2027-01-01
@@ -1092,27 +1092,43 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       K.Gilbert (ATL) : Knee expected back 2027-01-01
       H.Veesaar (ATL) : Knee expected back 2027-07-01
       N.Traore (BKN) : Hamstring expected back 2027-01-27
-  statut i | chances ce Gameday 0 | prochain 0 : 28 joueurs
+  statut i | chances ce Gameday 0 | prochain 0 : 24 joueurs
       J.Johnson (ATL) : Ankle expected back 2027-01-07
       M.Gueye (ATL) : Foot expected back 2027-01-11
       A.Wiggins (ATL) : Achilles expected back 2027-01-07
       K.Knueppel (CHA) : Hamstring expected back 2027-01-07
-  statut u | chances ce Gameday 100 | prochain 100 : 15 joueurs
+  statut u | chances ce Gameday 100 | prochain 100 : 14 joueurs
       I.McKneely (ATL) : -
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut d | chances ce Gameday 75 | prochain 75 : 11 joueurs
-      D.Carter (BOS) : Wrist expected back 2026-12-30
-      D.Jones Jr. (DEN) : Groin expected back 2026-12-31
-      D.Green (GSW) : Not Injury Related expected back 2026-12-30
-      S.Bey (NOP) : Illness expected back 2026-12-30
+  statut d | chances ce Gameday 100 | prochain 75 : 11 joueurs
+      N.Claxton (CHI) : Foot expected back 2026-12-30
+      Z.Collins (CHI) : Illness expected back 2026-12-30
+      C.Flagg (DAL) : Arm expected back 2027-01-01
+      U.Onyenso (DET) : Knee expected back 2026-12-31
+  statut i | chances ce Gameday 75 | prochain 25 : 5 joueurs
+      D.Carter (BOS) : Wrist expected back 2027-01-01
+      D.Jones Jr. (DEN) : Groin expected back 2027-01-02
+      D.Green (GSW) : Not Injury Related expected back 2027-01-05
+      J.Embiid (PHI) : Ankle expected back 2027-01-01
+  statut i | chances ce Gameday 0 | prochain 25 : 4 joueurs
+      B.Beal (LAC) : Knee expected back 2027-01-05
+      I.Nelson (ORL) : Ankle expected back 2027-01-05
+      K.Johnson (SAS) : Hamstring expected back 2027-01-03
+      J.Quaintance (SAS) : Knee expected back 2027-01-03
+  statut d | chances ce Gameday 75 | prochain 75 : 4 joueurs
+      T.Nickel (NYK) : Hamstring expected back 2027-01-01
+      M.Brown (SAS) : Lower Leg expected back 2026-12-31
+      I.Quickley (TOR) : Finger expected back 2026-12-30
+      N.Bittle (TOR) : Lower Leg expected back 2026-12-30
+  statut i | chances ce Gameday 75 | prochain 75 : 2 joueurs
+      T.Eason (HOU) : Thigh expected back 2026-12-30
+      S.Bey (NOP) : Illness expected back 2026-12-31
   statut u | chances ce Gameday 25 | prochain 25 : 1 joueurs
       D.DeRozan (DEN) : Personal expected back 2027-01-02
-  statut i | chances ce Gameday 75 | prochain 75 : 1 joueurs
-      T.Eason (HOU) : Thigh expected back 2026-12-30
-  statut d | chances ce Gameday 100 | prochain 75 : 1 joueurs
-      G.Vincent (SAC) : Knee expected back 2026-12-31
+  statut u | chances ce Gameday 100 | prochain 0 : 1 joueurs
+      R.Beekman (WAS) : Back expected back 2026-12-30
 
 ======================================================================
 LIGUE FIRST TEAM

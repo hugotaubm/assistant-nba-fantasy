@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-30T11:05:16.332730+00:00",
+ "lu": "2026-12-30T21:05:51.784586+00:00",
  "joueurs": {
   "mouhamed gueye": {
    "nom": "Mouhamed Gueye",
@@ -48,12 +48,12 @@
   },
   "devin carter": {
    "nom": "Devin Carter",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Right Arm Wrist",
-   "retour_espn": "2026-12-30",
+   "retour_espn": "2027-01-01",
    "retour_commentaire": null,
-   "commentaire": "Carter (right wrist sprain) is questionable for Wednesday's game against Chicago, per Taylor Snow of the Celtics' official site.",
-   "date": "2026-12-29"
+   "commentaire": "Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports.",
+   "date": "2026-12-30"
   },
   "nolan traore": {
    "nom": "Nolan Traore",
@@ -82,6 +82,24 @@
    "commentaire": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte.",
    "date": "2026-12-29"
   },
+  "zach collins": {
+   "nom": "Zach Collins",
+   "statut": "Day-To-Day",
+   "blessure": "Other Illness",
+   "retour_espn": "2026-12-30",
+   "retour_commentaire": null,
+   "commentaire": "Collins (illness) is probable for Wednesday's game against the Celtics.",
+   "date": "2026-12-30"
+  },
+  "nic claxton": {
+   "nom": "Nic Claxton",
+   "statut": "Day-To-Day",
+   "blessure": "Leg Foot",
+   "retour_espn": "2026-12-30",
+   "retour_commentaire": null,
+   "commentaire": "Claxton (left midfoot sprain) is probable for Wednesday's game against the Celtics.",
+   "date": "2026-12-30"
+  },
   "jalen smith": {
    "nom": "Jalen Smith",
    "statut": "Out",
@@ -108,6 +126,24 @@
    "retour_commentaire": null,
    "commentaire": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
    "date": "2026-12-14"
+  },
+  "dereck lively": {
+   "nom": "Dereck Lively II",
+   "statut": "Out",
+   "blessure": "Right Leg Foot",
+   "retour_espn": "2027-01-01",
+   "retour_commentaire": null,
+   "commentaire": "Lively (foot) was assigned to the G League's Texas Legends on Wednesday.",
+   "date": "2026-12-30"
+  },
+  "cooper flagg": {
+   "nom": "Cooper Flagg",
+   "statut": "Day-To-Day",
+   "blessure": "Right Arm Arm",
+   "retour_espn": "2027-01-01",
+   "retour_commentaire": null,
+   "commentaire": "Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three steals and three blocks across 37 minutes during Tuesday's 115-99 win over Miami.",
+   "date": "2026-12-30"
   },
   "tobi lawal": {
    "nom": "Tobi Lawal",
@@ -136,41 +172,32 @@
    "commentaire": "Irving (left knee injury management) is out for Tuesday's game against the Heat.",
    "date": "2026-12-28"
   },
-  "dereck lively": {
-   "nom": "Dereck Lively II",
-   "statut": "Out",
-   "blessure": "Right Leg Foot",
-   "retour_espn": "2027-01-01",
-   "retour_commentaire": null,
-   "commentaire": "Dallas recalled Lively (foot) from the G League's Texas Legends on Sunday.",
-   "date": "2026-12-28"
-  },
   "jett howard": {
    "nom": "Jett Howard",
    "statut": "Out",
    "blessure": "Right Leg Knee",
-   "retour_espn": "2027-01-01",
+   "retour_espn": "2027-01-04",
    "retour_commentaire": null,
    "commentaire": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
    "date": "2026-12-23"
-  },
-  "derrick jones": {
-   "nom": "Derrick Jones Jr.",
-   "statut": "Day-To-Day",
-   "blessure": "Right Groin Groin",
-   "retour_espn": "2026-12-31",
-   "retour_commentaire": null,
-   "commentaire": "Jones (groin) exited Monday's 113-101 loss to Minnesota and did not return, finishing with three points (1-1 FG, 1-2 FT) and three rebounds in six minutes.",
-   "date": "2026-12-29"
   },
   "rui hachimura": {
    "nom": "Rui Hachimura",
    "statut": "Out",
    "blessure": "Other Illness",
-   "retour_espn": "2026-12-31",
+   "retour_espn": "2027-01-02",
    "retour_commentaire": null,
-   "commentaire": "Hachimura (illness) is out for Monday's matchup with Minnesota.",
-   "date": "2026-12-29"
+   "commentaire": "Hachimura (illness) is out for Thursday's game against Minnesota, per Harrison Wind of TheDNVR.com.",
+   "date": "2026-12-30"
+  },
+  "derrick jones": {
+   "nom": "Derrick Jones Jr.",
+   "statut": "Out",
+   "blessure": "Right Groin Groin",
+   "retour_espn": "2027-01-02",
+   "retour_commentaire": null,
+   "commentaire": "Jones (right adductor strain) is out for Thursday's game against Minnesota, per Brendan Vogt of TheDNVR.com.",
+   "date": "2026-12-30"
   },
   "trevon brazile": {
    "nom": "Trevon Brazile",
@@ -189,6 +216,15 @@
    "retour_commentaire": null,
    "commentaire": "Jones (thumb) has been ruled out for Monday's game against the Timberwolves.",
    "date": "2026-12-28"
+  },
+  "ugonna onyenso": {
+   "nom": "Ugonna Onyenso",
+   "statut": "Day-To-Day",
+   "blessure": "Leg Knee",
+   "retour_espn": "2026-12-31",
+   "retour_commentaire": null,
+   "commentaire": "Onyenso agreed to a two-way contract with the Pistons on Thursday.",
+   "date": "2026-12-30"
   },
   "tolu smith": {
    "nom": "Tolu Smith",
@@ -235,6 +271,15 @@
    "commentaire": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",
    "date": "2026-12-26"
   },
+  "gary payton": {
+   "nom": "Gary Payton II",
+   "statut": "Day-To-Day",
+   "blessure": "Leg Knee",
+   "retour_espn": "2026-12-30",
+   "retour_commentaire": null,
+   "commentaire": "Payton (knee) is questionable for Wednesday's game against Houston.",
+   "date": "2026-12-30"
+  },
   "will richard": {
    "nom": "Will Richard",
    "statut": "Day-To-Day",
@@ -279,6 +324,15 @@
    "retour_commentaire": null,
    "commentaire": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.",
    "date": "2026-12-11"
+  },
+  "julian phillips": {
+   "nom": "Julian Phillips",
+   "statut": "Day-To-Day",
+   "blessure": "Leg Hamstring",
+   "retour_espn": "2027-01-02",
+   "retour_commentaire": null,
+   "commentaire": "Phillips was recalled from the G League's Rio Grande Valley Vipers on Wednesday, Varun Shankar of the Houston Chronicle reports.",
+   "date": "2026-12-30"
   },
   "tari eason": {
    "nom": "Tari Eason",
@@ -329,7 +383,7 @@
    "nom": "Bradley Beal",
    "statut": "Out",
    "blessure": "Right Leg Knee",
-   "retour_espn": "2026-12-31",
+   "retour_espn": "2027-01-05",
    "retour_commentaire": null,
    "commentaire": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",
    "date": "2026-10-15"
@@ -354,7 +408,7 @@
   },
   "kris murray": {
    "nom": "Kris Murray",
-   "statut": "Out",
+   "statut": "Day-To-Day",
    "blessure": "Torso Back",
    "retour_espn": "2027-01-03",
    "retour_commentaire": null,
@@ -507,21 +561,21 @@
   },
   "saddiq bey": {
    "nom": "Saddiq Bey",
+   "statut": "Out",
+   "blessure": "Other Illness",
+   "retour_espn": "2026-12-31",
+   "retour_commentaire": null,
+   "commentaire": "Bey (illness) has been ruled out for Wednesday's game against Detroit.",
+   "date": "2026-12-30"
+  },
+  "michael porter": {
+   "nom": "Michael Porter Jr.",
    "statut": "Day-To-Day",
    "blessure": "Other Illness",
    "retour_espn": "2026-12-30",
    "retour_commentaire": null,
-   "commentaire": "Bey (illness) is questionable for Wednesday's game against the Pistons.",
-   "date": "2026-12-29"
-  },
-  "landry shamet": {
-   "nom": "Landry Shamet",
-   "statut": "Day-To-Day",
-   "blessure": "Right Leg Calf",
-   "retour_espn": "2026-12-30",
-   "retour_commentaire": null,
-   "commentaire": "Shamet (calf) is listed as probable for Wednesday's game against the Jazz.",
-   "date": "2026-12-29"
+   "commentaire": "Porter (illness) has been downgraded to questionable for Wednesday's game against Detroit.",
+   "date": "2026-12-30"
   },
   "miles mcbride": {
    "nom": "Miles McBride",
@@ -536,7 +590,7 @@
    "nom": "Tyler Nickel",
    "statut": "Day-To-Day",
    "blessure": "Left Leg Hamstring",
-   "retour_espn": "2026-12-29",
+   "retour_espn": "2027-01-01",
    "retour_commentaire": null,
    "commentaire": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",
    "date": "2026-12-28"
@@ -604,6 +658,15 @@
    "commentaire": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",
    "date": "2026-10-31"
   },
+  "noah penda": {
+   "nom": "Noah Penda",
+   "statut": "Out",
+   "blessure": "Right Leg Hamstring",
+   "retour_espn": "2027-01-12",
+   "retour_commentaire": null,
+   "commentaire": "Orlando recalled Penda (hamstring) from the G League's Osceola Magic on Tuesday.",
+   "date": "2026-12-30"
+  },
   "jonathan isaac": {
    "nom": "Jonathan Isaac",
    "statut": "Out",
@@ -626,7 +689,7 @@
    "nom": "Franz Wagner",
    "statut": "Out",
    "blessure": "Left Leg Ankle",
-   "retour_espn": "2026-12-31",
+   "retour_espn": "2027-01-01",
    "retour_commentaire": null,
    "commentaire": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports.",
    "date": "2026-12-23"
@@ -640,31 +703,31 @@
    "commentaire": "Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports.",
    "date": "2026-12-20"
   },
-  "noah penda": {
-   "nom": "Noah Penda",
-   "statut": "Out",
-   "blessure": "Right Leg Hamstring",
-   "retour_espn": "2027-01-12",
-   "retour_commentaire": null,
-   "commentaire": "Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.",
-   "date": "2026-12-15"
-  },
   "izaiyah nelson": {
    "nom": "Izaiyah Nelson",
    "statut": "Out",
    "blessure": "Left Leg Ankle",
-   "retour_espn": "2027-01-01",
+   "retour_espn": "2027-01-05",
    "retour_commentaire": null,
    "commentaire": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",
    "date": "2026-12-11"
   },
-  "jaylen brown": {
-   "nom": "Jaylen Brown",
-   "statut": "Day-To-Day",
-   "blessure": "Leg Hamstring",
-   "retour_espn": "2026-12-30",
+  "joel embiid": {
+   "nom": "Joel Embiid",
+   "statut": "Out",
+   "blessure": "Leg Ankle",
+   "retour_espn": "2027-01-01",
    "retour_commentaire": null,
-   "commentaire": "Brown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com.",
+   "commentaire": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.",
+   "date": "2026-12-30"
+  },
+  "lebron james": {
+   "nom": "LeBron James",
+   "statut": "Out",
+   "blessure": "Torso Back",
+   "retour_espn": "2027-01-01",
+   "retour_commentaire": null,
+   "commentaire": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports.",
    "date": "2026-12-30"
   },
   "ariel hukporti": {
@@ -702,6 +765,15 @@
    "retour_commentaire": null,
    "commentaire": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
    "date": "2026-09-11"
+  },
+  "chris youngblood": {
+   "nom": "Chris Youngblood",
+   "statut": "Day-To-Day",
+   "blessure": "Right Leg Ankle",
+   "retour_espn": "2026-12-31",
+   "retour_commentaire": null,
+   "commentaire": "Youngblood (heel) contributed zero points (0-2 FG, 0-2 3Pt) and two rebounds over eight minutes during Thursday's 118-109 victory over the Jazz.",
+   "date": "2026-12-30"
   },
   "vit krejci": {
    "nom": "Vit Krejci",
@@ -761,7 +833,7 @@
    "nom": "Maliq Brown",
    "statut": "Day-To-Day",
    "blessure": "Left Leg Lower Leg",
-   "retour_espn": "2026-12-29",
+   "retour_espn": "2026-12-31",
    "retour_commentaire": null,
    "commentaire": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
    "date": "2026-12-22"
@@ -770,7 +842,7 @@
    "nom": "Jayden Quaintance",
    "statut": "Out",
    "blessure": "Right Leg Knee",
-   "retour_espn": "2027-01-01",
+   "retour_espn": "2027-01-03",
    "retour_commentaire": null,
    "commentaire": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
    "date": "2026-12-14"
@@ -788,7 +860,7 @@
    "nom": "Keldon Johnson",
    "statut": "Out",
    "blessure": "Right Leg Hamstring",
-   "retour_espn": "2027-01-01",
+   "retour_espn": "2027-01-03",
    "retour_commentaire": "2026-12-24",
    "commentaire": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
    "date": "2026-12-10"
@@ -838,6 +910,15 @@
    "commentaire": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",
    "date": "2026-12-17"
   },
+  "jaxson hayes": {
+   "nom": "Jaxson Hayes",
+   "statut": "Day-To-Day",
+   "blessure": "Leg Knee",
+   "retour_espn": "2026-12-30",
+   "retour_commentaire": null,
+   "commentaire": "Hayes (left knee tendinitis) is questionable for Wednesday's game against the Knicks.",
+   "date": "2026-12-30"
+  },
   "jusuf nurkic": {
    "nom": "Jusuf Nurkic",
    "statut": "Out",
@@ -851,7 +932,7 @@
    "nom": "Josh Green",
    "statut": "Out",
    "blessure": "Right Leg Ankle",
-   "retour_espn": "2027-01-01",
+   "retour_espn": "2027-01-04",
    "retour_commentaire": null,
    "commentaire": "Green (ankle) was cleared to return to practice Saturday.",
    "date": "2026-12-26"
@@ -865,23 +946,41 @@
    "commentaire": "Peterson (adductor) will be re-evaluated in one week.",
    "date": "2026-12-26"
   },
-  "kyshawn george": {
-   "nom": "Kyshawn George",
-   "statut": "Day-To-Day",
-   "blessure": "Right Groin Groin",
-   "retour_espn": "2026-12-30",
+  "draymond green": {
+   "nom": "Draymond Green",
+   "statut": "Out",
+   "blessure": "Not Injury Related",
+   "retour_espn": "2027-01-05",
    "retour_commentaire": null,
-   "commentaire": "George (groin) is questionable for Wednesday's game against Toronto.",
-   "date": "2026-12-29"
+   "commentaire": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.",
+   "date": "2026-12-30"
   },
   "will riley": {
    "nom": "Will Riley",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Head Head",
+   "retour_espn": "2027-01-01",
+   "retour_commentaire": null,
+   "commentaire": "Riley (migraine) has been ruled out for Wednesday's game at Toronto.",
+   "date": "2026-12-30"
+  },
+  "kyshawn george": {
+   "nom": "Kyshawn George",
+   "statut": "Out",
+   "blessure": "Right Groin Groin",
+   "retour_espn": "2027-01-01",
+   "retour_commentaire": null,
+   "commentaire": "George (groin) has been ruled out for Wednesday's game against Toronto.",
+   "date": "2026-12-30"
+  },
+  "felix okpara": {
+   "nom": "Felix Okpara",
+   "statut": "Day-To-Day",
+   "blessure": "Right Leg Foot",
    "retour_espn": "2026-12-30",
    "retour_commentaire": null,
-   "commentaire": "Riley (migraine) is listed as questionable for Wednesday's game at Toronto.",
-   "date": "2026-12-29"
+   "commentaire": "Okpara (illness) is available for Friday's game against Toronto.",
+   "date": "2026-12-30"
   },
   "kristaps porzingis": {
    "nom": "Kristaps Porzingis",
@@ -899,15 +998,6 @@
    "retour_espn": "2027-01-15",
    "retour_commentaire": null,
    "commentaire": "Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com.",
-   "date": "2026-12-29"
-  },
-  "draymond green": {
-   "nom": "Draymond Green",
-   "statut": "Day-To-Day",
-   "blessure": "Not Injury Related",
-   "retour_espn": "2026-12-30",
-   "retour_commentaire": null,
-   "commentaire": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.",
    "date": "2026-12-29"
   },
   "tristan vukcevic": {
