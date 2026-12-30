@@ -1313,11 +1313,10 @@
 "b2b_presence": 1.0,
 "presence": 1.0,
 "age": 23,
-"rang_poste": 3,
+"rang_poste": 2,
 "poste_espn": "SG",
 "devant": [
-"Grayson Allen",
-"Dennis Schroder"
+"Grayson Allen"
 ],
 "presaison_matchs": 4,
 "presaison_min": 19.5
@@ -1366,8 +1365,8 @@
 "poste_espn": "SG",
 "devant": [
 "Grayson Allen",
-"Dennis Schroder",
-"Sion James"
+"Sion James",
+"Dennis Schroder"
 ]
 },
 "66": {
@@ -1386,12 +1385,12 @@
 "presence": 0.77,
 "age": 21,
 "min_proj": 19.5,
-"rang_poste": 6,
+"rang_poste": 5,
 "poste_espn": "SG",
 "devant": [
 "Grayson Allen",
-"Dennis Schroder",
-"Sion James"
+"Sion James",
+"Dennis Schroder"
 ],
 "presaison_matchs": 4,
 "presaison_min": 20.5
@@ -1431,9 +1430,13 @@
 "presence": 0.79,
 "age": 26,
 "min_proj": 33.5,
-"rang_poste": 1,
+"rang_poste": 4,
 "poste_espn": "PG",
-"devant": []
+"devant": [
+"Dennis Schroder",
+"Christian Anderson",
+"Kylan Boswell"
+]
 },
 "69": {
 "nom": "D.Finney-Smith",
@@ -1572,7 +1575,7 @@
 "rang_poste": 2,
 "poste_espn": "PG",
 "devant": [
-"Coby White"
+"Dennis Schroder"
 ],
 "presaison_matchs": 2,
 "presaison_min": 21.5
@@ -1600,11 +1603,9 @@
 "presence": 0.97,
 "age": 33,
 "min_proj": 24.7,
-"rang_poste": 2,
-"poste_espn": "SG",
-"devant": [
-"Grayson Allen"
-],
+"rang_poste": 1,
+"poste_espn": "PG",
+"devant": [],
 "presaison_matchs": 4,
 "presaison_min": 18.8
 },
@@ -3591,11 +3592,10 @@
 "presence": 0.67,
 "age": 25,
 "min_proj": 11.3,
-"rang_poste": 3,
+"rang_poste": 2,
 "poste_espn": "C",
 "devant": [
-"Anthony Davis",
-"Al Horford"
+"Anthony Davis"
 ],
 "presaison_matchs": 6,
 "presaison_min": 16.2
@@ -3844,10 +3844,11 @@
 "presence": 0.66,
 "age": 40,
 "min_proj": 25.4,
-"rang_poste": 2,
-"poste_espn": "C",
+"rang_poste": 3,
+"poste_espn": "PF",
 "devant": [
-"Anthony Davis"
+"Yaxel Lendeborg",
+"Georges Niang"
 ],
 "presaison_matchs": 3,
 "presaison_min": 17.3
@@ -3975,8 +3976,8 @@
 "poste_espn": "C",
 "devant": [
 "Anthony Davis",
-"Al Horford",
-"Charles Bassey"
+"Charles Bassey",
+"Al Horford"
 ],
 "presaison_matchs": 5,
 "presaison_min": 14.4
@@ -4827,9 +4828,11 @@
 "presence": 0.73,
 "age": 30,
 "min_proj": 25.9,
-"rang_poste": 1,
+"rang_poste": 2,
 "poste_espn": "SF",
-"devant": [],
+"devant": [
+"Kobe Sanders"
+],
 "presaison_matchs": 1,
 "presaison_min": 5.0
 },
@@ -5007,11 +5010,9 @@
 "b2b_presence": 0.92,
 "presence": 0.91,
 "age": 24,
-"rang_poste": 2,
+"rang_poste": 1,
 "poste_espn": "SF",
-"devant": [
-"Max Strus"
-]
+"devant": []
 },
 "245": {
 "nom": "B.Lopez",
@@ -5116,8 +5117,8 @@
 "rang_poste": 5,
 "poste_espn": "SF",
 "devant": [
-"Max Strus",
 "Kobe Sanders",
+"Max Strus",
 "Gradey Dick"
 ],
 "presaison_matchs": 3,
@@ -5207,8 +5208,8 @@
 "rang_poste": 3,
 "poste_espn": "SF",
 "devant": [
-"Max Strus",
-"Kobe Sanders"
+"Kobe Sanders",
+"Max Strus"
 ],
 "presaison_matchs": 3,
 "presaison_min": 16.0
@@ -12007,6 +12008,6 @@
 "_source": "saison régulière 2025-26 (ESPN), mis à jour le 20/10/2026"
 },
 "roles": {
-"_source": "ESPN (hiérarchie + présaison), mis à jour le 30/12/2026"
+"_source": "ESPN (hiérarchie + présaison), mis à jour le 31/12/2026"
 }
 }
