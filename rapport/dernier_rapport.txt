@@ -1,8 +1,8 @@
-Calcul lancé le 30/12/2026 à 22:32:19
+Calcul lancé le 30/12/2026 à 23:48:36
 ----------------------------------------
 Récupération des données…
 Optimisation (jusqu'à deux minutes)…
-  (force des conseils : 51 s)
+  (force des conseils : 69 s)
 
 === Gameweek 11 — prochaine deadline : Gameweek 11 - Day 3 le jeu. 31/12 00h30 (heure de Paris) ===
 Équipe lue depuis : my-team (connecté, à jour en direct) | Banque : 0.1 M$ | Transferts gratuits restants : 2 | Capitaine dispo : oui
@@ -15,8 +15,8 @@ Optimisation (jusqu'à deux minutes)…
 📅 Jours creux du plan conseillé — semaine suivante : Day 1 1 vide(s), Day 3 2 vide(s), Day 6 1 vide(s) | semaine d'après (Gameweek 13, sans transfert) : 36 matchs pour ton effectif, 2 place(s) vide(s) ; joueurs dispo par jour : 4-6-6-5-5-6-4
 🧩 Combler les 4 place(s) vide(s) de la semaine suivante est possible : Day 6 : V.Wembanyama → O.Okongwu ; Day 7 : B.Scheierman → M.Brown Jr. ; Day 1 : J.McDaniels → P.Siakam ; Day 3 : O.Okongwu → J.Randle. Semaine suivante +87 pts, au total -90 pts par rapport au plan conseillé (cette semaine + suivante pondérée).
 🛡️ Effet adversaire (points fantasy concédés par poste, déjà dans les prévisions) — face aux arrières, les plus perméables : MIA +10 %, MIL +7 %, LAL +6 % ; les plus dures : BOS -10 %, NYK -9 %, DET -6 % | face aux intérieurs, les plus perméables : CHI +8 %, SAC +6 %, ATL +6 % ; les plus dures : SAS -10 %, HOU -9 %, CHA -8 %
-📉 Vont perdre des minutes (retour d'un coéquipier blessé) : Jal.Pickett (LAC) -37 % dès le 31/12 (retour : B.Beal, D.Garland) ; C.Martin (DAL) -33 % dès le 01/01 (retour : C.Flagg, D.Lively II, P.Washington) ; K.Williams (OKC) -32 % dès le 06/01 (retour : C.Holmgren, J.Williams) ; D.Gafford (DAL) -28 % dès le 01/01 (retour : C.Flagg, D.Lively II, P.Washington) ; P.Reed (DET) -27 % dès le 05/01 (retour : J.Collins, T.Prince) ; S.Merrill (CLE) -19 % dès le 02/01 (retour : J.Tyson) ; T.da Silva (ORL) -19 % dès le 05/01 (retour : F.Wagner, J.Isaac, P.Banchero) ; P.Achiuwa (SAC) -18 % dès le 31/12 (retour : K.Murray)
-📈 Profitent d'une blessure (minutes libérées) : A.Bona (PHI) +60 % sur 1 j. (absent : J.Embiid, L.James) ; J.Clark (MIN) +60 % sur 6 j. (absent : A.Edwards, T.Shannon Jr.) ; D.Wade (PHI) +57 % sur 1 j. (absent : J.Embiid, L.James) ; C.Bassey (GSW) +53 % sur 5 j. (absent : D.Green, J.Butler, K.Porzingis) ; C.Kispert (ATL) +50 % sur 4 j. (absent : A.Newell, J.Johnson, M.Gueye) ; M.Bagley III (DEN) +50 % sur 1 j. (absent : D.Jones Jr., R.Hachimura) ; T.McConnell (IND) +45 % sur 5 j. (absent : B.Sheppard, T.Haliburton) ; I.Collier (UTA) +45 % sur 3 j. (absent : D.Peterson, J.Green)
+📉 Vont perdre des minutes (retour d'un coéquipier blessé) : Jal.Pickett (LAC) -37 % dès le 31/12 (retour : B.Beal, D.Garland, K.Wagler) ; C.Martin (DAL) -33 % dès le 01/01 (retour : C.Flagg, D.Lively II, P.Washington) ; K.Williams (OKC) -32 % dès le 06/01 (retour : C.Holmgren, J.Williams) ; D.Gafford (DAL) -28 % dès le 01/01 (retour : C.Flagg, D.Lively II, P.Washington) ; P.Reed (DET) -27 % dès le 05/01 (retour : J.Collins, T.Prince) ; S.Merrill (CLE) -19 % dès le 02/01 (retour : J.Tyson) ; T.da Silva (ORL) -19 % dès le 05/01 (retour : F.Wagner, J.Isaac, P.Banchero) ; P.Achiuwa (SAC) -18 % dès le 31/12 (retour : K.Murray)
+📈 Profitent d'une blessure (minutes libérées) : A.Bona (PHI) +60 % sur 1 j. (absent : J.Embiid, L.James) ; J.Sims (MIL) +60 % sur 6 j. (absent : J.Jaquez Jr., K.Kuzma, M.Turner) ; D.Wade (PHI) +57 % sur 1 j. (absent : J.Embiid, L.James) ; C.Bassey (GSW) +53 % sur 5 j. (absent : D.Green, J.Butler, K.Porzingis) ; C.Kispert (ATL) +50 % sur 4 j. (absent : A.Newell, J.Johnson, M.Gueye) ; M.Bagley III (DEN) +50 % sur 1 j. (absent : D.Jones Jr., R.Hachimura) ; J.Clark (MIN) +46 % sur 3 j. (absent : A.Edwards) ; N.Ament (MIL) +46 % sur 3 j. (absent : J.Jaquez Jr., K.Kuzma, M.Turner)
 ⚠ ALERTES
   - C.Flagg (DAL) : Arm expected back 2027-01-01 | ESPN (Day-To-Day) : Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three steals and three blocks across 37 minutes during Tuesday's 115-99 win over (chance de jouer 85 %)
 
@@ -70,4 +70,4 @@ Sources : joueurs = en ligne, calendrier (fantasy) = en ligne, calendrier (NBA) 
 
 Rapport enregistré : /home/runner/work/assistant-nba-fantasy/assistant-nba-fantasy/rapport.html
 ----------------------------------------
-Terminé le 30/12/2026 à 22:33:47 (code de sortie : 0)
+Terminé le 30/12/2026 à 23:50:21 (code de sortie : 0)

@@ -1077,7 +1077,7 @@ Vérification du barème (points du jeu vs formule des projections) :
 ======================================================================
 STATUTS DU JEU (joueurs non disponibles à 100 %)
 ======================================================================
-  statut i | chances ce Gameday 25 | prochain 25 : 49 joueurs
+  statut i | chances ce Gameday 25 | prochain 25 : 48 joueurs
       J.Smith (CHI) : Calf expected back 2027-01-04
       J.Tyson (CLE) : Ankle expected back 2027-01-02
       K.Irving (DAL) : Knee expected back 2027-01-01
@@ -1102,7 +1102,7 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut d | chances ce Gameday 100 | prochain 75 : 12 joueurs
+  statut d | chances ce Gameday 100 | prochain 75 : 13 joueurs
       N.Claxton (CHI) : Foot expected back 2026-12-30
       Z.Collins (CHI) : Illness expected back 2026-12-30
       C.Flagg (DAL) : Arm expected back 2027-01-01
@@ -1130,6 +1130,8 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       K.Durant (HOU) : Rest expected back 2027-01-01
   statut u | chances ce Gameday 25 | prochain 25 : 1 joueurs
       D.DeRozan (DEN) : Personal expected back 2027-01-02
+  statut i | chances ce Gameday 100 | prochain 75 : 1 joueurs
+      M.Porter Jr. (NOP) : Illness expected back 2026-12-31
   statut u | chances ce Gameday 100 | prochain 0 : 1 joueurs
       R.Beekman (WAS) : Back expected back 2026-12-30
 
