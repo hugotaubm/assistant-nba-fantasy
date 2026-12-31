@@ -887,7 +887,16 @@ def optimiser(joueurs, equipe, banque, prix_vente, gratuits, cap_dispo, jours, j
         S = {i: idx[("s", i, d)] for i in range(n)}
         for v in S.values():
             integ[v] = 1
-        row({S[i]: cout(p) for i, p in enumerate(cand)}, 0, budget)
+        co_b = {S[i]: cout(p) for i, p in enumerate(cand)}
+        if not libre:
+            # rachat d'un joueur vendu plus tôt dans le plan : il se rachète au prix actuel, pas à sa valeur de
+            # revente (ex. vendu 14,9, racheté 15,1) ; chaque rachat jusqu'à ce jour coûte l'écart
+            for i, p in enumerate(cand):
+                prime = p["prix"] - cout(p)
+                if p["id"] in S0 and prime > 0:
+                    for d2 in range(1, d + 1):
+                        co_b[idx[("in", i, d2)]] = co_b.get(idx[("in", i, d2)], 0) + prime
+        row(co_b, 0, budget)
         for pos in (1, 2):
             row({S[i]: 1 for i, p in enumerate(cand) if p["poste"] == pos}, 5, 5)
         for eq in {p["equipe_id"] for p in cand}:
