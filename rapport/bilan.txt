@@ -1079,10 +1079,10 @@ CALIBRATION DU MODÈLE (points réels / points attendus, par rang)
   rang 3+  : 4865 joueurs-matchs | réel   24813 / attendu   19976 = 1.24 → facteur appliqué 1.150
   rang ?   : 1036 joueurs-matchs | réel    3434 / attendu    3942 = 0.87 → facteur appliqué 0.883
 Erreur restante du modèle par tranche de prix (après la calibration par rang) :
-  10-15 M$  : 2437 joueurs-matchs | réel   76998 / attendu   72515 = 1.06 → facteur appliqué 1.061
-  7-10 M$   : 3484 joueurs-matchs | réel   72227 / attendu   68511 = 1.05 → facteur appliqué 1.054
-  < 7 M$    : 7505 joueurs-matchs | réel   54214 / attendu   49803 = 1.09 → facteur appliqué 1.088
-  ≥ 15 M$   :  756 joueurs-matchs | réel   34561 / attendu   32016 = 1.08 → facteur appliqué 1.078
+  10-15 M$  : 2437 joueurs-matchs | réel   76998 / attendu   72526 = 1.06 → facteur appliqué 1.061
+  7-10 M$   : 3484 joueurs-matchs | réel   72227 / attendu   68520 = 1.05 → facteur appliqué 1.054
+  < 7 M$    : 7505 joueurs-matchs | réel   54214 / attendu   49812 = 1.09 → facteur appliqué 1.088
+  ≥ 15 M$   :  756 joueurs-matchs | réel   34561 / attendu   32022 = 1.08 → facteur appliqué 1.078
 
 Vérification du barème (points du jeu vs formule des projections) :
   Statistiques fournies par le jeu : ['assists', 'blocks', 'can_auto_sub_in', 'can_auto_sub_out', 'in_dreamteam', 'minutes', 'played', 'points_scored', 'rebounds', 'steals', 'total_points']

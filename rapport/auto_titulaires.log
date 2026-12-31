@@ -641,3 +641,8 @@ Après (relu sur le site) : titulaires A.Thompson, C.Spencer, D.Acuff Jr., Y.Len
 31/12 00:00 Gameweek 11 - Day 3 : cinq déjà en place
 31/12 00:10 Gameweek 11 - Day 3 : cinq déjà en place
 31/12 00:20 Gameweek 11 - Day 3 : cinq déjà en place
+31/12 16:10 Gameweek 11 - Day 4 : nouveau cinq K.Oubre Jr., D.Acuff Jr., V.Wembanyama, B.Scheierman, Y.Lendeborg
+Avant : titulaires K.Oubre Jr., B.Scheierman, A.Thompson, Y.Lendeborg, C.Murray-Boyles | banc C.Flagg, C.Spencer, D.Acuff Jr., J.McDaniels, V.Wembanyama
+POST my-team : 200
+Après (relu sur le site) : titulaires K.Oubre Jr., D.Acuff Jr., B.Scheierman, V.Wembanyama, Y.Lendeborg | banc A.Thompson, C.Murray-Boyles, C.Flagg, C.Spencer, J.McDaniels
+✅ Changement confirmé sur le site
