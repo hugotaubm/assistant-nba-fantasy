@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-31T15:05:24.684936+00:00",
+ "lu": "2026-12-31T15:48:18.838144+00:00",
  "joueurs": {
   "mouhamed gueye": {
    "nom": "Mouhamed Gueye",
@@ -63,6 +63,15 @@
    "retour_commentaire": "2027-01-25",
    "commentaire": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
    "date": "2026-11-23"
+  },
+  "grant williams": {
+   "nom": "Grant Williams",
+   "statut": "Out",
+   "blessure": "Other Personal",
+   "retour_espn": "2027-01-02",
+   "retour_commentaire": null,
+   "commentaire": "Williams (personal) has been ruled out for Thursday's game against the Spurs.",
+   "date": "2026-12-31"
   },
   "kon knueppel": {
    "nom": "Kon Knueppel",
@@ -324,6 +333,15 @@
    "retour_commentaire": null,
    "commentaire": "Phillips was recalled from the G League's Rio Grande Valley Vipers on Wednesday, Varun Shankar of the Houston Chronicle reports.",
    "date": "2026-12-30"
+  },
+  "t j mcconnell": {
+   "nom": "T.J. McConnell",
+   "statut": "Day-To-Day",
+   "blessure": "Left Leg Hamstring",
+   "retour_espn": "2026-12-31",
+   "retour_commentaire": null,
+   "commentaire": "McConnell (hamstring injury management) is listed as questionable for Thursday's game against the Magic.",
+   "date": "2026-12-31"
   },
   "tyrese haliburton": {
    "nom": "Tyrese Haliburton",

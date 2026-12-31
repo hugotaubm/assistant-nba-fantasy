@@ -1122,14 +1122,15 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       U.Onyenso (DET) : Knee expected back 2026-12-31
       J.Phillips (HOU) : Hamstring expected back 2027-01-02
       B.Miller (LAC) : Foot expected back 2026-12-31
+  statut d | chances ce Gameday 100 | prochain 75 : 4 joueurs
+      B.Podziemski (GSW) : Hip expected back 2027-01-02
+      T.McConnell (IND) : Hamstring expected back 2026-12-31
+      V.Edgecombe (PHI) : Back expected back 2027-01-01
+      D.Hunter (SAC) : Hip expected back 2026-12-31
   statut i | chances ce Gameday 75 | prochain 25 : 3 joueurs
       G.Payton II (GSW) : Knee expected back 2027-01-02
       T.Eason (HOU) : Thigh expected back 2027-01-01
       J.Hayes (UTA) : Knee expected back 2027-01-01
-  statut d | chances ce Gameday 100 | prochain 75 : 3 joueurs
-      B.Podziemski (GSW) : Hip expected back 2027-01-02
-      V.Edgecombe (PHI) : Back expected back 2027-01-01
-      D.Hunter (SAC) : Hip expected back 2026-12-31
   statut i | chances ce Gameday 25 | prochain 0 : 3 joueurs
       M.McBride (NYK) : Groin expected back 2027-01-09
       D.Brooks (PHX) : Knee expected back 2027-01-08
@@ -1137,6 +1138,8 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
   statut i | chances ce Gameday 75 | prochain 75 : 2 joueurs
       M.Porter Jr. (NOP) : Illness expected back 2026-12-31
       S.Bey (NOP) : Illness expected back 2026-12-31
+  statut i | chances ce Gameday 100 | prochain 25 : 1 joueurs
+      G.Williams (CHA) : Personal expected back 2027-01-02
   statut u | chances ce Gameday 25 | prochain 25 : 1 joueurs
       D.DeRozan (DEN) : Personal expected back 2027-01-02
   statut i | chances ce Gameday 0 | prochain 25 : 1 joueurs
