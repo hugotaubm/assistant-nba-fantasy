@@ -1,5 +1,5 @@
 {
- "lu": "2026-12-31T15:48:18.838144+00:00",
+ "lu": "2026-12-31T16:42:07.405980+00:00",
  "joueurs": {
   "mouhamed gueye": {
    "nom": "Mouhamed Gueye",
@@ -91,6 +91,15 @@
    "commentaire": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte.",
    "date": "2026-12-29"
   },
+  "tobe awaka": {
+   "nom": "Tobe Awaka",
+   "statut": "Day-To-Day",
+   "blessure": "Right Arm Shoulder",
+   "retour_espn": "2027-01-01",
+   "retour_commentaire": null,
+   "commentaire": "Awaka did not see the floor in Saturday's 115-106 loss to the Pistons.",
+   "date": "2026-12-31"
+  },
   "jalen smith": {
    "nom": "Jalen Smith",
    "statut": "Out",
@@ -118,23 +127,23 @@
    "commentaire": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
    "date": "2026-12-14"
   },
-  "dereck lively": {
-   "nom": "Dereck Lively II",
-   "statut": "Out",
-   "blessure": "Right Leg Foot",
-   "retour_espn": "2027-01-01",
-   "retour_commentaire": null,
-   "commentaire": "Lively (foot) was assigned to the G League's Texas Legends on Wednesday.",
-   "date": "2026-12-30"
-  },
   "cooper flagg": {
    "nom": "Cooper Flagg",
    "statut": "Day-To-Day",
    "blessure": "Right Arm Arm",
    "retour_espn": "2027-01-01",
    "retour_commentaire": null,
-   "commentaire": "Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three steals and three blocks across 37 minutes during Tuesday's 115-99 win over Miami.",
-   "date": "2026-12-30"
+   "commentaire": "Flagg is expected to \"miss the start of 2027\" due to a muscle strain/deep bruise in his right arm, per NBA reporter Marc Stein.",
+   "date": "2026-12-31"
+  },
+  "dereck lively": {
+   "nom": "Dereck Lively II",
+   "statut": "Out",
+   "blessure": "Right Leg Foot",
+   "retour_espn": "2027-01-01",
+   "retour_commentaire": null,
+   "commentaire": "Dallas recalled Lively (foot) from the G League's Texas Legends on Wednesday.",
+   "date": "2026-12-31"
   },
   "tobi lawal": {
    "nom": "Tobi Lawal",
@@ -927,6 +936,24 @@
    "retour_commentaire": null,
    "commentaire": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",
    "date": "2026-12-17"
+  },
+  "chucky hepburn": {
+   "nom": "Chucky Hepburn",
+   "statut": "Day-To-Day",
+   "blessure": "Other Undisclosed",
+   "retour_espn": "2027-01-02",
+   "retour_commentaire": null,
+   "commentaire": "The Raptors waived Hepburn (hamstring) on Monday, per Ryan Wolstat of the Toronto Sun.",
+   "date": "2026-12-31"
+  },
+  "harrison ingram": {
+   "nom": "Harrison Ingram",
+   "statut": "Day-To-Day",
+   "blessure": "Other Undisclosed",
+   "retour_espn": "2027-01-02",
+   "retour_commentaire": null,
+   "commentaire": "Ingram was converted to a two-way contract by the Jazz on Saturday, Keith Smith of Spotrac.com reports.",
+   "date": "2026-12-31"
   },
   "jaxson hayes": {
    "nom": "Jaxson Hayes",

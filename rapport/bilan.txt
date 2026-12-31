@@ -1122,11 +1122,11 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       U.Onyenso (DET) : Knee expected back 2026-12-31
       J.Phillips (HOU) : Hamstring expected back 2027-01-02
       B.Miller (LAC) : Foot expected back 2026-12-31
-  statut d | chances ce Gameday 100 | prochain 75 : 4 joueurs
+  statut d | chances ce Gameday 100 | prochain 75 : 6 joueurs
+      T.Awaka (CHI) : Shoulder expected back 2027-01-01
       B.Podziemski (GSW) : Hip expected back 2027-01-02
       T.McConnell (IND) : Hamstring expected back 2026-12-31
       V.Edgecombe (PHI) : Back expected back 2027-01-01
-      D.Hunter (SAC) : Hip expected back 2026-12-31
   statut i | chances ce Gameday 75 | prochain 25 : 3 joueurs
       G.Payton II (GSW) : Knee expected back 2027-01-02
       T.Eason (HOU) : Thigh expected back 2027-01-01
@@ -1146,6 +1146,8 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       C.Holmgren (OKC) : Knee expected back 2027-01-07
   statut i | chances ce Gameday 75 | prochain 0 : 1 joueurs
       G.Vincent (SAC) : Knee expected back 2027-01-15
+  statut d | chances ce Gameday None | prochain 75 : 1 joueurs
+      H.Ingram (UTA) : Undisclosed expected back 2027-01-02
 
 ======================================================================
 LIGUE FIRST TEAM

@@ -375,8 +375,13 @@
   "a": "2026-12-30T21:05:43.630122+00:00"
  },
  "68": {
-  "resume": "✅ N.Reid, K.Oubre Jr., K.Ware, D.Acuff Jr., V.Wembanyama\n🔁 C.Murray-Boyles→N.Reid, J.McDaniels→K.Ware\n⭐ Capitaine : non, garder pour Day 5 (V.Wembanyama)\n⚠️ Transfert à faire avant cette deadline : C.Murray-Boyles → N.Reid\n⚠️ Transfert à faire avant cette deadline : J.McDaniels → K.Ware\n⚠️ B.Scheierman est titulaire mais BOS ne joue pas ce soir\n⚠️ A.Thompson est titulaire mais DET ne joue pas ce soir\n⚠️ Y.Lendeborg est titulaire mais GSW ne joue pas ce soir\n⚠️ C.Murray-Boyles est titulaire mais TOR ne joue pas ce soir\n⚠️ D.Acuff Jr. joue ce soir mais est sur ton banc (conseillé titulaire)\n⚠️ V.Wembanyama joue ce soir mais est sur ton banc (conseillé titulaire)",
-  "resume_envoye": "✅ N.Reid, K.Oubre Jr., K.Ware, D.Acuff Jr., V.Wembanyama\n🔁 C.Murray-Boyles→N.Reid, J.McDaniels→K.Ware\n⭐ Capitaine : non, garder pour Day 5 (V.Wembanyama)\n⚠️ Transfert à faire avant cette deadline : C.Murray-Boyles → N.Reid\n⚠️ Transfert à faire avant cette deadline : J.McDaniels → K.Ware\n⚠️ B.Scheierman est titulaire mais BOS ne joue pas ce soir\n⚠️ A.Thompson est titulaire mais DET ne joue pas ce soir\n⚠️ Y.Lendeborg est titulaire mais GSW ne joue pas ce soir\n⚠️ C.Murray-Boyles est titulaire mais TOR ne joue pas ce soir\n⚠️ D.Acuff Jr. joue ce soir mais est sur ton banc (conseillé titulaire)\n⚠️ V.Wembanyama joue ce soir mais est sur ton banc (conseillé titulaire)",
-  "a": "2026-12-31T15:05:16.464775+00:00"
+  "resume": "✅ N.Reid, K.Oubre Jr., K.Ware, D.Acuff Jr., V.Wembanyama\n🔁 J.McDaniels→N.Reid, C.Murray-Boyles→K.Ware\n⭐ Capitaine : non, garder pour Day 5 (V.Wembanyama)\n⚠️ Transfert à faire avant cette deadline : J.McDaniels → N.Reid\n⚠️ Transfert à faire avant cette deadline : C.Murray-Boyles → K.Ware\n⚠️ Capitaine activé ce soir alors que le conseil est de le garder pour le Day 5 (V.Wembanyama)",
+  "resume_envoye": "✅ N.Reid, K.Oubre Jr., K.Ware, D.Acuff Jr., V.Wembanyama\n🔁 J.McDaniels→N.Reid, C.Murray-Boyles→K.Ware\n⭐ Capitaine : non, garder pour Day 5 (V.Wembanyama)\n⚠️ Transfert à faire avant cette deadline : J.McDaniels → N.Reid\n⚠️ Transfert à faire avant cette deadline : C.Murray-Boyles → K.Ware\n⚠️ Capitaine activé ce soir alors que le conseil est de le garder pour le Day 5 (V.Wembanyama)",
+  "a": "2026-12-31T15:05:16.464775+00:00",
+  "c": [
+   "Transfert à faire avant cette deadline : J.McDaniels → N.Reid",
+   "Transfert à faire avant cette deadline : C.Murray-Boyles → K.Ware",
+   "Capitaine activé ce soir alors que le conseil est de le garder pour le Day 5 (V.Wembanyama)"
+  ]
  }
 }
