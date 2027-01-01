@@ -3568,7 +3568,7 @@
 "presence": 0.57,
 "age": 31,
 "min_proj": 27.7,
-"rang_poste": 8,
+"rang_poste": 6,
 "poste_espn": "C",
 "devant": [
 "Alex Sarr",
@@ -11721,12 +11721,12 @@
 "b2b_presence": 0.79,
 "presence": 0.82,
 "age": 25,
-"rang_poste": 7,
-"poste_espn": "SF",
+"rang_poste": 5,
+"poste_espn": "C",
 "devant": [
-"AJ Dybantsa",
-"Bilal Coulibaly",
-"Will Riley"
+"Alex Sarr",
+"Deandre Ayton",
+"Draymond Green"
 ],
 "presaison_matchs": 4,
 "presaison_min": 14.5
@@ -11962,7 +11962,7 @@
 "malus_b2b": 1.022,
 "age": 22,
 "b2b_n": 0,
-"rang_poste": 5,
+"rang_poste": 4,
 "poste_espn": "C",
 "devant": [
 "Alex Sarr",
@@ -12008,6 +12008,6 @@
 "_source": "saison régulière 2025-26 (ESPN), mis à jour le 20/10/2026"
 },
 "roles": {
-"_source": "ESPN (hiérarchie + présaison), mis à jour le 01/01/2027"
+"_source": "ESPN (hiérarchie + présaison), mis à jour le 02/01/2027"
 }
 }
