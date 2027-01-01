@@ -1094,10 +1094,10 @@ CALIBRATION DU MODÈLE (points réels / points attendus, par rang)
   rang 3+  : 4948 joueurs-matchs | réel   25315 / attendu   20238 = 1.25 → facteur appliqué 1.150
   rang ?   : 1053 joueurs-matchs | réel    3489 / attendu    3965 = 0.88 → facteur appliqué 0.891
 Erreur restante du modèle par tranche de prix (après la calibration par rang) :
-  10-15 M$  : 2482 joueurs-matchs | réel   78313 / attendu   73759 = 1.06 → facteur appliqué 1.061
-  7-10 M$   : 3548 joueurs-matchs | réel   73560 / attendu   69665 = 1.06 → facteur appliqué 1.056
-  < 7 M$    : 7645 joueurs-matchs | réel   55369 / attendu   50630 = 1.09 → facteur appliqué 1.093
-  ≥ 15 M$   :  768 joueurs-matchs | réel   35190 / attendu   32530 = 1.08 → facteur appliqué 1.081
+  10-15 M$  : 2482 joueurs-matchs | réel   78313 / attendu   73771 = 1.06 → facteur appliqué 1.061
+  7-10 M$   : 3548 joueurs-matchs | réel   73560 / attendu   69681 = 1.06 → facteur appliqué 1.055
+  < 7 M$    : 7645 joueurs-matchs | réel   55369 / attendu   50643 = 1.09 → facteur appliqué 1.093
+  ≥ 15 M$   :  768 joueurs-matchs | réel   35190 / attendu   32535 = 1.08 → facteur appliqué 1.081
 
 Vérification du barème (points du jeu vs formule des projections) :
   Statistiques fournies par le jeu : ['assists', 'blocks', 'can_auto_sub_in', 'can_auto_sub_out', 'in_dreamteam', 'minutes', 'played', 'points_scored', 'rebounds', 'steals', 'total_points']
@@ -1132,17 +1132,17 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Enaruna (CLE) : -
       R.Minix (CLE) : -
       J.Poulakidas (DAL) : -
-  statut d | chances ce Gameday 75 | prochain 75 : 10 joueurs
-      T.Awaka (CHI) : Shoulder expected back 2027-01-01
-      C.Flagg (DAL) : Arm expected back 2027-01-01
-      U.Onyenso (DET) : Knee expected back 2026-12-31
-      J.Phillips (HOU) : Hamstring expected back 2027-01-02
-  statut i | chances ce Gameday 100 | prochain 25 : 9 joueurs
+  statut i | chances ce Gameday 100 | prochain 25 : 11 joueurs
       J.Landale (ATL) : Knee expected back 2027-01-02
       W.Kessler (LAL) : Illness expected back 2027-01-02
       T.Hardaway Jr. (MIA) : Illness expected back 2027-01-02
       Z.Williamson (NOP) : Back expected back 2027-01-02
-  statut d | chances ce Gameday 100 | prochain 75 : 7 joueurs
+  statut d | chances ce Gameday 75 | prochain 75 : 10 joueurs
+      T.Awaka (CHI) : Shoulder expected back 2027-01-01
+      C.Flagg (DAL) : Arm expected back 2027-01-01
+      U.Onyenso (DET) : Knee expected back 2027-01-02
+      J.Phillips (HOU) : Hamstring expected back 2027-01-02
+  statut d | chances ce Gameday 100 | prochain 75 : 8 joueurs
       J.Tatum (BOS) : Rest expected back 2027-01-01
       M.Robinson (BOS) : Rest expected back 2027-01-01
       D.Gafford (DAL) : Knee expected back 2027-01-01
@@ -1152,15 +1152,14 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Lawal (DAL) : Ankle expected back 2027-01-02
       J.Hayes (UTA) : Knee expected back 2027-01-02
       J.Nurkic (UTA) : Foot expected back 2027-01-02
-  statut i | chances ce Gameday 75 | prochain 25 : 2 joueurs
+  statut i | chances ce Gameday 75 | prochain 25 : 3 joueurs
+      B.Miller (LAC) : Foot expected back 2027-01-03
       M.Porter Jr. (NOP) : Illness expected back 2027-01-02
       D.Hunter (SAC) : Hip expected back 2027-01-02
   statut u | chances ce Gameday 25 | prochain 25 : 1 joueurs
       D.DeRozan (DEN) : Personal expected back 2027-01-02
   statut i | chances ce Gameday 75 | prochain 0 : 1 joueurs
       B.Podziemski (GSW) : Oblique expected back 2027-01-15
-  statut i | chances ce Gameday 75 | prochain 75 : 1 joueurs
-      B.Miller (LAC) : Foot expected back 2027-01-01
   statut i | chances ce Gameday None | prochain 75 : 1 joueurs
       A.Bailey (UTA) : Hip expected back 2027-01-02
 
