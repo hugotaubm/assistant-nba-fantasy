@@ -1107,11 +1107,11 @@ Vérification du barème (points du jeu vs formule des projections) :
 ======================================================================
 STATUTS DU JEU (joueurs non disponibles à 100 %)
 ======================================================================
-  statut i | chances ce Gameday 25 | prochain 25 : 48 joueurs
-      D.Carter (BOS) : Wrist expected back 2027-01-01
+  statut i | chances ce Gameday 25 | prochain 25 : 47 joueurs
       G.Williams (CHA) : Personal expected back 2027-01-02
       J.Smith (CHI) : Calf expected back 2027-01-04
       J.Tyson (CLE) : Ankle expected back 2027-01-07
+      D.Lively II (DAL) : Foot expected back 2027-01-04
   statut u | chances ce Gameday None | prochain None : 46 joueurs
       T.DeVries (BOS) : -
       M.Uzan (BOS) : -
@@ -1122,7 +1122,7 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       K.Gilbert (ATL) : Knee expected back 2027-01-01
       H.Veesaar (ATL) : Knee expected back 2027-07-01
       N.Traore (BKN) : Hamstring expected back 2027-01-27
-  statut i | chances ce Gameday 0 | prochain 0 : 28 joueurs
+  statut i | chances ce Gameday 0 | prochain 0 : 27 joueurs
       J.Johnson (ATL) : Ankle expected back 2027-01-07
       M.Gueye (ATL) : Foot expected back 2027-01-11
       A.Wiggins (ATL) : Achilles expected back 2027-01-07
@@ -1142,24 +1142,29 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       C.Flagg (DAL) : Arm expected back 2027-01-01
       U.Onyenso (DET) : Knee expected back 2027-01-02
       J.Phillips (HOU) : Hamstring expected back 2027-01-02
-  statut d | chances ce Gameday 100 | prochain 75 : 8 joueurs
-      J.Tatum (BOS) : Rest expected back 2027-01-01
-      M.Robinson (BOS) : Rest expected back 2027-01-01
+  statut d | chances ce Gameday 100 | prochain 75 : 6 joueurs
       D.Gafford (DAL) : Knee expected back 2027-01-01
       C.Martin (DAL) : Ankle expected back 2027-01-01
-  statut i | chances ce Gameday 25 | prochain 75 : 4 joueurs
+      M.Smart (HOU) : Illness expected back 2027-01-01
+      K.Caldwell-Pope (PHI) : Toe expected back 2027-01-01
+  statut i | chances ce Gameday 25 | prochain 75 : 5 joueurs
+      D.Carter (BOS) : Wrist expected back 2027-01-02
       K.Irving (DAL) : Knee expected back 2027-01-02
       T.Lawal (DAL) : Ankle expected back 2027-01-02
       J.Hayes (UTA) : Knee expected back 2027-01-02
-      J.Nurkic (UTA) : Foot expected back 2027-01-02
   statut i | chances ce Gameday 75 | prochain 25 : 3 joueurs
       B.Miller (LAC) : Foot expected back 2027-01-03
       M.Porter Jr. (NOP) : Illness expected back 2027-01-02
       D.Hunter (SAC) : Hip expected back 2027-01-02
+  statut i | chances ce Gameday 100 | prochain 75 : 2 joueurs
+      J.Tatum (BOS) : Rest expected back 2027-01-02
+      M.Robinson (BOS) : Rest expected back 2027-01-02
   statut u | chances ce Gameday 25 | prochain 25 : 1 joueurs
       D.DeRozan (DEN) : Personal expected back 2027-01-02
   statut i | chances ce Gameday 75 | prochain 0 : 1 joueurs
       B.Podziemski (GSW) : Oblique expected back 2027-01-15
+  statut d | chances ce Gameday 0 | prochain 75 : 1 joueurs
+      R.Saunders (MEM) : Knee expected back 2027-01-02
   statut i | chances ce Gameday None | prochain 75 : 1 joueurs
       A.Bailey (UTA) : Hip expected back 2027-01-02
 

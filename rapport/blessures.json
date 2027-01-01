@@ -1,5 +1,5 @@
 {
- "lu": "2027-01-01T19:08:06.929837+00:00",
+ "lu": "2027-01-01T20:40:31.849857+00:00",
  "joueurs": {
   "jock landale": {
    "nom": "Jock Landale",
@@ -55,31 +55,31 @@
    "commentaire": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
    "date": "2026-09-21"
   },
-  "mitchell robinson": {
-   "nom": "Mitchell Robinson",
-   "statut": "Day-To-Day",
-   "blessure": "Other Rest",
-   "retour_espn": "2027-01-01",
-   "retour_commentaire": null,
-   "commentaire": "Robinson (rest) is listed as questionable for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
-   "date": "2027-01-01"
-  },
   "devin carter": {
    "nom": "Devin Carter",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Right Arm Wrist",
-   "retour_espn": "2027-01-01",
+   "retour_espn": "2027-01-02",
    "retour_commentaire": null,
-   "commentaire": "Carter (wrist) is listed as doubtful for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
+   "commentaire": "Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports.",
+   "date": "2027-01-01"
+  },
+  "mitchell robinson": {
+   "nom": "Mitchell Robinson",
+   "statut": "Out",
+   "blessure": "Other Rest",
+   "retour_espn": "2027-01-02",
+   "retour_commentaire": null,
+   "commentaire": "Robinson (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
    "date": "2027-01-01"
   },
   "jayson tatum": {
    "nom": "Jayson Tatum",
-   "statut": "Day-To-Day",
+   "statut": "Out",
    "blessure": "Other Rest",
-   "retour_espn": "2027-01-01",
+   "retour_espn": "2027-01-02",
    "retour_commentaire": null,
-   "commentaire": "Tatum (rest) is questionable for Friday's game versus Utah, Bobby Krivitsky of Forbes.com reports.",
+   "commentaire": "Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
    "date": "2027-01-01"
   },
   "nolan traore": {
@@ -518,7 +518,7 @@
    "nom": "Richie Saunders",
    "statut": "Out",
    "blessure": "Right Leg Knee",
-   "retour_espn": "2027-01-18",
+   "retour_espn": "2027-01-02",
    "retour_commentaire": null,
    "commentaire": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
    "date": "2026-11-07"
@@ -538,17 +538,17 @@
    "blessure": "Torso Back",
    "retour_espn": "2027-01-01",
    "retour_commentaire": null,
-   "commentaire": "Rollins (lumbar spine spasm) is out for Thursday's game against the Hawks.",
-   "date": "2026-12-31"
+   "commentaire": "Rollins (lumbar spine spasm) is questionable for Friday's game against the 76ers.",
+   "date": "2027-01-01"
   },
   "kyle kuzma": {
    "nom": "Kyle Kuzma",
    "statut": "Out",
    "blessure": "Torso Abdomen",
-   "retour_espn": "2027-01-01",
+   "retour_espn": "2027-01-03",
    "retour_commentaire": null,
-   "commentaire": "Kuzma (right external oblique muscle strain) is out for Thursday's game against the Hawks.",
-   "date": "2026-12-30"
+   "commentaire": "Kuzma (right external oblique muscle strain) is out for Friday's game against the 76ers.",
+   "date": "2027-01-01"
   },
   "jaime jaquez": {
    "nom": "Jaime Jaquez Jr.",

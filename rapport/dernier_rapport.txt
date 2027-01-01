@@ -1,4 +1,4 @@
-Calcul lancé le 01/01/2027 à 20:07:56
+Calcul lancé le 01/01/2027 à 21:40:30
 ----------------------------------------
 Récupération des données…
 Optimisation (jusqu'à deux minutes)…
@@ -7,13 +7,13 @@ Optimisation (jusqu'à deux minutes)…
 === Gameweek 11 — prochaine deadline : Gameweek 11 - Day 5 le ven. 01/01 22h30 (heure de Paris) ===
 Équipe lue depuis : my-team (connecté, à jour en direct) | Banque : 0.0 M$ | Transferts gratuits restants : 0 | Capitaine dispo : non
 
-⭐ All-Star (si c'est bien « budget illimité pour un Gameday, puis retour à ton équipe ») : gain par soir GW11 Day 5 (12 équipes) +43 | GW11 Day 6 (20 équipes) +47 | GW11 Day 7 (16 équipes) +24. Meilleur soir : GW11 Day 6, 272 pts attendus au lieu de 224, avec C.Flagg, L.Doncic, G.Antetokounmpo, S.Gilgeous-Alexander, K.Towns.
+⭐ All-Star (si c'est bien « budget illimité pour un Gameday, puis retour à ton équipe ») : gain par soir GW11 Day 5 (12 équipes) +43 | GW11 Day 6 (20 équipes) +48 | GW11 Day 7 (16 équipes) +24. Meilleur soir : GW11 Day 6, 272 pts attendus au lieu de 224, avec C.Flagg, L.Doncic, G.Antetokounmpo, S.Gilgeous-Alexander, K.Towns.
 🏆 Ligue First Team : 31e sur 649 (+6 depuis le 31/12), 44 pts du rang juste devant, 895 pts du 1er · devant toi, 22 sur 30 ont déjà joué la wildcard de la période en cours (30 en ont joué au moins une depuis le début) et 25 leur All-Star · tes joueurs chez les 30 équipes devant toi : Y.Lendeborg 28, D.Acuff Jr. 28, C.Flagg 26, V.Wembanyama 21, C.Spencer 14, A.Thompson 8, B.Scheierman 5, N.Reid 0, K.Ware 0, K.Oubre Jr. 0
 📅 Jours creux du plan conseillé — semaine suivante : Day 1 1 vide(s), Day 3 1 vide(s) | semaine d'après (Gameweek 13, sans transfert) : 36 matchs pour ton effectif, 3 place(s) vide(s) ; joueurs dispo par jour : 2-7-6-6-5-5-5
 🧩 Combler les 2 place(s) vide(s) de la semaine suivante : impossible avec tes transferts (pas assez de joueurs qui jouent ces jours-là dans ton budget).
 🛡️ Effet adversaire (points fantasy concédés par poste, déjà dans les prévisions) — face aux arrières, les plus perméables : MIA +10 %, MIL +8 %, NOP +7 % ; les plus dures : BOS -10 %, NYK -8 %, DET -7 % | face aux intérieurs, les plus perméables : CHI +8 %, SAC +7 %, ATL +6 % ; les plus dures : SAS -10 %, HOU -8 %, CHA -8 %
 📉 Vont perdre des minutes (retour d'un coéquipier blessé) : K.Williams (OKC) -31 % dès le 07/01 (retour : C.Holmgren) ; C.Martin (DAL) -30 % dès le 04/01 (retour : D.Lively II, P.Washington) ; P.Reed (DET) -29 % dès le 05/01 (retour : J.Collins, T.Prince) ; D.Gafford (DAL) -25 % dès le 04/01 (retour : D.Lively II, P.Washington) ; Jal.Pickett (LAC) -25 % dès le 05/01 (retour : B.Beal, D.Garland) ; P.Dadiet (NYK) -23 % dès le 02/01 (retour : M.Diawara, O.Anunoby) ; S.Merrill (CLE) -19 % dès le 07/01 (retour : J.Tyson) ; D.Mitchell (MIA) -18 % dès le 02/01 (retour : T.Hardaway Jr.)
-📈 Profitent d'une blessure (minutes libérées) : Jal.Pickett (LAC) +60 % sur 1 j. (absent : B.Beal, D.Garland) ; J.McLaughlin (SAS) +60 % sur 2 j. (absent : D.Fox, S.Castle) ; C.Kispert (ATL) +60 % sur 5 j. (absent : A.Newell, J.Johnson, M.Gueye) ; M.Sasser (DAL) +51 % sur 1 j. (absent : J.Howard, K.Irving) ; B.Sensabaugh (UTA) +49 % sur 1 j. (absent : A.Bailey, J.Hayes, J.Nurkic) ; D.Melton (GSW) +47 % sur 4 j. (absent : B.Podziemski, M.Moody) ; J.Clark (MIN) +46 % sur 3 j. (absent : A.Edwards) ; T.McConnell (IND) +45 % sur 4 j. (absent : B.Sheppard, T.Haliburton)
+📈 Profitent d'une blessure (minutes libérées) : Jal.Pickett (LAC) +60 % sur 1 j. (absent : B.Beal, D.Garland) ; J.Sims (MIL) +60 % sur 5 j. (absent : J.Jaquez Jr., K.Kuzma, M.Turner) ; J.McLaughlin (SAS) +60 % sur 2 j. (absent : D.Fox, S.Castle) ; C.Kispert (ATL) +60 % sur 5 j. (absent : A.Newell, J.Johnson, M.Gueye) ; J.Walsh (BOS) +57 % sur 1 j. (absent : J.Tatum, M.Robinson) ; M.Sasser (DAL) +51 % sur 1 j. (absent : J.Howard, K.Irving) ; B.Sensabaugh (UTA) +49 % sur 1 j. (absent : A.Bailey, J.Hayes, J.Nurkic) ; D.Melton (GSW) +47 % sur 4 j. (absent : B.Podziemski, M.Moody)
 ⚠ ALERTES
   - C.Flagg (DAL) : Arm expected back 2027-01-01 | ESPN (Day-To-Day) : Flagg (arm) is listed as doubtful for Friday's game against the Rockets. (chance de jouer 85 %)
 
@@ -30,13 +30,13 @@ Optimisation (jusqu'à deux minutes)…
 
 ▶ TES JOUEURS, DU MOINS UTILE AU PLUS UTILE (points attendus ; semaine suivante pondérée × 0.8)
   V.Wembanyama (SAS)           19.7 M$ | 68.3 pts/match, fiabilité 0.89 | cette semaine 2 m.  130 pts | suivante 3 m.  184 pts | 14.1 pts/M$
-  K.Oubre Jr. (IND)             7.9 M$ | 25.9 pts/match, fiabilité 0.93 | cette semaine 1 m.   30 pts | suivante 4 m.  111 pts | 15.0 pts/M$
+  K.Oubre Jr. (IND)             7.9 M$ | 25.8 pts/match, fiabilité 0.93 | cette semaine 1 m.   30 pts | suivante 4 m.  110 pts | 15.0 pts/M$
   B.Scheierman (BOS)            5.0 M$ | 18.3 pts/match, fiabilité 0.96 | cette semaine 2 m.   37 pts | suivante 3 m.   55 pts | 16.1 pts/M$
-  Y.Lendeborg (GSW)             8.1 M$ | 41.9 pts/match, fiabilité 0.99 | cette semaine 1 m.   46 pts | suivante 3 m.  141 pts | 19.6 pts/M$
+  Y.Lendeborg (GSW)             8.1 M$ | 41.9 pts/match, fiabilité 0.99 | cette semaine 1 m.   46 pts | suivante 3 m.  140 pts | 19.6 pts/M$
   N.Reid (CHA)                 10.5 M$ | 43.2 pts/match, fiabilité 0.97 | cette semaine 2 m.   79 pts | suivante 4 m.  162 pts | 19.9 pts/M$
   K.Ware (MIL)                  9.3 M$ | 42.3 pts/match, fiabilité 0.99 | cette semaine 2 m.   84 pts | suivante 3 m.  129 pts | 20.1 pts/M$
   C.Flagg (DAL)                15.1 M$ | 72.5 pts/match, fiabilité 0.96 | cette semaine 2 m.  107 pts | suivante 4 m.  269 pts | 21.3 pts/M$
-  C.Spencer (MEM)               7.7 M$ | 42.8 pts/match, fiabilité 0.99 | cette semaine 1 m.   41 pts | suivante 4 m.  169 pts | 22.8 pts/M$
+  C.Spencer (MEM)               7.7 M$ | 42.7 pts/match, fiabilité 0.99 | cette semaine 1 m.   41 pts | suivante 4 m.  168 pts | 22.8 pts/M$
   A.Thompson (DET)             10.4 M$ | 42.2 pts/match, fiabilité 0.96 | cette semaine 2 m.   98 pts | suivante 4 m.  201 pts | 24.9 pts/M$
   D.Acuff Jr. (SAC)             8.8 M$ | 46.7 pts/match, fiabilité 0.99 | cette semaine 2 m.   98 pts | suivante 4 m.  192 pts | 28.6 pts/M$
 
@@ -59,4 +59,4 @@ Sources : joueurs = en ligne, calendrier (fantasy) = en ligne, calendrier (NBA) 
 
 Rapport enregistré : /home/runner/work/assistant-nba-fantasy/assistant-nba-fantasy/rapport.html
 ----------------------------------------
-Terminé le 01/01/2027 à 20:08:26 (code de sortie : 0)
+Terminé le 01/01/2027 à 21:40:58 (code de sortie : 0)
