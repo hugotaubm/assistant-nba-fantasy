@@ -1,75 +1,63 @@
-Calcul lancé le 31/12/2026 à 17:42:05
+Calcul lancé le 01/01/2027 à 12:00:24
 ----------------------------------------
 Récupération des données…
 Optimisation (jusqu'à deux minutes)…
-  (force des conseils : 230 s)
+  (force des conseils : 0 s)
 
-=== Gameweek 11 — prochaine deadline : Gameweek 11 - Day 4 le jeu. 31/12 18h30 (heure de Paris) ===
-Équipe lue depuis : my-team (connecté, à jour en direct) | Banque : 0.1 M$ | Transferts gratuits restants : 2 | Capitaine dispo : oui
+=== Gameweek 11 — prochaine deadline : Gameweek 11 - Day 5 le ven. 01/01 22h30 (heure de Paris) ===
+Équipe lue depuis : my-team (connecté, à jour en direct) | Banque : 0.0 M$ | Transferts gratuits restants : 0 | Capitaine dispo : non
 
-⚠ À CORRIGER SUR LE SITE AVANT LA DEADLINE
-  - Transfert à faire avant cette deadline : J.McDaniels → N.Reid
-  - Transfert à faire avant cette deadline : C.Murray-Boyles → K.Ware
-  - Capitaine activé ce soir alors que le conseil est de le garder pour le Day 5 (V.Wembanyama)
-
-Changements depuis le calcul de 16h52 : nouveau transfert C.Murray-Boyles → K.Ware, nouveau transfert J.McDaniels → N.Reid, plus de transfert J.McDaniels → K.Ware, plus de transfert C.Murray-Boyles → N.Reid. Raison probable : pas de nouvelle info : simple écart entre plans presque équivalents.
-(Conseil précédent conservé : le nouveau plan ne gagnait que -0 pts.)
-⭐ All-Star (si c'est bien « budget illimité pour un Gameday, puis retour à ton équipe ») : gain par soir GW11 Day 4 (18 équipes) +48 | GW11 Day 5 (12 équipes) -18 | GW11 Day 6 (20 équipes) +36 | GW11 Day 7 (16 équipes) +18. Meilleur soir : GW11 Day 4, 268 pts attendus au lieu de 220, avec V.Wembanyama, S.Gilgeous-Alexander, L.Doncic, D.Daniels, G.Antetokounmpo.
-🏆 Ligue First Team : 37e sur 649, 40 pts du rang juste devant, 1054 pts du 1er · devant toi, 24 sur 36 ont déjà joué la wildcard de la période en cours (36 en ont joué au moins une depuis le début) et 30 leur All-Star · tes joueurs chez les 36 équipes devant toi : Y.Lendeborg 34, D.Acuff Jr. 33, C.Flagg 32, V.Wembanyama 26, C.Murray-Boyles 23, C.Spencer 20, A.Thompson 12, B.Scheierman 6, J.McDaniels 1, K.Oubre Jr. 0
+Changements depuis le calcul de 17h47 : plus de transfert C.Murray-Boyles → K.Ware, plus de transfert J.McDaniels → N.Reid. Raison probable : pas de nouvelle info : simple écart entre plans presque équivalents.
+⭐ All-Star (si c'est bien « budget illimité pour un Gameday, puis retour à ton équipe ») : gain par soir GW11 Day 5 (12 équipes) +42 | GW11 Day 6 (20 équipes) +47 | GW11 Day 7 (16 équipes) +24. Meilleur soir : GW11 Day 6, 271 pts attendus au lieu de 224, avec C.Flagg, L.Doncic, G.Antetokounmpo, K.Towns, S.Gilgeous-Alexander.
+🏆 Ligue First Team : 37e sur 649, 40 pts du rang juste devant, 1054 pts du 1er · devant toi, 24 sur 36 ont déjà joué la wildcard de la période en cours (36 en ont joué au moins une depuis le début) et 30 leur All-Star · tes joueurs chez les 36 équipes devant toi : Y.Lendeborg 34, D.Acuff Jr. 33, C.Flagg 32, V.Wembanyama 26, C.Spencer 20, A.Thompson 12, B.Scheierman 6, K.Ware 1, N.Reid 0, K.Oubre Jr. 0
 📅 Jours creux du plan conseillé — semaine suivante : Day 1 1 vide(s), Day 3 1 vide(s) | semaine d'après (Gameweek 13, sans transfert) : 36 matchs pour ton effectif, 3 place(s) vide(s) ; joueurs dispo par jour : 2-7-6-6-5-5-5
-🧩 Combler les 2 place(s) vide(s) de la semaine suivante est possible : Day 6 : V.Wembanyama → K.Towns ; Day 7 : B.Scheierman → J.Holiday ; Day 1 : J.McDaniels → M.Buzelis ; Day 3 : C.Murray-Boyles → A.Nesmith. Semaine suivante +7 pts, au total -80 pts par rapport au plan conseillé (cette semaine + suivante pondérée).
-🛡️ Effet adversaire (points fantasy concédés par poste, déjà dans les prévisions) — face aux arrières, les plus perméables : MIA +10 %, MIL +7 %, LAL +6 % ; les plus dures : BOS -10 %, NYK -9 %, DET -7 % | face aux intérieurs, les plus perméables : CHI +8 %, SAC +6 %, ATL +6 % ; les plus dures : SAS -10 %, CHA -8 %, HOU -8 %
-📉 Vont perdre des minutes (retour d'un coéquipier blessé) : C.Martin (DAL) -33 % dès le 01/01 (retour : C.Flagg, D.Lively II, P.Washington) ; K.Williams (OKC) -32 % dès le 07/01 (retour : C.Holmgren) ; P.Reed (DET) -29 % dès le 05/01 (retour : J.Collins, T.Prince) ; D.Gafford (DAL) -28 % dès le 01/01 (retour : C.Flagg, D.Lively II, P.Washington) ; J.Walter (TOR) -26 % dès le 01/01 (retour : I.Quickley) ; S.Merrill (CLE) -19 % dès le 07/01 (retour : J.Tyson) ; Jal.Pickett (LAC) -19 % dès le 05/01 (retour : B.Beal) ; T.da Silva (ORL) -19 % dès le 05/01 (retour : F.Wagner, J.Isaac, P.Banchero)
-📈 Profitent d'une blessure (minutes libérées) : J.Sims (MIL) +60 % sur 6 j. (absent : J.Jaquez Jr., K.Kuzma, M.Turner) ; C.Kispert (ATL) +50 % sur 4 j. (absent : A.Newell, J.Johnson, M.Gueye) ; M.Bagley III (DEN) +50 % sur 1 j. (absent : D.Jones Jr., R.Hachimura) ; J.Clark (MIN) +46 % sur 3 j. (absent : A.Edwards) ; N.Ament (MIL) +46 % sur 3 j. (absent : J.Jaquez Jr., K.Kuzma, M.Turner) ; T.McConnell (IND) +45 % sur 5 j. (absent : B.Sheppard, T.Haliburton) ; I.Collier (UTA) +45 % sur 2 j. (absent : D.Peterson, J.Green) ; D.DiVincenzo (MIN) +42 % sur 6 j. (absent : A.Edwards, B.Hyland, J.Clark, T.Shannon Jr.)
+🧩 Combler les 2 place(s) vide(s) de la semaine suivante : impossible avec tes transferts (pas assez de joueurs qui jouent ces jours-là dans ton budget).
+🛡️ Effet adversaire (points fantasy concédés par poste, déjà dans les prévisions) — face aux arrières, les plus perméables : MIA +10 %, MIL +8 %, NOP +7 % ; les plus dures : BOS -10 %, NYK -8 %, DET -7 % | face aux intérieurs, les plus perméables : CHI +8 %, SAC +7 %, ATL +6 % ; les plus dures : SAS -10 %, HOU -8 %, CHA -8 %
+📉 Vont perdre des minutes (retour d'un coéquipier blessé) : K.Williams (OKC) -31 % dès le 07/01 (retour : C.Holmgren) ; C.Martin (DAL) -30 % dès le 04/01 (retour : D.Lively II, P.Washington) ; P.Reed (DET) -29 % dès le 05/01 (retour : J.Collins, T.Prince) ; D.Gafford (DAL) -25 % dès le 04/01 (retour : D.Lively II, P.Washington) ; Jal.Pickett (LAC) -24 % dès le 05/01 (retour : B.Beal) ; P.Dadiet (NYK) -23 % dès le 02/01 (retour : M.Diawara, O.Anunoby) ; S.Merrill (CLE) -19 % dès le 07/01 (retour : J.Tyson) ; D.Mitchell (MIA) -18 % dès le 02/01 (retour : T.Hardaway Jr.)
+📈 Profitent d'une blessure (minutes libérées) : C.Kispert (ATL) +60 % sur 5 j. (absent : A.Newell, J.Johnson, M.Gueye) ; M.Sasser (DAL) +51 % sur 1 j. (absent : J.Howard, K.Irving) ; B.Sensabaugh (UTA) +49 % sur 1 j. (absent : A.Bailey, J.Hayes, J.Nurkic) ; D.Melton (GSW) +47 % sur 4 j. (absent : B.Podziemski, M.Moody) ; J.Clark (MIN) +46 % sur 3 j. (absent : A.Edwards) ; T.McConnell (IND) +45 % sur 4 j. (absent : B.Sheppard, T.Haliburton) ; I.Collier (UTA) +45 % sur 2 j. (absent : D.Peterson, J.Green) ; J.Sims (MIL) +44 % sur 5 j. (absent : J.Jaquez Jr., M.Turner)
 ⚠ ALERTES
-  - C.Flagg (DAL) : Arm expected back 2027-01-01 | ESPN (Day-To-Day) : Flagg is expected to "miss the start of 2027" due to a muscle strain/deep bruise in his right arm, per NBA reporter Marc Stein. (chance de jouer 85 %)
+  - C.Flagg (DAL) : Arm expected back 2027-01-01 | ESPN (Day-To-Day) : Flagg (arm) is listed as doubtful for Friday's game against the Rockets. (chance de jouer 85 %)
 
 ▶ CINQ DE DÉPART POUR LE PROCHAIN GAMEDAY
-  BC  K.Oubre Jr. (IND)            proj. 28.0
-  BC  D.Acuff Jr. (SAC)            proj. 48.3
-  FC  N.Reid (CHA)                 proj. 44.7
-  FC  K.Ware (MIL)                 proj. 38.7
+  BC  B.Scheierman (BOS)           proj. 18.2
+  BC  A.Thompson (DET)             proj. 42.2
+  FC  C.Flagg (DAL)                proj. 72.3
+  FC  K.Ware (MIL)                 proj. 42.3
   FC  V.Wembanyama (SAS)           proj. 68.1
 
 ▶ TRANSFERTS
-  Avant la deadline de Gameweek 11 - Day 4 (jeu. 31/12 18h30) ← MAINTENANT :
-  - Vendre J.McDaniels (MIN)          → Acheter N.Reid (CHA) (10.5 M$, proj. 44.7)  [🟢 Fort : +79 pts vs garder J.McDaniels · plan B à 60 pts]
-  - Vendre C.Murray-Boyles (TOR)      → Acheter K.Ware (MIL) (9.3 M$, proj. 38.7)  [🟢 Fort : +63 pts vs garder C.Murray-Boyles · plan B à 12 pts]
-  Gain attendu (cette semaine + suivante pondérée) : +187 pts vs ne rien faire
-  Relance l'assistant avant chaque deadline : le conseil est recalculé avec les dernières blessures.
+  Aucun transfert recommandé cette semaine (gain attendu trop faible).
   Prévu la semaine suivante (indicatif) : Day 1 : B.Scheierman→J.Holiday, V.Wembanyama→K.Towns
 
 ▶ TES JOUEURS, DU MOINS UTILE AU PLUS UTILE (points attendus ; semaine suivante pondérée × 0.8)
+  V.Wembanyama (SAS)           19.7 M$ | 68.1 pts/match, fiabilité 0.89 | cette semaine 2 m.  130 pts | suivante 3 m.  183 pts | 14.0 pts/M$
+  K.Oubre Jr. (IND)             7.9 M$ | 25.8 pts/match, fiabilité 0.93 | cette semaine 1 m.   30 pts | suivante 4 m.  110 pts | 15.0 pts/M$
   B.Scheierman (BOS)            5.0 M$ | 18.2 pts/match, fiabilité 0.96 | cette semaine 2 m.   37 pts | suivante 3 m.   54 pts | 16.0 pts/M$
-  V.Wembanyama (SAS)           19.7 M$ | 68.1 pts/match, fiabilité 0.88 | cette semaine 3 m.  189 pts | suivante 3 m.  183 pts | 17.0 pts/M$
-  J.McDaniels (MIN)            10.9 M$ | 37.3 pts/match, fiabilité 0.97 | cette semaine 3 m.  112 pts | suivante 3 m.  114 pts | 18.6 pts/M$
-  K.Oubre Jr. (IND)             7.9 M$ | 28.0 pts/match, fiabilité 0.93 | cette semaine 2 m.   61 pts | suivante 4 m.  116 pts | 19.5 pts/M$
-  Y.Lendeborg (GSW)             8.1 M$ | 41.9 pts/match, fiabilité 0.99 | cette semaine 1 m.   46 pts | suivante 3 m.  140 pts | 19.6 pts/M$
-  C.Murray-Boyles (TOR)         9.0 M$ | 40.2 pts/match, fiabilité 0.82 | cette semaine 2 m.   77 pts | suivante 4 m.  142 pts | 21.1 pts/M$
-  C.Flagg (DAL)                15.1 M$ | 72.3 pts/match, fiabilité 0.96 | cette semaine 2 m.  113 pts | suivante 4 m.  272 pts | 21.9 pts/M$
-  C.Spencer (MEM)               7.7 M$ | 42.7 pts/match, fiabilité 0.99 | cette semaine 1 m.   41 pts | suivante 4 m.  169 pts | 22.8 pts/M$
-  A.Thompson (DET)             10.4 M$ | 42.2 pts/match, fiabilité 0.96 | cette semaine 2 m.   99 pts | suivante 4 m.  201 pts | 24.9 pts/M$
-  D.Acuff Jr. (SAC)             8.8 M$ | 48.3 pts/match, fiabilité 0.99 | cette semaine 3 m.  143 pts | suivante 4 m.  185 pts | 33.0 pts/M$
+  Y.Lendeborg (GSW)             8.1 M$ | 41.9 pts/match, fiabilité 0.99 | cette semaine 1 m.   46 pts | suivante 3 m.  140 pts | 19.5 pts/M$
+  N.Reid (CHA)                 10.5 M$ | 43.2 pts/match, fiabilité 0.97 | cette semaine 2 m.   79 pts | suivante 4 m.  162 pts | 19.9 pts/M$
+  K.Ware (MIL)                  9.3 M$ | 42.3 pts/match, fiabilité 0.99 | cette semaine 2 m.   84 pts | suivante 3 m.  129 pts | 20.1 pts/M$
+  C.Flagg (DAL)                15.1 M$ | 72.3 pts/match, fiabilité 0.96 | cette semaine 2 m.  106 pts | suivante 4 m.  268 pts | 21.3 pts/M$
+  C.Spencer (MEM)               7.7 M$ | 42.7 pts/match, fiabilité 0.99 | cette semaine 1 m.   40 pts | suivante 4 m.  168 pts | 22.7 pts/M$
+  A.Thompson (DET)             10.4 M$ | 42.2 pts/match, fiabilité 0.96 | cette semaine 2 m.   98 pts | suivante 4 m.  201 pts | 24.9 pts/M$
+  D.Acuff Jr. (SAC)             8.8 M$ | 46.6 pts/match, fiabilité 0.99 | cette semaine 2 m.   98 pts | suivante 4 m.  191 pts | 28.5 pts/M$
 
 ▶ PLAN JOUR PAR JOUR (cette Gameweek)
-  Day 4  deadline jeu. 31/12 18h30 : N.Reid, K.Oubre Jr., K.Ware, D.Acuff Jr., V.Wembanyama  [~220 pts] ← après J.McDaniels→N.Reid, C.Murray-Boyles→K.Ware
-  Day 5  deadline ven. 01/01 22h30 : B.Scheierman, C.Flagg, A.Thompson, K.Ware (B2B), V.Wembanyama (C) (B2B)  [~294 pts]
-  Day 6  deadline sam. 02/01 18h30 : N.Reid, C.Flagg (B2B), Y.Lendeborg, K.Oubre Jr., D.Acuff Jr.  [~227 pts]
-  Day 7  deadline dim. 03/01 22h30 : N.Reid (B2B), A.Thompson, C.Spencer, D.Acuff Jr. (B2B), V.Wembanyama  [~241 pts]
+  Day 5  deadline ven. 01/01 22h30 : B.Scheierman, C.Flagg, A.Thompson, K.Ware (B2B), V.Wembanyama (B2B)  [~226 pts]
+  Day 6  deadline sam. 02/01 18h30 : N.Reid, C.Flagg (B2B), Y.Lendeborg, K.Oubre Jr., D.Acuff Jr.  [~224 pts]
+  Day 7  deadline dim. 03/01 22h30 : A.Thompson, C.Spencer, K.Ware, D.Acuff Jr. (B2B), V.Wembanyama  [~241 pts]
 
 ▶ SEMAINE SUIVANTE, JOUR PAR JOUR (indicatif, avec les transferts prévus) : 2 place(s) vide(s) au total
-  Day 1  deadline mar. 05/01 00h30 : C.Flagg (C), K.Oubre Jr., K.Towns, J.Holiday  (1 place(s) vide(s))  [~247 pts] ← après B.Scheierman→J.Holiday, V.Wembanyama→K.Towns
-  Day 2  deadline mer. 06/01 00h30 : N.Reid, A.Thompson, C.Spencer, K.Ware, D.Acuff Jr.  [~227 pts]
-  Day 3  deadline jeu. 07/01 01h00 : Y.Lendeborg, K.Oubre Jr., K.Towns, J.Holiday  (1 place(s) vide(s))  [~153 pts]
-  Day 4  deadline ven. 08/01 00h30 : N.Reid, C.Flagg, A.Thompson, Y.Lendeborg (B2B), D.Acuff Jr.  [~259 pts]
-  Day 5  deadline sam. 09/01 00h30 : C.Flagg (B2B), A.Thompson (B2B), C.Spencer (B2B), K.Towns, D.Acuff Jr. (B2B)  [~245 pts]
+  Day 1  deadline mar. 05/01 00h30 : C.Flagg (C), K.Oubre Jr., K.Towns, J.Holiday  (1 place(s) vide(s))  [~245 pts] ← après B.Scheierman→J.Holiday, V.Wembanyama→K.Towns
+  Day 2  deadline mer. 06/01 00h30 : N.Reid, A.Thompson, C.Spencer, K.Ware, D.Acuff Jr.  [~230 pts]
+  Day 3  deadline jeu. 07/01 01h00 : Y.Lendeborg, K.Oubre Jr., K.Towns, J.Holiday  (1 place(s) vide(s))  [~154 pts]
+  Day 4  deadline ven. 08/01 00h30 : C.Flagg, A.Thompson, Y.Lendeborg (B2B), K.Ware, D.Acuff Jr.  [~259 pts]
+  Day 5  deadline sam. 09/01 00h30 : C.Flagg (B2B), A.Thompson (B2B), C.Spencer (B2B), K.Towns, D.Acuff Jr. (B2B)  [~249 pts]
   Day 6  deadline sam. 09/01 22h30 : N.Reid, Y.Lendeborg, K.Oubre Jr., K.Ware, J.Holiday  [~182 pts]
-  Day 7  deadline dim. 10/01 20h30 : N.Reid (B2B), C.Flagg, A.Thompson, C.Spencer, D.Acuff Jr.  [~249 pts]
-  → Garde ton capitaine pour Gameweek 11 - Day 5 (V.Wembanyama (SAS)).  [⚪ Facultatif : +6 pts]
+  Day 7  deadline dim. 10/01 20h30 : N.Reid (B2B), C.Flagg, A.Thompson, C.Spencer, D.Acuff Jr.  [~248 pts]
 
-Projection Gameweek (jours restants) : ~983 pts  |  sans transfert : ~929 pts
+Projection Gameweek (jours restants) : ~691 pts  |  sans transfert : ~691 pts
 Sources : joueurs = en ligne, calendrier (fantasy) = en ligne, calendrier (NBA) = non utilisé, mon équipe = my-team (connecté, à jour en direct)
 
 Rapport enregistré : /home/runner/work/assistant-nba-fantasy/assistant-nba-fantasy/rapport.html
 ----------------------------------------
-Terminé le 31/12/2026 à 17:47:27 (code de sortie : 0)
+Terminé le 01/01/2027 à 12:00:58 (code de sortie : 0)
