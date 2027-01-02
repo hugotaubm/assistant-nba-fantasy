@@ -1,5 +1,5 @@
 {
- "lu": "2027-01-02T11:00:32.775556+00:00",
+ "lu": "2027-01-02T15:03:34.700421+00:00",
  "joueurs": {
   "jock landale": {
    "nom": "Jock Landale",
@@ -424,6 +424,15 @@
    "commentaire": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
    "date": "2026-10-28"
   },
+  "jalen pickett": {
+   "nom": "Jalen Pickett",
+   "statut": "Day-To-Day",
+   "blessure": "Left Leg Calf",
+   "retour_espn": "2027-01-03",
+   "retour_commentaire": null,
+   "commentaire": "Pickett (calf) closed with 11 points (4-6 FG, 3-4 3Pt) in 12 minutes during Friday's 130-95 loss to the Raptors.",
+   "date": "2027-01-02"
+  },
   "baba miller": {
    "nom": "Baba Miller",
    "statut": "Day-To-Day",
@@ -431,15 +440,6 @@
    "retour_espn": "2027-01-03",
    "retour_commentaire": null,
    "commentaire": "Miller (foot) is out for Friday's game against Toronto.",
-   "date": "2027-01-02"
-  },
-  "jalen pickett": {
-   "nom": "Jalen Pickett",
-   "statut": "Day-To-Day",
-   "blessure": "Left Leg Calf",
-   "retour_espn": "2027-01-03",
-   "retour_commentaire": null,
-   "commentaire": "Pickett has been ruled out for the remainder of Friday's game against the Raptors due to a left calf contusion, per NBA writer Justin Russo.",
    "date": "2027-01-02"
   },
   "darius garland": {
@@ -743,7 +743,7 @@
    "nom": "Tyler Nickel",
    "statut": "Day-To-Day",
    "blessure": "Left Leg Hamstring",
-   "retour_espn": "2027-01-01",
+   "retour_espn": "2027-01-03",
    "retour_commentaire": null,
    "commentaire": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",
    "date": "2026-12-28"
