@@ -1134,7 +1134,7 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       P.Connaughton (CHA) : -
   statut u | chances ce Gameday 0 | prochain 0 : 30 joueurs
       A.Newell (ATL) : Toe expected back 2027-03-17
-      K.Gilbert (ATL) : Knee expected back 2027-01-01
+      K.Gilbert (ATL) : Knee expected back 2027-02-01
       H.Veesaar (ATL) : Knee expected back 2027-07-01
       N.Traore (BKN) : Hamstring expected back 2027-01-27
   statut i | chances ce Gameday 0 | prochain 0 : 28 joueurs
@@ -1157,11 +1157,11 @@ STATUTS DU JEU (joueurs non disponibles à 100 %)
       T.Awaka (CHI) : Shoulder expected back 2027-01-01
       U.Onyenso (DET) : Knee expected back 2027-01-02
       J.Phillips (HOU) : Hamstring expected back 2027-01-02
-  statut d | chances ce Gameday 100 | prochain 75 : 7 joueurs
+  statut d | chances ce Gameday 100 | prochain 75 : 8 joueurs
       P.George (BOS) : Arm expected back 2027-01-02
       J.Allen (CLE) : Knee expected back 2027-01-02
+      C.Porter (CLE) : Illness expected back 2027-01-02
       P.Reed (DET) : Head expected back 2027-01-03
-      Jal.Pickett (LAC) : Calf expected back 2027-01-03
   statut i | chances ce Gameday 75 | prochain 25 : 4 joueurs
       M.Smart (HOU) : Illness expected back 2027-01-03
       K.Caldwell-Pope (PHI) : Toe expected back 2027-01-04

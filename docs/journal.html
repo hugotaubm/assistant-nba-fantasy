@@ -6,7 +6,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#1d428a">
 <link rel="manifest" href="manifest.json">
-<link rel="apple-touch-icon" href="icone-180.png"><meta charset="utf-8"><title>Journal</title></head><body style="font-family:-apple-system,system-ui,sans-serif;padding:16px"><p><a href="./">← Retour au rapport</a></p><pre style="white-space:pre-wrap;font-size:13px">Calcul lancé le 02/01/2027 à 16:03:28
+<link rel="apple-touch-icon" href="icone-180.png"><meta charset="utf-8"><title>Journal</title></head><body style="font-family:-apple-system,system-ui,sans-serif;padding:16px"><p><a href="./">← Retour au rapport</a></p><pre style="white-space:pre-wrap;font-size:13px">Calcul lancé le 02/01/2027 à 17:45:24
 ----------------------------------------
 Récupération des données…
 Optimisation (jusqu&#x27;à deux minutes)…
@@ -16,13 +16,7 @@ Optimisation (jusqu&#x27;à deux minutes)…
 Équipe lue depuis : my-team (connecté, à jour en direct) | Banque : 0.0 M$ | Transferts gratuits restants : 0 | Capitaine dispo : non
 
 ⚠ À CORRIGER SUR LE SITE AVANT LA DEADLINE
-  - A.Thompson est titulaire mais DET ne joue pas ce soir
-  - K.Ware est titulaire mais MIL ne joue pas ce soir
-  - V.Wembanyama est titulaire mais SAS ne joue pas ce soir
-  - N.Reid joue ce soir mais est sur ton banc (conseillé titulaire)
-  - Y.Lendeborg joue ce soir mais est sur ton banc (conseillé titulaire)
-  - K.Oubre Jr. joue ce soir mais est sur ton banc (conseillé titulaire)
-  - D.Acuff Jr. joue ce soir mais est sur ton banc (conseillé titulaire)
+  - Ordre du banc : mets B.Scheierman en 1er remplaçant (A.Thompson ne joue pas ce soir) pour le remplacement automatique
 
 ⭐ All-Star (si c&#x27;est bien « budget illimité pour un Gameday, puis retour à ton équipe ») : gain par soir GW11 Day 6 (20 équipes) +43 | GW11 Day 7 (16 équipes) +27. Meilleur soir : GW11 Day 6, 262 pts attendus au lieu de 219, avec L.Doncic, G.Antetokounmpo, K.Towns, S.Gilgeous-Alexander, D.Daniels.
 🏆 Ligue First Team : 32e sur 649 (-1 depuis le 01/01), 30 pts du rang juste devant, 907 pts du 1er · devant toi, 23 sur 31 ont déjà joué la wildcard de la période en cours (31 en ont joué au moins une depuis le début) et 26 leur All-Star · tes joueurs chez les 31 équipes devant toi : D.Acuff Jr. 29, Y.Lendeborg 28, C.Flagg 27, V.Wembanyama 23, C.Spencer 14, A.Thompson 8, B.Scheierman 5, N.Reid 0, K.Ware 0, K.Oubre Jr. 0
@@ -75,12 +69,12 @@ Sources : joueurs = en ligne, calendrier (fantasy) = en ligne, calendrier (NBA) 
 
 Rapport enregistré : /home/runner/work/assistant-nba-fantasy/assistant-nba-fantasy/rapport.html
 ----------------------------------------
-Terminé le 02/01/2027 à 16:03:42 (code de sortie : 0)
+Terminé le 02/01/2027 à 17:45:33 (code de sortie : 0)
 </pre>
 <div id="aa-barre" style="position:fixed;left:0;right:0;bottom:0;z-index:99999;
   display:flex;align-items:center;gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));
   background:#1d428a;color:#fff;font:15px -apple-system,system-ui,sans-serif;box-shadow:0 -2px 8px rgba(0,0,0,.2)">
-  <span style="flex:1;min-width:0"><span id="aa-info">Rapport du 02/01 à 16:03</span> · <a href="journal.html" style="color:#fff">journal</a></span>
+  <span style="flex:1;min-width:0"><span id="aa-info">Rapport du 02/01 à 17:45</span> · <a href="journal.html" style="color:#fff">journal</a></span>
   <a id="aa-recalculer" href="https://github.com/hugotaubm/assistant-nba-fantasy/actions/workflows/assistant.yml" style="font:600 15px -apple-system,system-ui,sans-serif;padding:10px 16px;border-radius:10px;background:#fff;color:#1d428a;text-decoration:none;white-space:nowrap">Recalculer</a>
 </div>
 <div style="height:80px"></div>
@@ -101,7 +95,7 @@ Terminé le 02/01/2027 à 16:03:42 (code de sortie : 0)
   }
   // Ouverte par le raccourci avec ?attente=1 : on attend le nouveau rapport puis on recharge.
   if (!/[?&]attente=/.test(location.search)) return;
-  var info = document.getElementById("aa-info"), depart = Date.now(), actuel = "2027-01-02T16:03:42";
+  var info = document.getElementById("aa-info"), depart = Date.now(), actuel = "2027-01-02T17:45:33";
   info.textContent = "⏳ Calcul en cours… (2 à 4 min)";
   var minuteur = setInterval(function () {
     fetch("etat.json?t=" + Date.now(), {cache: "no-store"}).then(function (r) { return r.json(); }).then(function (e) {

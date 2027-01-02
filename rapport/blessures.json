@@ -1,5 +1,5 @@
 {
- "lu": "2027-01-02T15:03:34.700421+00:00",
+ "lu": "2027-01-02T16:45:25.997208+00:00",
  "joueurs": {
   "jock landale": {
    "nom": "Jock Landale",
@@ -144,6 +144,15 @@
    "retour_commentaire": "2027-01-03",
    "commentaire": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",
    "date": "2026-12-27"
+  },
+  "craig porter": {
+   "nom": "Craig Porter Jr.",
+   "statut": "Day-To-Day",
+   "blessure": "Other Illness",
+   "retour_espn": "2027-01-02",
+   "retour_commentaire": null,
+   "commentaire": "Porter (illness) has been downgraded to questionable for Saturday's game against the Hornets.",
+   "date": "2027-01-02"
   },
   "jaylon tyson": {
    "nom": "Jaylon Tyson",

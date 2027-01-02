@@ -1,4 +1,4 @@
-Calcul lancé le 02/01/2027 à 16:03:28
+Calcul lancé le 02/01/2027 à 17:45:24
 ----------------------------------------
 Récupération des données…
 Optimisation (jusqu'à deux minutes)…
@@ -8,13 +8,7 @@ Optimisation (jusqu'à deux minutes)…
 Équipe lue depuis : my-team (connecté, à jour en direct) | Banque : 0.0 M$ | Transferts gratuits restants : 0 | Capitaine dispo : non
 
 ⚠ À CORRIGER SUR LE SITE AVANT LA DEADLINE
-  - A.Thompson est titulaire mais DET ne joue pas ce soir
-  - K.Ware est titulaire mais MIL ne joue pas ce soir
-  - V.Wembanyama est titulaire mais SAS ne joue pas ce soir
-  - N.Reid joue ce soir mais est sur ton banc (conseillé titulaire)
-  - Y.Lendeborg joue ce soir mais est sur ton banc (conseillé titulaire)
-  - K.Oubre Jr. joue ce soir mais est sur ton banc (conseillé titulaire)
-  - D.Acuff Jr. joue ce soir mais est sur ton banc (conseillé titulaire)
+  - Ordre du banc : mets B.Scheierman en 1er remplaçant (A.Thompson ne joue pas ce soir) pour le remplacement automatique
 
 ⭐ All-Star (si c'est bien « budget illimité pour un Gameday, puis retour à ton équipe ») : gain par soir GW11 Day 6 (20 équipes) +43 | GW11 Day 7 (16 équipes) +27. Meilleur soir : GW11 Day 6, 262 pts attendus au lieu de 219, avec L.Doncic, G.Antetokounmpo, K.Towns, S.Gilgeous-Alexander, D.Daniels.
 🏆 Ligue First Team : 32e sur 649 (-1 depuis le 01/01), 30 pts du rang juste devant, 907 pts du 1er · devant toi, 23 sur 31 ont déjà joué la wildcard de la période en cours (31 en ont joué au moins une depuis le début) et 26 leur All-Star · tes joueurs chez les 31 équipes devant toi : D.Acuff Jr. 29, Y.Lendeborg 28, C.Flagg 27, V.Wembanyama 23, C.Spencer 14, A.Thompson 8, B.Scheierman 5, N.Reid 0, K.Ware 0, K.Oubre Jr. 0
@@ -67,4 +61,4 @@ Sources : joueurs = en ligne, calendrier (fantasy) = en ligne, calendrier (NBA) 
 
 Rapport enregistré : /home/runner/work/assistant-nba-fantasy/assistant-nba-fantasy/rapport.html
 ----------------------------------------
-Terminé le 02/01/2027 à 16:03:42 (code de sortie : 0)
+Terminé le 02/01/2027 à 17:45:33 (code de sortie : 0)
